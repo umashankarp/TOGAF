@@ -2,224 +2,404 @@
 
 > **TOGAF 10 — Consolidated Study Guide** · Foundation & Practitioner
 > Merged from: `04_Enterprise_Continuum.md` + `Session_13_Enterprise_Continuum.md`
+> **Source:** The Open Group, *TOGAF® Standard, 10th Edition — Part V: Enterprise Continuum & Tools*
+> https://pubs.opengroup.org/togaf-standard/arch-tools/
 
 ---
 
 ## 1. Definition
 
-The **Enterprise Continuum** is a **classification scheme** that organizes architecture and
-solution assets along a spectrum — from very generic, universally applicable assets, to highly
-specific assets tailored for a single organization.
+The **Enterprise Continuum** is TOGAF's **classification scheme** that organizes architecture and solution assets along a spectrum — from very generic, universally applicable assets to highly specific assets tailored for a single organization.
 
-In plain English, it is the **filing and retrieval system** for all architecture assets an
-organization accumulates. Like a **library classification system** (foundational textbooks →
-specialist journals), it organizes assets from generic foundations to organization-specific
-solutions and enables the core principle: **"reuse before reinvent."**
+In plain English, it is the **filing and retrieval system** for all architecture assets an organization accumulates. Like a library classification system (foundational textbooks → specialist journals), it organizes assets from generic foundations to organization-specific solutions and enables the core TOGAF principle: **"reuse before reinvent."**
+
+> **Official TOGAF definition:** "The Enterprise Continuum provides a model for structuring a virtual repository and methods for classifying architecture and solution artifacts, both internal and external to the Architecture Repository, as they evolve from generic Foundation Architectures to Organization-Specific Architectures."
+— The Open Group, TOGAF Standard, 10th Edition, Part V
 
 ---
 
-## 2. Why It Exists
+## 2. Why It Exists — The Business Case for Reuse
 
-Without the Enterprise Continuum, architects start every architecture from scratch, duplicate
-existing industry patterns, and cannot communicate how specific an asset is. With it, architects
-know where to look first, systematically specialize generic assets, and catalogue assets for
-retrieval.
+**Without the Enterprise Continuum:**
+- Architects start every architecture engagement from scratch
+- Industry-standard patterns are rediscovered rather than reused
+- Teams cannot communicate "how specific" or "how reusable" an asset is
+- Organization-specific configurations are mixed with generic patterns in the same folder
+- The Solutions Continuum of proven products is ignored when defining new solutions
+
+**With the Enterprise Continuum:**
+- Architects know where to look first (Foundation → Common → Industry → Org)
+- Generic assets are systematically specialized rather than reinvented
+- Assets are cataloged at the right level for retrieval
+- Reuse is tracked and governed
+- The progression from ABBs (what is needed) to SBBs (what exists) is visible
 
 ---
 
 ## 3. Two Sides, One Spectrum
 
-The Enterprise Continuum has two parallel, mirrored continua:
+The Enterprise Continuum has two parallel, mirrored halves — both running from generic (left) to specific (right):
 
 ```
 +================================================================+
 ||                    ENTERPRISE CONTINUUM                       ||
-||  GENERIC <-------------------------------------> SPECIFIC     ||
 ||                                                               ||
-||  ARCHITECTURE CONTINUUM      |     SOLUTIONS CONTINUUM        ||
-||  (abstract - WHAT is needed) |     (concrete - WHAT exists)   ||
-||                              |                                ||
-||  Foundation   Common  Industry Org | Foundation ... Org       ||
-||  (TRM,III-RM) Systems              |                          ||
-||                              |                                ||
-||  Architecture Building Blocks|  Solution Building Blocks      ||
-||  (ABBs)                      |  (SBBs)                        ||
+||  GENERIC <──────────────────────────────────────> SPECIFIC   ||
+||                                                               ||
+||  ┌─────────────────────┐ ┌──────────────────────┐            ||
+||  │ ARCHITECTURE        │ │ SOLUTIONS             │            ||
+||  │ CONTINUUM           │ │ CONTINUUM             │            ||
+||  │ (abstract - WHAT)   │ │ (concrete - WHAT      │            ||
+||  │                     │ │  actually exists)     │            ||
+||  │ 1. Foundation       │ │ 1. Foundation         │            ||
+||  │    TRM, III-RM      │ │    OS, TCP/IP stack   │            ||
+||  │ 2. Common Systems   │ │ 2. Common Systems     │            ||
+||  │    ISO, SOA, OSI    │ │    Kafka, PostgreSQL  │            ||
+||  │ 3. Industry         │ │ 3. Industry           │            ||
+||  │    BIAN, ACORD,     │ │    Temenos, Epic,     │            ||
+||  │    HL7, TM Forum    │ │    SAP, Amdocs        │            ||
+||  │ 4. Org-Specific     │ │ 4. Org-Specific       │            ||
+||  │    Your tailored    │ │    Your deployed,     │            ||
+||  │    architecture     │ │    configured systems │            ||
+||  └─────────────────────┘ └──────────────────────┘            ||
+||                                                               ||
+||  Architecture Building Blocks (ABBs)   Solution BBs (SBBs)   ||
+||                                                               ||
 +================================================================+
 ```
 
-- **Left → Right** = increasing specificity to one organization.
-- **Right → Left** = increasing reuse potential across organizations.
-- The **Architecture Continuum** holds abstract patterns (ABBs); the **Solutions Continuum**
-  holds concrete implementations (SBBs).
+**Key directional rules:**
+- **Left → Right** = increasing specificity to one organization; decreasing reuse potential
+- **Right → Left** = increasing reuse potential across organizations; decreasing specificity
+- **Architecture Continuum holds ABBs** (abstract patterns — the WHAT)
+- **Solutions Continuum holds SBBs** (concrete implementations — the HOW)
+- **An ABB on the left corresponds to an SBB on the right** at the same level
 
 ---
 
-## 4. The Four Levels (Both Sides)
+## 4. The Four Levels — Both Sides — Complete Reference
 
-| Level | Architecture Continuum (patterns) | Solutions Continuum (products) |
-|-------|-----------------------------------|--------------------------------|
-| **1. Foundation** | Universal — TOGAF **TRM**, **III-RM** | OS, networking, TCP/IP |
-| **2. Common Systems** | Cross-industry — ISO 27001, OSI, SOA patterns | Databases, web servers, Kafka, cloud platforms |
-| **3. Industry** | Sector-specific — **BIAN** (banking), **ACORD** (insurance), **HL7 FHIR** (health), **TM Forum ODA** (telecom), **GS1** (retail) | Temenos, Epic, SAP Retail, Amdocs |
-| **4. Organization-Specific** | Tailored to one enterprise | The actual deployed, configured systems |
+| Level | Architecture Continuum (patterns / ABBs) | Solutions Continuum (products / SBBs) |
+|-------|------------------------------------------|---------------------------------------|
+| **1. Foundation** | Universal principles applicable to any organization: **TOGAF TRM** (Technical Reference Model), **TOGAF III-RM** (Integrated Information Infrastructure Reference Model) | General-purpose technology products: Operating Systems (Linux, Windows), networking (TCP/IP, HTTP, TLS), basic middleware |
+| **2. Common Systems** | Cross-industry patterns: ISO 27001 security architecture, OSI network model, SOA patterns, microservices architecture patterns, event-driven architecture patterns, data mesh patterns | Commodity platforms: relational databases (PostgreSQL, Oracle), messaging systems (Apache Kafka, RabbitMQ), cloud platforms (AWS, Azure, GCP), container orchestration (Kubernetes) |
+| **3. Industry** | Sector-specific reference architectures: **BIAN** (Banking Industry Architecture Network — banking), **ACORD** (insurance), **HL7 FHIR** (healthcare), **TM Forum ODA** (telecommunications), **GS1** (retail/supply chain), **ARTS** (retail POS), **IFX** (financial services integration) | Sector-packaged products: Core Banking (Temenos, Finastra), EHR (Epic, Cerner), Insurance Policy Admin (Majesco, Guidewire), ERP Retail (SAP S/4HANA), Telecom BSS/OSS (Amdocs, CSG) |
+| **4. Organization-Specific** | Architecture tailored to one enterprise: the bank's specific reference architecture, the hospital's integration architecture, the retailer's omnichannel architecture | The organization's deployed, configured, integrated systems: "Temenos Transact v24 configured for our product set, integrated with our CRM and our Azure landing zone" |
 
-**Direction rule:** always check Foundation → Common → Industry → Organization, reusing at each
-level before going more specific.
+**Direction principle — "Reuse before reinvent":**
+```
+STEP 1: Check Foundation level — does a universal pattern apply?
+STEP 2: Check Common Systems — is there a cross-industry pattern?
+STEP 3: Check Industry level — is there a sector-specific reference architecture?
+STEP 4: If nothing suitable, extend or specialize to Organization-Specific
+```
 
 ---
 
 ## 5. How the Two Sides Work Together
 
+Architects move **left-to-right** (ABB → SBB) as an ADM cycle progresses from design to delivery:
+
 ```
-ARCHITECTURE CONTINUUM (what's needed)   SOLUTIONS CONTINUUM (what exists)
-"API Management needed"          --->    "Kong Gateway configured for our security std"
-"Authentication Service"         --->    "Azure AD B2C, customized login flow"
-"Data Warehouse"                 --->    "Snowflake on AWS eu-west-1 w/ our data model"
+ARCHITECTURE CONTINUUM          SOLUTIONS CONTINUUM
+(what's needed)                 (what actually exists/can be procured)
+
+Foundation ABBs:                Foundation SBBs:
+"Authentication needed"    →    "OAuth 2.0 / OpenID Connect"
+
+Common Systems ABBs:            Common Systems SBBs:
+"API Management Gateway"   →    "Kubernetes + Ingress controller"
+
+Industry ABBs:                  Industry SBBs:
+"BIAN Payment Initiation" →     "Finastra Fusion Payments"
+
+Org-Specific ABBs:              Org-Specific SBBs:
+"Our Payment Gateway"      →    "Finastra Fusion, customized for
+                                 our FX and SWIFT flows on Azure"
 ```
 
-Architects move **left → right** (ABB → SBB) as a project progresses through the ADM.
+**Timing:**
+- **Phases B/C/D** — work in the Architecture Continuum (defining ABBs)
+- **Phase E** — transition to Solutions Continuum (selecting SBBs via make/buy/reuse)
+- **Phase G** — verify that deployed SBBs conform to defined ABBs
 
 ---
 
-## 6. TOGAF Reference Models (Foundation Level)
+## 6. TOGAF Reference Models — Foundation Level
 
-### Technical Reference Model (TRM)
-A generic model of the applications and technology any enterprise needs — an **Application
-Platform** (what systems do) plus an **External Environment** (what they connect to).
+### 6.1 Technical Reference Model (TRM)
+
+The TRM is a generic taxonomy and model of the **Application Platform services** and external environments that any enterprise needs. It provides a completeness checklist for Phase D (Technology Architecture).
 
 ```
-+------------------------------------------+
-|           APPLICATION PLATFORM           |
-|  Data Mgmt | Transaction | Comms | UI |  |
-|  Security | Data Interchange             |
-+------------------------------------------+
-|            EXTERNAL ENVIRONMENT          |
-|  Communications Infrastructure           |
-+------------------------------------------+
+TRM STRUCTURE:
++─────────────────────────────────────────────────────────────────+
+│                    EXTERNAL ENVIRONMENT                          │
+│           (communications infrastructure, internet)             │
++─────────────────────────────────────────────────────────────────+
+│                   APPLICATION PLATFORM                          │
+│ ┌──────────┬──────────┬──────────┬──────────┬──────────────┐   │
+│ │   Data   │  Trans-  │  User    │  Data    │ Comms &      │   │
+│ │  Mgmt    │  action  │  Inter-  │  Inter-  │ Distributed  │   │
+│ │  Svcs    │  Process │  face    │  change  │ Computing    │   │
+│ └──────────┴──────────┴──────────┴──────────┴──────────────┘   │
+│ ┌──────────┬──────────┬──────────┬──────────┬──────────────┐   │
+│ │ Security │ Location │ Operation│ Network  │ International│   │
+│ │ Services │ & Direct │ Systems  │ Services │ Operation    │   │
+│ └──────────┴──────────┴──────────┴──────────┴──────────────┘   │
++─────────────────────────────────────────────────────────────────+
+│                   APPLICATION SOFTWARE                          │
+│         (business applications sitting on the platform)        │
++─────────────────────────────────────────────────────────────────+
 ```
 
-### Integrated Information Infrastructure Reference Model (III-RM)
-A reference model for the information infrastructure supporting **collaborative, boundaryless
-information flow** — focused on integration and interoperability.
+**TRM platform service categories:**
+- **Data Management Services** — database, storage, data access, archival
+- **Data Interchange Services** — EDI, data transformation, format conversion
+- **User Interface Services** — display, windowing, web rendering
+- **Graphics & Imaging Services** — rendering, print, image processing
+- **Document Management Services** — content management, version control
+- **Security Services** — authentication, authorization, audit
+- **Location & Directory Services** — naming, directory lookup
+- **Transaction Processing Services** — ACID transactions, messaging
+- **Network Services** — connectivity, routing, protocols
+- **Operating System Services** — kernel services, process management
+- **Communications Services** — protocols, session management
+
+**TRM use in TOGAF:**
+- Used as a **completeness checklist in Phase D** — "have I considered all platform service categories?"
+- Provides standardized vocabulary for technology capabilities
+- Foundation for mapping Applications → Technology platform services
+
+### 6.2 Integrated Information Infrastructure Reference Model (III-RM)
+
+The III-RM addresses **Boundaryless Information Flow** — the concept that information should flow freely across organizational and technical boundaries. It focuses on integration and interoperability.
+
+```
+III-RM STRUCTURE:
++────────────────────────────────────────────────────────+
+│                  BUSINESS APPLICATIONS                  │
+│           (using the shared information infra)          │
++────────────────────────────────────────────────────────+
+│           SHARED INFORMATION INFRASTRUCTURE             │
+│   Information Services · Brokering · Directory          │
+│   Common tools (messaging, workflow, metadata)          │
++────────────────────────────────────────────────────────+
+│            PLATFORM INFRASTRUCTURE (from TRM)           │
+│   Network, OS, Database, Security, Middleware           │
++────────────────────────────────────────────────────────+
+
+III-RM sits ON TOP OF the TRM (extends it for information integration)
+```
+
+**III-RM key concept — Boundaryless Information Flow:**
+The Open Group's trademark concept: *"Any authorized person or system can access any information needed, at any time, from any device."* The III-RM provides the reference model to achieve this through:
+- Standard information brokering services
+- Shared metadata and directory services
+- Open APIs and standard protocols
+- Information lifecycle management
+
+**III-RM vs TRM:**
+- **TRM** = foundation technology platform (what systems run ON)
+- **III-RM** = information infrastructure (how information FLOWS between systems)
+- III-RM explicitly extends TRM for integration scenarios
 
 ---
 
-## 7. Relationship to the ADM and Repository
+## 7. Industry Reference Architectures — Sector Detail
 
-- **Preliminary:** classify where the organization's assets currently sit.
-- **A:** draw on Foundation/Common patterns for the Vision.
-- **B/C/D:** use Industry architectures as references; produce organization-specific architectures.
-- **E:** identify solutions from the Solutions Continuum; transition ABBs → SBBs.
-- **G:** ensure implemented SBBs conform to agreed ABBs.
-
-> **Continuum vs Repository:** The Enterprise Continuum is the **classification model** (HOW to
-> organize — like Dewey Decimal). The **Architecture Repository** is the **storage** (WHERE assets
-> actually live — the library shelves).
-
----
-
-## 8. Real-World Examples
-
-- **Banking:** TRM (Foundation) → ISO 27001 (Common) → **BIAN** (Industry) → bank's tailored core
-  banking (Org) → mapped to vendor products in the Solutions Continuum.
-- **Healthcare:** infra patterns → **HL7 FHIR** → NHS Reference Architecture → Trust-specific
-  config → Epic EHR + NHS Spine integration.
-- **Retail:** e-commerce patterns → MDM patterns → **GS1** standards → store-format adaptations →
-  SAP S/4HANA Retail + Commerce Cloud.
-- **Government:** GDS Service Standard → integration patterns → GEA data standards → HMRC/DWP
-  specifics → GOV.UK Pay / Notify.
+| Sector | Standard | Full Name | Coverage |
+|--------|----------|-----------|----------|
+| **Banking** | BIAN | Banking Industry Architecture Network | Service domains for all banking functions; 350+ service domains; semantic APIs |
+| **Insurance** | ACORD | Association for Cooperative Operations Research and Development | Standards for P&C, life, health, reinsurance; data model + messaging |
+| **Healthcare** | HL7 FHIR | Fast Healthcare Interoperability Resources (v4.0.1) | Clinical data exchange; RESTful APIs for patient, encounter, observation resources |
+| **Telecommunications** | TM Forum ODA | Open Digital Architecture | BSS/OSS components; autonomous networks; cloud-native telco functions |
+| **Retail/Supply Chain** | GS1 | Global Standards 1 | Product identification (barcodes, RFID); EDI standards; supply chain visibility |
+| **Financial Services** | IFX | Interactive Financial eXchange | Messaging standards for banking transactions |
+| **Retail POS** | ARTS | Association for Retail Technology Standards | Point-of-sale architecture; retail data model |
+| **Government (UK)** | GDS Service Standard | Government Digital Service | 14 service design standards; common platform components |
+| **Government (US)** | FEAF | Federal Enterprise Architecture Framework | US federal EA classification |
+| **Defence** | MODAF/DODAF | MoD/DoD Architecture Frameworks | Military capability/systems architecture |
 
 ---
 
-## 9. Common Mistakes
+## 8. Relationship to the ADM and Repository
+
+| ADM Phase | Enterprise Continuum Usage |
+|-----------|---------------------------|
+| **Preliminary** | Classify where the organization's existing assets sit on the Continuum; populate Architecture Repository |
+| **A** | Draw on Foundation/Common patterns to inform the Architecture Vision |
+| **B/C/D** | Consult Industry Architectures as references; produce Organization-Specific architectures (ABBs at org level) |
+| **E** | Transition from Architecture Continuum (ABBs) to Solutions Continuum (SBBs) via make/buy/reuse; populate Solutions Continuum with chosen SBBs |
+| **G** | Verify that implemented SBBs conform to defined ABBs |
+| **H** | Update Solutions Continuum when implementations change; retire superseded SBBs |
+
+> **Critical distinction — Continuum vs Repository:**
+> - **Enterprise Continuum** = the *classification model* (HOW to organize — like the Dewey Decimal System)
+> - **Architecture Repository** = the *storage* (WHERE assets actually live — the library shelves)
+> - These are two distinct concepts. The Continuum tells you what *category* an asset belongs to; the Repository is where you *store* it.
+
+---
+
+## 9. Real-World Examples
+
+| Industry | Foundation | Common Systems | Industry | Organization-Specific |
+|----------|-----------|----------------|----------|----------------------|
+| **Banking** | TRM, III-RM | ISO 27001, SOA patterns | BIAN v12 service domains | Bank's tailored core banking reference architecture + Temenos Transact on Azure |
+| **Healthcare** | TRM | HL7 v2 (legacy), cloud patterns | HL7 FHIR R4, SNOMED-CT | NHS Trust integration architecture + Epic EHR + NHS Spine API gateway |
+| **Retail** | TRM | MDM patterns, e-commerce patterns | GS1 barcoding/EDI, ARTS POS | Retailer's omnichannel architecture + SAP S/4HANA + Salesforce Commerce |
+| **Telecom** | TRM, III-RM | Cloud-native, microservices | TM Forum ODA, ETSI NFV | Operator's 5G core + Amdocs BSS + Azure Telco cloud |
+| **Insurance** | TRM | SOA, event-driven architecture | ACORD data model | Insurer's claims architecture + Guidewire ClaimCenter + AWS |
+
+---
+
+## 10. Common Mistakes
 
 | Mistake | Correct Approach |
 |---------|-----------------|
-| Jumping to org-specific, skipping industry patterns | Check BIAN/ACORD/HL7 etc. first |
-| Confusing Architecture vs Solutions Continuum | Architecture = abstract ABBs; Solutions = concrete SBBs |
-| Treating the Continuum as just a repository | It is a classification model; the Repository is the store |
-| Not updating the Solutions Continuum | Phases G/H should add new SBBs |
-| Ignoring Foundation Architectures | Start from TRM/III-RM |
+| Jumping to org-specific, skipping industry patterns | Check Foundation → Common → Industry levels first |
+| Confusing Architecture Continuum with Solutions Continuum | Architecture = abstract ABBs (WHAT needed); Solutions = concrete SBBs (WHAT exists) |
+| Treating the Continuum as just a file repository | It is a classification scheme; the Architecture Repository is the actual store |
+| Not updating the Solutions Continuum after Phase G | Phases G/H should add deployed SBBs as verified solutions |
+| Ignoring Foundation Architectures (TRM, III-RM) | Start from TRM in Phase D; use III-RM for integration scenarios |
+| Thinking "Foundation" means most advanced | Foundation = most GENERIC (applicable everywhere); it is at the LEFT (least specific) |
+| Treating the Continuum as a one-time exercise | It grows with every ADM cycle as new assets are created and classified |
 
 ---
 
-## 10. Foundation Exam Questions
+## 11. Frequently Confused Concepts
+
+1. **Architecture Continuum vs Solutions Continuum** — Architecture = abstract capability patterns (ABBs); Solutions = concrete products and configurations (SBBs). Both run from Foundation → Org-Specific.
+2. **Foundation level = most generic, not most advanced** — The Foundation level (TRM, III-RM) applies universally; Organization-Specific is the most specialized (and least reusable by others).
+3. **Enterprise Continuum vs Architecture Repository** — Continuum = classification model (how to organize); Repository = storage (where assets live). An asset can be classified by the Continuum and stored in the Repository.
+4. **TRM vs III-RM** — TRM = technology platform taxonomy (what technology does); III-RM = information integration reference model (how information flows). III-RM explicitly sits on top of TRM.
+5. **Industry Architecture level vs Enterprise Continuum** — Industry Architecture (BIAN, ACORD, HL7) sits at the *third level* of the Continuum — not Foundation, not Organization-Specific.
+
+---
+
+## 12. Foundation Exam Questions
 
 **Q1.** The Enterprise Continuum is BEST described as:
-- A) A database of architecture documents
-- B) A method for developing architectures
-- C) **A classification model for organizing architecture and solution assets from generic to organization-specific** ✓
-- D) A catalog of technology standards
+- A) A database of architecture documents in the Architecture Repository
+- B) A method for developing architectures step-by-step
+- C) **A classification model for organizing architecture and solution assets on a spectrum from generic to organization-specific** ✓
+- D) A catalog of technology standards approved for use
 
 **Q2.** The MOST specific end of the Enterprise Continuum is:
-- A) Foundation  B) Common Systems  C) Industry  D) **Organization-Specific** ✓
+- A) Foundation Architecture
+- B) Common Systems Architecture
+- C) Industry Architecture
+- D) **Organization-Specific Architecture** ✓
 
 **Q3.** The Architecture Continuum and Solutions Continuum are:
-- A) Unrelated  B) **Two mirrored sides of the Enterprise Continuum** ✓  C) Names for the Repository  D) ADM phases
+- A) Unrelated to each other
+- B) **Two parallel halves of the Enterprise Continuum — one for abstract patterns (ABBs), one for concrete implementations (SBBs)** ✓
+- C) Different names for the Architecture Repository
+- D) Phases E and F of the ADM
 
-**Q4.** BIAN would be classified at which level?
-- A) Foundation  B) Common Systems  C) **Industry** ✓  D) Organization-Specific
+**Q4.** BIAN (Banking Industry Architecture Network) would be classified at which level of the Enterprise Continuum?
+- A) Foundation Architecture
+- B) Common Systems Architecture
+- C) **Industry Architecture** ✓
+- D) Organization-Specific Architecture
 
-**Q5.** Where are the TRM and III-RM found?
-- A) Architecture Repository  B) Phase A outputs  C) **Foundation level of the Architecture Continuum** ✓  D) Solution Building Blocks
+**Q5.** Where are the TRM and III-RM found on the Enterprise Continuum?
+- A) Organization-Specific Architecture level
+- B) Industry Architecture level
+- C) **Foundation Architecture level of the Architecture Continuum** ✓
+- D) Solutions Continuum, Common Systems level
 
-**Q6.** Where do ABBs sit?
-- A) Solutions Continuum  B) **Architecture Continuum** ✓  C) Foundation only  D) Org-specific only
+**Q6.** Architecture Building Blocks (ABBs) are associated with which part of the Enterprise Continuum?
+- A) Solutions Continuum
+- B) **Architecture Continuum** ✓
+- C) Foundation Architectures only
+- D) Organization-Specific Architectures only
+
+**Q7.** An architect selects "Temenos Transact" as the Core Banking Platform. Where does this sit on the Enterprise Continuum?
+- A) Architecture Continuum, Industry level
+- B) Architecture Continuum, Foundation level
+- C) **Solutions Continuum, Industry level (becoming Org-Specific once configured and deployed)** ✓
+- D) Solutions Continuum, Foundation level
+
+**Q8.** What is the primary principle the Enterprise Continuum supports?
+- A) Technology independence in architecture
+- B) Separation of Architecture and Solutions
+- C) **Reuse before reinvent — always classify and check existing assets before creating new ones** ✓
+- D) Vendor neutrality in architecture selection
+
+**Q9.** Which of the following correctly describes the III-RM?
+- A) A database technology reference model
+- B) A governance model for information systems
+- C) **A Foundation-level reference model for Boundaryless Information Flow and integration, which sits on top of the TRM** ✓
+- D) An industry-specific architecture for information management companies
+
+**Q10.** When an architect completes Phase D and moves into Phase E, which direction do they move in the Enterprise Continuum?
+- A) From Organization-Specific to Foundation (right to left)
+- B) From Solutions Continuum to Architecture Continuum
+- C) **From Architecture Continuum (ABBs defined in design) to Solutions Continuum (SBBs selected in Phase E)** ✓
+- D) No movement — the Continuum is only relevant in Phases B/C/D
 
 ---
 
-## 11. Practitioner Scenario
+## 13. Practitioner Scenario
 
-**Scenario:** An architect at a general insurer (motor, home, life) is starting Phase B and wants
-to leverage industry knowledge to avoid reinventing established patterns. Which part of the
-Enterprise Continuum should they consult FIRST?
+**Scenario:** An architect at a general insurer (motor, home, life) is starting Phase B and wants to leverage industry knowledge to avoid reinventing established patterns. They have access to ACORD standards. Which part of the Enterprise Continuum should they consult FIRST?
 
-- A) Organization-Specific Architectures
-- B) **Industry Architectures — specifically ACORD standards** ✓
-- C) Foundation Architectures (TRM)
-- D) The Solutions Continuum for vendor products
+- A) Organization-Specific Architectures (their own past architectures)
+- B) **Industry Architectures — specifically ACORD standards, which provide the sector-specific reference model for insurance** ✓
+- C) Foundation Architectures (TRM) to identify technology needs
+- D) The Solutions Continuum to find vendor products to use
 
-**Why B:** "Reuse before reinvent" — ACORD is the insurance industry's standard architecture/data
-framework (Industry level). Starting at Org-specific misses decades of industry patterns; TRM is
-too generic; selecting products (Solutions Continuum) is premature in Phase B.
+**Why B:** The "reuse before reinvent" principle directs architects to check from Foundation → Common → Industry before creating organization-specific architecture. ACORD provides established insurance data models, service definitions, and messaging standards that should be adopted before any bespoke design. Starting at Org-Specific misses decades of industry investment; TRM is too generic at this stage (Phase B is Business Architecture); selecting products (Solutions Continuum) is premature in Phase B.
 
 ---
 
-## 12. Interview Questions
+## 14. Interview Questions
 
-1. **What is the Enterprise Continuum and why useful?** — Classification from generic → specific;
-   promotes reuse and a shared mental model.
-2. **Continuum vs Repository?** — Classification scheme vs actual storage.
-3. **Example of moving Architecture → Solutions Continuum?** — ABB "Authentication Service" → SBB
-   "Okta configured for zero-trust."
-4. **What is the TRM?** — Foundation-level reference model of generic technology capabilities.
-5. **Name industry architectures and their level.** — BIAN, ACORD, HL7 FHIR, TM Forum ODA, GS1 —
-   all Industry Architecture level.
+1. **What is the Enterprise Continuum and why is it useful?** — A classification scheme organizing assets from generic (Foundation) to specific (Organization); promotes "reuse before reinvent" and provides a shared mental model for asset classification.
+2. **What is the difference between the Architecture Continuum and the Solutions Continuum?** — Architecture Continuum holds abstract capability patterns (ABBs — WHAT is needed); Solutions Continuum holds concrete implementations (SBBs — WHAT actually exists). Both run Foundation → Organization-Specific.
+3. **What is the Enterprise Continuum vs the Architecture Repository?** — Continuum = classification model (how to categorize); Repository = physical storage (where assets live). An asset has a Continuum classification AND a Repository location.
+4. **What industry architectures exist at the Industry level?** — BIAN (banking), ACORD (insurance), HL7 FHIR (healthcare), TM Forum ODA (telecom), GS1 (retail/supply chain).
+5. **What are the TRM and III-RM?** — TRM: Foundation-level technology platform taxonomy (completeness checklist for Phase D). III-RM: Foundation-level reference model for Boundaryless Information Flow, extending TRM for integration scenarios.
 
 ---
 
-## 13. Five-Minute Revision Sheet
+## 15. Five-Minute Revision Sheet
 
 ```
 +======================================================================+
 |              ENTERPRISE CONTINUUM — REVISION SHEET                   |
 +======================================================================+
-| TWO SIDES:                                                          |
-|   Architecture Continuum = abstract patterns (ABBs)                 |
-|   Solutions Continuum   = concrete implementations (SBBs)           |
+| TWO SIDES (parallel, mirrored):                                     |
+|   Architecture Continuum = abstract patterns (ABBs — WHAT needed)   |
+|   Solutions Continuum    = concrete implementations (SBBs — HOW)    |
 +----------------------------------------------------------------------+
-| FOUR LEVELS (each side):                                            |
-|   1 Foundation     - universal (TRM, III-RM)                        |
-|   2 Common Systems - cross-industry (ISO, OSI, SOA)                 |
-|   3 Industry       - sector (BIAN, ACORD, HL7, TM Forum, GS1)       |
-|   4 Organization   - your enterprise only                           |
+| FOUR LEVELS (each side — generic to specific):                      |
+|   1. Foundation       - universal (TRM, III-RM)                     |
+|   2. Common Systems   - cross-industry (ISO 27001, SOA, Kafka)      |
+|   3. Industry         - sector (BIAN, ACORD, HL7 FHIR, TM Forum ODA,|
+|                         GS1, ARTS, IFX)                             |
+|   4. Organization     - your enterprise only                        |
 +----------------------------------------------------------------------+
-| DIRECTION: Generic -> Specific (reuse before reinvent)              |
-| Continuum = HOW to organize · Repository = WHERE it's stored        |
+| REFERENCE MODELS AT FOUNDATION LEVEL:                               |
+|   TRM = technology platform taxonomy (Phase D completeness check)    |
+|   III-RM = Boundaryless Information Flow (sits ON TOP of TRM)       |
++----------------------------------------------------------------------+
+| ADM PHASES:                                                         |
+|   B/C/D = Architecture Continuum (define ABBs)                      |
+|   E     = translate to Solutions Continuum (select SBBs)            |
+|   G     = verify SBBs conform to ABBs                               |
++----------------------------------------------------------------------+
+| CONTINUUM vs REPOSITORY:                                            |
+|   Continuum = HOW to classify (Dewey Decimal)                       |
+|   Repository = WHERE it's stored (library shelves)                  |
 +----------------------------------------------------------------------+
 | EXAM TRAPS:                                                          |
-|   x Foundation is NOT org-specific (it's most generic)             |
-|   x ABBs in Architecture Continuum; SBBs in Solutions Continuum    |
+|   x Foundation = MOST GENERIC (not most advanced or specific)      |
+|   x ABBs in Architecture Continuum; SBBs in Solutions Continuum     |
 |   x Enterprise Continuum != Architecture Repository                 |
+|   x "Reuse before reinvent" = Foundation→Common→Industry→Org order  |
 +======================================================================+
+
+SOURCE: https://pubs.opengroup.org/togaf-standard/arch-tools/
 ```

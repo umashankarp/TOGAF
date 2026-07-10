@@ -2,20 +2,27 @@
 
 > **TOGAF 10 — Consolidated Study Guide** · Foundation & Practitioner
 > Merged from: `03_Architecture_Content_Framework.md` + `Session_15_Architecture_Content_Framework.md`
+> **Source:** The Open Group, *TOGAF® Standard, 10th Edition — Part IV: Architecture Content Framework*
+> https://pubs.opengroup.org/togaf-standard/arch-content/
 
 ---
 
 ## 1. Definition
 
-The **Architecture Content Framework** is TOGAF's structured model for categorizing and
-organizing everything architects produce during the ADM. It answers:
+The **Architecture Content Framework** is TOGAF's structured model for categorizing and organizing everything architects produce during the ADM. It answers:
 
-> *"When the ADM runs, what exactly does it create — and how do all those outputs relate?"*
+> *"When the ADM runs, what exactly does it create — and how do all those outputs relate to each other?"*
 
-Think of it as a **filing system for an architect's work products**. Without it, teams produce
-inconsistent, disconnected outputs; with it, every work product has a defined home and clear
-relationships. The framework is underpinned by the **Architecture Content Metamodel**, which
-defines the detailed relationships between specific content types.
+Think of it as a **filing and classification system for an architect's work products**. Without it, teams produce inconsistent, disconnected outputs with no clear relationships; with it, every work product has a defined type, a clear home in a deliverable, and traceable relationships to building blocks.
+
+The framework has three layers:
+- **Deliverables** — formally agreed, contractual phase outputs
+- **Artifacts** — granular work products (catalogs, matrices, diagrams) within deliverables
+- **Building Blocks** — reusable capability components (ABBs and SBBs)
+
+It is underpinned by the **Architecture Content Metamodel** (Part IV of the TOGAF Standard), which defines the detailed entity types and relationships between all content objects.
+
+> **Source:** The Open Group, TOGAF Standard 10th Edition, Part IV: Architecture Content Framework — https://pubs.opengroup.org/togaf-standard/arch-content/toc.html
 
 ---
 
@@ -26,208 +33,360 @@ defines the detailed relationships between specific content types.
 ||               ARCHITECTURE CONTENT FRAMEWORK          ||
 ||                                                       ||
 ||  LAYER 3: DELIVERABLES                                ||
-||  (Contractually agreed, reviewed, signed-off outputs) ||
-||   Architecture Vision · ADD · Statement of Arch Work  ||
-||   · Architecture Contract                             ||
-||                       |                               ||
+||  ┌────────────────────────────────────────────┐       ||
+||  │ Contractually agreed, formally reviewed,   │       ||
+||  │ signed-off outputs from ADM phases         │       ||
+||  │ (Architecture Vision, ADD, SoAW, Contract) │       ||
+||  └──────────────────────┬─────────────────────┘       ||
+||                         │ contains                    ||
 ||  LAYER 2: ARTIFACTS                                   ||
-||  (Granular work products within deliverables)         ||
-||   Catalogs · Matrices · Diagrams                      ||
-||                       |                               ||
+||  ┌────────────────────────────────────────────┐       ||
+||  │ Granular work products within deliverables │       ||
+||  │ Type 1: Catalogs (lists of things)         │       ||
+||  │ Type 2: Matrices (relationships)           │       ||
+||  │ Type 3: Diagrams (visual pictures)         │       ||
+||  └──────────────────────┬─────────────────────┘       ||
+||                         │ describe/reference          ||
 ||  LAYER 1: BUILDING BLOCKS                             ||
-||  (Reusable capability components)                     ||
-||   Architecture Building Blocks (ABBs)                 ||
-||   Solution Building Blocks (SBBs)                     ||
+||  ┌────────────────────────────────────────────┐       ||
+||  │ Reusable capability components             │       ||
+||  │ ABBs = Architecture Building Blocks (WHAT) │       ||
+||  │ SBBs = Solution Building Blocks (HOW)      │       ||
+||  └────────────────────────────────────────────┘       ||
 +========================================================+
 ```
 
-- **Deliverables** *contain* Artifacts.
-- **Artifacts** *describe/reference* Building Blocks.
-- **Building Blocks** are the reusable components architectures are made of.
+**Hierarchy rule:**
+- Deliverables *contain* Artifacts
+- Artifacts *describe and reference* Building Blocks
+- Building Blocks are the fundamental units architectures are composed of
 
 ---
 
-## 3. Deliverables
+## 3. Deliverables — Complete Reference
 
-A **Deliverable** is a work product **formally agreed** between architect and sponsor, produced
-and signed off at the end of a phase. It is the "invoice from a contractor" — agreed upfront.
+A **Deliverable** is a work product **formally agreed** between the architect (or Architecture Board) and the sponsor, produced and signed off at the end of a phase or major milestone. It is the "contractual invoice" — agreed upfront in the Statement of Architecture Work or Architecture Contract.
 
-| ADM Phase | Key Deliverable(s) |
-|-----------|-------------------|
-| Preliminary | Architecture Principles, Tailored ADM |
-| A | Architecture Vision, Statement of Architecture Work |
-| B | Business Architecture (ADD), Architecture Requirements Spec |
-| C | Data Architecture, Application Architecture (ADD) |
-| D | Technology Architecture (ADD) |
-| E | Architecture Roadmap (initial), Solution Building Blocks |
-| F | Implementation & Migration Plan, Transition Architecture |
-| G | Architecture Contract, Architecture Compliance Report |
-| H | Updated ADDs, Change Requests |
+**Properties of a deliverable:**
+- Formally reviewed and approved
+- Contractually agreed (appears in the Statement of Architecture Work or Architecture Contract)
+- Has a defined owner and audience
+- Archived in the Architecture Repository (Architecture Landscape)
 
-### The Architecture Definition Document (ADD)
+| ADM Phase | Key Deliverable(s) | Nature |
+|-----------|-------------------|--------|
+| **Preliminary** | Architecture Principles, Tailored ADM, Architecture Governance Framework | Foundational documents |
+| **A** | Architecture Vision, Statement of Architecture Work, Stakeholder Map | Authorization + vision |
+| **B** | Business Architecture (in ADD), Architecture Requirements Specification | Domain architecture |
+| **C** | Data Architecture (in ADD), Application Architecture (in ADD), Specs | Domain architecture |
+| **D** | Technology Architecture (in ADD), Technology Requirements Specification | Domain architecture |
+| **E** | Architecture Roadmap (v1), Transition Architecture definitions, Work Packages | Transition planning |
+| **F** | Implementation & Migration Plan, finalized Transition Architectures | Delivery planning |
+| **G** | Architecture Contracts (per project), Architecture Compliance Assessments | Governance |
+| **H** | Updated ADD and Architecture Repository, Architecture Change Requests | Change management |
 
-The ADD is the primary container deliverable in Phases B–D:
+### The Architecture Definition Document (ADD) — Primary Deliverable
+
+The ADD is the **primary container deliverable** produced across Phases B, C, and D. It is initiated in Phase B and extended through Phases C and D.
 
 ```
-ARCHITECTURE DEFINITION DOCUMENT
-+-- 1. BASELINE (As-Is)     : Business / Data / Application / Technology
-+-- 2. TARGET (To-Be)       : Business / Data / Application / Technology
-+-- 3. GAP ANALYSIS         : what's missing, what changes, what stays
-+-- 4. ARCHITECTURE VIEWS   : Executive / Business / Technical / Security
+ARCHITECTURE DEFINITION DOCUMENT (ADD)
+├── Section 1: ARCHITECTURE CONTEXT
+│     Organisation scope, constraints, assumptions
+├── Section 2: BASELINE ARCHITECTURE
+│     2B: Business Architecture (as-is)
+│     2D: Data Architecture (as-is)
+│     2A: Application Architecture (as-is)
+│     2T: Technology Architecture (as-is)
+├── Section 3: TARGET ARCHITECTURE
+│     3B: Business Architecture (to-be)
+│     3D: Data Architecture (to-be)
+│     3A: Application Architecture (to-be)
+│     3T: Technology Architecture (to-be)
+├── Section 4: GAP ANALYSIS
+│     REAP dispositions per domain; consolidated gap matrix
+└── Section 5: ARCHITECTURE VIEWS
+      Executive View · Business Stakeholder View
+      Technical View · Security View · Operations View
+```
+
+**ADD vs Architecture Requirements Specification:**
+
+| Attribute | Architecture Definition Document | Architecture Requirements Specification |
+|-----------|----------------------------------|----------------------------------------|
+| **Nature** | Descriptive — what the architecture IS | Prescriptive — what it must DO / measurable |
+| **Produced** | Phases B, C, D | Phases B, C, D (companion document) |
+| **Content** | Structure, components, relationships | NFRs, performance targets, capacity, SLAs |
+| **Phase G use** | Does the project implement the right architecture? | Does it meet performance/quality thresholds? |
+| **Examples** | "The API gateway pattern is used for all external integrations" | "API gateway must process 10,000 TPS with <50ms p95 latency" |
+
+---
+
+## 4. Artifacts — Three Types in Full
+
+An **Artifact** is a specific work product within a deliverable. It is NOT itself contractual — it is the evidence that informs a deliverable. Three types exist:
+
+### Type 1: Catalogs
+
+**Definition:** An ordered list of assets within a domain — the *inventory* of architecture.
+
+| Domain | Example Catalog |
+|--------|----------------|
+| Business | Business Capability Catalog, Business Service Catalog, Actor Catalog |
+| Data | Data Entity Catalog, Data Component Catalog |
+| Application | Application Portfolio Catalog, Application Service Catalog |
+| Technology | Technology Standards Catalog, Technology Portfolio Catalog |
+
+### Type 2: Matrices
+
+**Definition:** A grid showing relationships *between* two sets of things — the *connections* in architecture.
+
+| Example Matrix | Relates |
+|----------------|---------|
+| Actor/Role Matrix | Business actors to their organizational roles |
+| Business Interaction Matrix | Business functions/units to each other |
+| Application/Organization Matrix | Applications to the business units they serve |
+| Application/Function Matrix | Applications to business functions they support |
+| Application/Technology Matrix | Applications to technology components they run on |
+| Gap Analysis Matrix | All capability changes (REAP) summarized by domain |
+| Data Entity/Application Matrix | Data entities to the applications that manage them |
+
+### Type 3: Diagrams
+
+**Definition:** A visual representation of architecture elements and relationships — the *pictures* of architecture.
+
+| Domain | Example Diagrams |
+|--------|-----------------|
+| Business | Value Chain Diagram, Business Process Diagram, Organization Chart, Business Capability Map, Value Stream Map |
+| Data | Conceptual Data Diagram, Logical Data Diagram, Data Dissemination Diagram, Data Lifecycle Diagram |
+| Application | Application Communication Diagram, Application/User Location Diagram, Process/Application Realization Diagram |
+| Technology | Environment & Locations Diagram, Network Computing Diagram, Platform Decomposition Diagram, Environments & Locations Diagram |
+
+---
+
+## 5. Building Blocks — ABB vs SBB
+
+A **Building Block** is a reusable, replaceable component of business or technology capability. Like a LEGO brick: defined interfaces, interchangeable, some generic (ABB), some specific (SBB).
+
+**Properties of a good building block:**
+- Defined boundary (clear scope)
+- Published interfaces (explicit interactions)
+- Interoperability (works with other building blocks)
+- Replaceable (can swap one SBB for another without architectural impact)
+
+| Attribute | ABB — Architecture Building Block | SBB — Solution Building Block |
+|-----------|-----------------------------------|-------------------------------|
+| **What it defines** | WHAT capability is needed (abstract) | HOW it is implemented (concrete) |
+| **Technology-specific** | No — technology-independent | Yes — product/version-specific |
+| **Resides in** | Architecture Continuum | Solutions Continuum |
+| **ADM phase** | Phases B, C, D (design phases) | Phase E (solution identification) |
+| **Example (Identity)** | "Authentication & Authorization Service" | "Azure Active Directory B2C with MFA" |
+| **Example (Data)** | "Enterprise Data Warehouse" | "Snowflake on AWS eu-west-1" |
+| **Example (Integration)** | "API Management Gateway" | "Kong Gateway 3.4 on Kubernetes" |
+| **Example (Messaging)** | "Asynchronous Messaging Bus" | "Apache Kafka 3.5 cluster" |
+
+**Transition from ABB to SBB:**
+```
+PHASE B/C/D (Design):          PHASE E (Solution identification):
+ABB "Authentication Service"   → SBB "Okta Identity Cloud v18.12"
+ABB "Document Management"      → SBB "Microsoft SharePoint Online"
+ABB "Core Banking Platform"    → SBB "Temenos Transact v.24"
+ABB "Analytics Platform"       → SBB "Databricks on Azure"
+```
+
+**Make / Buy / Reuse decision for SBBs (Phase E):**
+- **Make** — build custom (when no available product meets the ABB spec)
+- **Buy** — procure commercial off-the-shelf (COTS) or SaaS
+- **Reuse** — leverage an existing SBB from the Repository (Solutions Continuum)
+
+---
+
+## 6. Architecture Content Metamodel
+
+The **Architecture Content Metamodel** (Part IV, Section 30 of the TOGAF Standard) defines the entity types and relationships between content objects. It provides:
+
+- A formal taxonomy of what architects describe
+- The relationships between entity types (e.g., "Actor *plays* Role", "Application *realizes* Function")
+- Extensibility — organizations can extend the metamodel for sector-specific content
+
+**Core entity types in the Metamodel:**
+
+| Layer | Core Entities |
+|-------|--------------|
+| **Motivation** | Driver, Goal, Objective, Measure, Principle |
+| **Business** | Actor, Role, Function, Process, Service, Event, Product, Contract |
+| **Data** | Data Entity, Logical Data Component, Physical Data Component |
+| **Application** | Application Component, Logical/Physical, Service, Interface |
+| **Technology** | Node, Location, Network, Communication Path, Platform Service |
+| **Implementation** | Work Package, Deliverable, Gap, Constraint |
+
+---
+
+## 7. Relationship Between Layers — Worked Example
+
+```
+DELIVERABLE: Architecture Definition Document (Phase B — Business Architecture section)
+
+├── ARTIFACT: Business Capability Catalog
+│     Lists: Customer Management, Product Catalogue, Order Fulfilment, Financial Reporting
+│     Each capability = one ABB in the Architecture Continuum
+
+├── ARTIFACT: Business Capability Map (Diagram)
+│     Visual heat map showing capability maturity across the enterprise
+│     Each cell = an ABB; red = eliminate; green = retain; amber = promote
+
+├── ARTIFACT: Business Process / Capability Matrix
+│     Shows which processes support which capabilities
+│     Identifies gaps in capability coverage
+
+└── ARTIFACT: Value Chain Diagram
+      Identifies primary and support activities
+      Each value-adding activity = candidate ABB
 ```
 
 ---
 
-## 4. Artifacts — Three Types
+## 8. Content Framework in Each ADM Phase
 
-An **Artifact** is a specific work product within a deliverable. If a deliverable is a finished
-house, artifacts are the drawings, floor plans, and wiring diagrams inside it.
-
-```
-+------------------+  +------------------+  +------------------+
-|    CATALOGS      |  |    MATRICES      |  |    DIAGRAMS      |
-| Lists of things  |  | Relationships    |  | Visual pictures  |
-|                  |  | between things   |  |                  |
-| Technology Std   |  | Actor/Role       |  | Value Chain      |
-| App Portfolio    |  | App/Tech         |  | Process Flow     |
-| Data Entities    |  | Data/App         |  | Network          |
-| Business Services|  | Gap Analysis     |  | Capability Map   |
-+------------------+  +------------------+  +------------------+
-```
-
-- **Catalog** = list of things (e.g., Application Portfolio Catalogue).
-- **Matrix** = relationships between things (e.g., Gap Analysis Matrix, RACI).
-- **Diagram** = visual representation (e.g., Application Communication Diagram).
-
-**Artifacts by domain (examples):**
-
-| Domain | Catalog | Matrix | Diagram |
-|--------|---------|--------|---------|
-| Business | Business Capability | Actor/Role | Value Chain |
-| Data | Data Entity | Data Entity/Function | Logical Data |
-| Application | Application Portfolio | Application/Organization | App Communication |
-| Technology | Technology Standards | Application/Technology | Network Computing |
+| Phase | Typical Artifacts Produced |
+|-------|---------------------------|
+| **A** | Stakeholder Map, Architecture Vision diagram, value chain overview |
+| **B** | Business Capability Catalog, Business Service Catalog, Process Flow Diagrams, Business Interaction Matrix, Org Charts |
+| **C Data** | Data Entity Catalog, Logical Data Diagram, Data Dissemination Diagram, Data Entity/Application Matrix |
+| **C Application** | Application Portfolio Catalog, Application Communication Diagram, Application/Organization Matrix |
+| **D** | Technology Standards Catalog, Network Computing Diagram, Application/Technology Matrix, Platform Decomposition Diagram |
+| **E** | Architecture Roadmap (diagram), Work Package definitions, Project Context Diagram, Transition Architecture diagrams |
+| **F** | Implementation & Migration Plan (document), prioritized roadmap views |
+| **G** | Compliance Assessment matrix, Architecture Contract documents |
+| **H** | Change Request documents, updated Architecture Landscape diagrams |
 
 ---
 
-## 5. Building Blocks (ABB vs SBB)
+## 9. Real-World Examples
 
-A **Building Block** is a reusable, replaceable component of business or technology capability —
-like a LEGO brick: defined interfaces, interchangeable, some generic, some specific.
-
-| Type | Name | Defines | Example |
-|------|------|---------|---------|
-| **ABB** | Architecture Building Block | *WHAT* capability is needed | "Authentication Service" |
-| **SBB** | Solution Building Block | *HOW* it is implemented (a product) | "Okta Identity Platform v19" |
-
-```
-ABSTRACT                       CONCRETE
-  ABB      --- realized by --->  SBB
-"Authentication Service"        "Azure Active Directory"
-"Data Warehouse"                "Snowflake on AWS"
-"API Gateway"                   "Kong Gateway 3.4"
-```
-
-A good building block has: a **defined boundary**, **published interfaces**,
-**interoperability**, and **replaceability**. ABBs appear in Phases B–D; SBBs emerge in Phase E.
+| Industry | Phase | Artifacts | Building Blocks |
+|----------|-------|-----------|-----------------|
+| **Banking (Phase D ADD)** | Technology | Technology Standards Catalog + Application/Technology Matrix + Network Computing Diagram | ABB "Core Banking Platform" → SBB "Temenos Transact on Azure" |
+| **Healthcare (Phase C ADD)** | Data + Application | Data Entity Catalog (Patient, Encounter, Prescription) + Logical Data Diagram + App Communication Diagram | ABB "Patient Identity" → SBB "NHS PDS (Personal Demographics Service)" |
+| **Retail (Phase E Roadmap)** | Opportunities | Application Portfolio Catalog + Project Context Diagram + Transition Architecture diagrams | ABB "Order Management" → SBB "IBM Sterling OMS v10.0" |
+| **Government (Phase G)** | Governance | Architecture Compliance Assessment matrix + per-service Gap Analysis matrix | ABB "Citizen Identity" → SBB "GOV.UK Verify / DI" |
+| **Insurance (Phase B ADD)** | Business | Business Capability Map + Value Stream diagrams + Actor/Role Matrix | ABB "Claims Processing" → SBB "Majesco Claims v7" |
 
 ---
 
-## 6. Relationship Between Layers
-
-```
-DELIVERABLE: Architecture Definition Document (Phase B)
-  +-- ARTIFACT: Business Capability Catalogue   -> each capability is an ABB
-  +-- ARTIFACT: Value Chain Diagram             -> business services as ABBs
-  +-- ARTIFACT: Business Process/Service Matrix  -> shows ABB relationships
-```
-
----
-
-## 7. Real-World Examples
-
-- **Banking (Phase D ADD):** Technology Standards Catalogue + Application/Technology Matrix +
-  Network Computing Diagram. ABB "Core Banking Platform" → SBB "Temenos Transact".
-- **Healthcare (Phase C ADD):** Data Entity Catalogue (Patient, Encounter, Prescription) +
-  Logical Data Diagram + App Communication Diagram. ABB "Patient Identity Service" → SBB "NHS PDS".
-- **Retail (Phase E Roadmap):** Application Portfolio Catalogue + Project Context Diagram.
-  ABB "Order Management" → SBB "IBM Sterling OMS".
-- **Government (Phase G):** Architecture Compliance Assessment matrix + per-service Gap Analysis.
-
----
-
-## 8. Common Mistakes
+## 10. Common Mistakes
 
 | Mistake | Correct Approach |
 |---------|-----------------|
 | Confusing deliverables and artifacts | A deliverable *contains* artifacts; artifacts are never standalone contractual items |
-| Producing artifacts nobody asked for | Tailor content to agreed viewpoints |
-| Missing ABB vs SBB difference | ABBs in B–D; SBBs emerge in Phase E |
-| Too many catalogs, too few diagrams | Balance all three artifact types per audience |
-| No building-block reuse | Store and share building blocks in the Repository |
-| Treating Content Framework as the Repository | They are different structures |
+| Treating the ADD as the only deliverable | Each phase produces multiple deliverables (ADD is the primary one for B/C/D) |
+| Producing artifacts nobody asked for | Tailor content to agreed viewpoints and stakeholder concerns |
+| Missing the ABB→SBB distinction | ABBs in design phases B/C/D; SBBs emerge in Phase E via make/buy/reuse |
+| Too many catalogs, too few diagrams | Balance all three artifact types for different audiences |
+| No building-block reuse | Store and share building blocks in the Architecture Repository Solutions Continuum |
+| Treating Content Framework as the Repository | Framework = classification; Repository = storage |
+| ADD not updated through H | ADD is a living document; updated at every phase and by Phase H changes |
 
 ---
 
-## 9. Foundation Exam Questions
+## 11. Frequently Confused Concepts
 
-**Q1.** Which BEST describes a Deliverable?
-- A) A catalog of technology standards
+1. **Deliverable vs Artifact** — A deliverable is the formally reviewed, contractual output (e.g., ADD); an artifact is a granular component within it (e.g., Application Portfolio Catalog). Artifacts are never contractual in isolation.
+2. **ADD vs Architecture Requirements Specification** — ADD is descriptive (what it IS); Specification is prescriptive (what it must DO and how well). Both are produced in Phases B–D and both used in Phase G compliance.
+3. **ABB vs SBB** — ABBs are technology-independent capability definitions (WHAT); SBBs are product-specific implementations (HOW). ABBs → SBBs as design → solution.
+4. **Content Framework vs Content Metamodel** — Framework = structural categories (deliverables/artifacts/BBs); Metamodel = detailed entity types and relationships within those categories.
+5. **Content Framework vs Architecture Repository** — Framework classifies what you create; Repository stores it.
+
+---
+
+## 12. Foundation Exam Questions
+
+**Q1.** Which BEST describes a Deliverable in TOGAF?
+- A) A catalog of technology standards approved for use
 - B) A diagram of application interactions
-- C) **A work product contractually agreed and reviewed at the end of an ADM phase** ✓
-- D) A reusable component of architecture
+- C) **A work product formally agreed between architect and sponsor, reviewed and signed off at the end of an ADM phase** ✓
+- D) A reusable component of architecture capability
 
 **Q2.** Which is an example of an Artifact?
-- A) Architecture Vision  B) Statement of Architecture Work  C) **Application Communication Diagram** ✓  D) Architecture Contract
+- A) Architecture Vision
+- B) Statement of Architecture Work
+- C) **Application Communication Diagram** ✓
+- D) Architecture Contract
 
-**Q3.** Main difference between an ABB and an SBB?
-- A) ABBs for business, SBBs for technology
-- B) **ABBs define what capability is needed; SBBs define how it is implemented with a specific product** ✓
-- C) ABBs in Phase A; SBBs in Phase B
-- D) No meaningful difference
+**Q3.** What is the main difference between an ABB and an SBB?
+- A) ABBs are for business domains; SBBs are for technology domains
+- B) **ABBs define WHAT capability is needed (technology-independent); SBBs define HOW it is implemented with a specific product or version** ✓
+- C) ABBs are produced in Phase A; SBBs in Phase B
+- D) There is no meaningful difference
 
-**Q4.** Which is NOT an artifact type?
-- A) Catalog  B) Matrix  C) Diagram  D) **Deliverable** ✓
+**Q4.** Which is NOT one of the three artifact types in TOGAF?
+- A) Catalog
+- B) Matrix
+- C) Diagram
+- D) **Deliverable** ✓
 
 **Q5.** The ADD is PRIMARILY produced during which phases?
-- A) Preliminary, A  B) **B, C, D** ✓  C) E, F  D) G, H
+- A) Preliminary and Phase A
+- B) **Phases B, C, and D** ✓
+- C) Phases E and F
+- D) Phases G and H
 
-**Q6.** A Gap Analysis Matrix is which artifact type?
-- A) Catalogue  B) Diagram  C) **Matrix** ✓  D) Deliverable
+**Q6.** A Gap Analysis Matrix is which type of artifact?
+- A) Catalog
+- B) Diagram
+- C) **Matrix** ✓
+- D) It is a deliverable, not an artifact
+
+**Q7.** The Architecture Content Metamodel primarily defines:
+- A) The sequence of ADM phases
+- B) **The entity types and relationships between content objects in architecture** ✓
+- C) The governance rules for Phase G
+- D) The classification of assets in the Enterprise Continuum
+
+**Q8.** When do ABBs transition to SBBs in the ADM?
+- A) In Phase B during Business Architecture development
+- B) In Phase D during Technology Architecture development
+- C) **In Phase E — Opportunities & Solutions, during make/buy/reuse decisions** ✓
+- D) In Phase G during compliance reviews
+
+**Q9.** An Application Portfolio Catalog is what type of artifact?
+- A) Matrix
+- B) **Catalog** ✓
+- C) Diagram
+- D) Deliverable
+
+**Q10.** Which document provides prescriptive (measurable) requirements that complement the ADD?
+- A) Architecture Vision
+- B) **Architecture Requirements Specification** ✓
+- C) Statement of Architecture Work
+- D) Architecture Contract
 
 ---
 
-## 10. Practitioner Scenario
+## 13. Practitioner Scenario
 
-**Scenario:** An architect must document, for a logistics CTO, which applications run on which
-servers, which apps are being decommissioned, and which are being introduced (Phase C work).
-Which artifacts BEST address this?
+**Scenario:** An architect must document, for a logistics CTO, which applications run on which servers, which apps are being decommissioned, and which new ones are being introduced (Phase C/D work). Which combination of artifacts BEST addresses this?
 
-- A) Business Capability Catalogue and Value Chain Diagram
-- B) **Application Portfolio Catalogue and Application/Technology Matrix** ✓
-- C) Data Entity Catalogue and Conceptual Data Diagram
+- A) Business Capability Catalog and Value Chain Diagram
+- B) **Application Portfolio Catalog (listing current/planned/decommissioning apps) and Application/Technology Matrix (mapping apps to the servers/platforms they run on)** ✓
+- C) Data Entity Catalog and Conceptual Data Diagram
 - D) Statement of Architecture Work and Architecture Contract
 
-**Why B:** The Application Portfolio Catalogue lists current/planned applications (including
-decommissioning status); the Application/Technology Matrix maps applications to the servers and
-technology they run on.
+**Why B:** The Application Portfolio Catalog (a catalog artifact) inventories all applications with their status (current, planned, retiring); the Application/Technology Matrix (a matrix artifact) maps each application to the technology components it runs on. Together, they answer exactly the CTO's question.
 
 ---
 
-## 11. Interview Questions
+## 14. Interview Questions
 
-1. **Difference between a deliverable and an artifact?** — Deliverables are formally signed off;
-   artifacts are granular components (catalogs/matrices/diagrams) within them.
-2. **Name the three artifact types.** — Catalog (list), Matrix (relationships), Diagram (visual).
-3. **What is the ADD and when is it produced?** — Container deliverable for B–D holding baseline,
-   target, gap analysis, and views.
-4. **ABB vs SBB with an example?** — "Authentication Service" (ABB) → "Okta" (SBB).
-5. **Content Framework vs Content Metamodel?** — Framework = overall structure of outputs;
-   Metamodel = detailed relationships between content types.
+1. **What is the difference between a deliverable and an artifact?** — Deliverables are formally signed off and contractually agreed; artifacts are granular components (catalogs/matrices/diagrams) within deliverables that support their content.
+2. **Name the three artifact types and give an example of each.** — Catalog (Application Portfolio Catalog), Matrix (Application/Technology Matrix), Diagram (Application Communication Diagram).
+3. **What is the ADD and when is it produced?** — Primary container deliverable for Phases B, C, D; holds baseline and target architecture across all four BDAT domains plus gap analysis and architecture views.
+4. **Explain ABBs vs SBBs with an example.** — "Authentication Service" (ABB — WHAT, defined in Phase B/C) → "Okta Identity Cloud" (SBB — HOW, selected in Phase E via make/buy/reuse).
+5. **What is the Content Metamodel?** — The formal entity-type model defining exactly what architects describe (actors, roles, processes, services, data entities, application components, technology nodes) and the relationships between them; extends the Content Framework with precise semantics.
 
 ---
 
-## 12. Five-Minute Revision Sheet
+## 15. Five-Minute Revision Sheet
 
 ```
 +======================================================================+
@@ -236,16 +395,28 @@ technology they run on.
 | THREE WORK-PRODUCT TYPES:                                            |
 |   Deliverable  = formally signed off (Vision, ADD, SoAW, Contract)  |
 |   Artifact     = granular product (Catalog / Matrix / Diagram)      |
-|   Building Block = reusable capability (ABB = what / SBB = how)      |
+|   Building Block = reusable capability (ABB = WHAT / SBB = HOW)     |
 +----------------------------------------------------------------------+
 | THREE ARTIFACT TYPES:                                                |
-|   Catalog = list · Matrix = relationships · Diagram = visual         |
+|   Catalog = list of things (Application Portfolio Catalog)           |
+|   Matrix  = relationships between things (App/Technology Matrix)    |
+|   Diagram = visual picture (Application Communication Diagram)       |
 +----------------------------------------------------------------------+
-| ADD (Phases B-D) = Baseline + Target + Gap Analysis + Views          |
+| ADD (Phases B+C+D) = Baseline + Target + Gap Analysis + Views        |
+|   ADD = descriptive (what it IS)                                    |
+|   Arch Requirements Spec = prescriptive (what it must DO)           |
++----------------------------------------------------------------------+
+| ABB → SBB TRANSITION in Phase E (make / buy / reuse):               |
+|   ABB "API Gateway" → SBB "Kong Gateway 3.4 on Kubernetes"          |
+|   ABBs in Architecture Continuum · SBBs in Solutions Continuum       |
 +----------------------------------------------------------------------+
 | EXAM TRAPS:                                                          |
-|   x Artifact != Deliverable (artifacts are components)              |
+|   x Artifact != Deliverable (artifact is component; deliverable is  |
+|     the formal, contractual output that contains artifacts)         |
 |   x Building blocks span all BDAT, not only IT                     |
 |   x Content Framework != Architecture Repository                    |
+|   x ABBs in Phases B/C/D; SBBs emerge in Phase E                  |
 +======================================================================+
+
+SOURCE: https://pubs.opengroup.org/togaf-standard/arch-content/
 ```
