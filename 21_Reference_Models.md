@@ -1,209 +1,804 @@
 # 21 — Reference Models (TRM and III-RM)
 
 > **TOGAF 10 — Consolidated Study Guide** · Foundation & Practitioner
-> Merged from: `Session_20_Reference_Models.md`
+> **Official Source:** https://pubs.opengroup.org/togaf-standard/arch-content/chap32.html
+> **Supporting Reference:** https://pubs.opengroup.org/togaf-standard/arch-content/ · https://www.opengroup.org/togaf
 
 ---
 
-## 1. Definition
+## 1. Definition and Purpose of TOGAF Reference Models
 
-TOGAF provides two **Foundation Architecture** reference models — the most generic, universally
-applicable patterns, valid for any enterprise in any industry (left end of the Enterprise
-Continuum):
+TOGAF provides two **Foundation Architecture** reference models — the most generic, universally applicable architecture patterns, valid for any enterprise in any industry. They represent the leftmost end of the **Enterprise Continuum** (most generic, most reusable).
 
-- **Technical Reference Model (TRM)** — the technology **platform** taxonomy.
-- **Integrated Information Infrastructure Reference Model (III-RM)** — the information
-  **integration** model enabling **Boundaryless Information Flow**.
-
-> **Key relationship: the III-RM sits ON TOP of the TRM** — complementary, not competing.
-
----
-
-## 2. Technical Reference Model (TRM)
-
-Describes a generic technology platform in three layers:
+A **Reference Model** in TOGAF is a standardised collection of pre-built Architecture Building Blocks (ABBs) that provides a starting point for developing enterprise architectures, eliminating the need to design common capability structures from scratch.
 
 ```
-+-------------------------------------------+
-|          BUSINESS APPLICATIONS            |  top: user-facing capabilities
-+-------------------------------------------+
-|          APPLICATION SOFTWARE             |  middle: business applications
-+-------------------------------------------+
-|   [ Application Platform Interface (API) ] |  <- boundary
-+-------------------------------------------+
-|          APPLICATION PLATFORM             |  bottom: OS, network, storage,
-|   (infrastructure / OS / network /        |  data mgmt, transaction, security
-|    data mgmt / security services)         |
-+-------------------------------------------+
-|   [ Communications Infrastructure IF ]     |  <- network boundary
-+-------------------------------------------+
+REFERENCE MODELS IN THE ENTERPRISE CONTINUUM
+==============================================
+
+  Most Generic                                        Most Specific
+  ◄─────────────────────────────────────────────────────────────────►
+
+  Foundation        Common Systems      Industry-Specific    Org-Specific
+  Architecture      Architecture        Architecture         Architecture
+  ─────────────     ──────────────      ─────────────────    ────────────
+  TRM               Cross-industry      Banking Platform     ACME Corp
+  III-RM            platforms           HL7 FHIR Model       Tech Stack
+
+  ↑ TRM and III-RM live here
+  (pre-built, universally applicable ABB collections)
 ```
 
-- **Application Platform Interface (API)** — the conceptual boundary between platform and
-  application (NOT REST/SOAP — a defined interface boundary).
-- **Primary Phase D use: a COMPLETENESS CHECKLIST** — compare your Technology Architecture against
-  the TRM taxonomy to find omitted components. It is **not** a vendor selection guide.
+**Why Reference Models matter:**
+- Provide a **common vocabulary** for architecture discussions
+- Reduce architecture design time by offering pre-built ABB starting points
+- Enable **comparison** between organisational architectures and a neutral standard
+- Support **interoperability** by encouraging adoption of standard ABB taxonomy
+- Serve as the **foundation level** of the Architecture Repository
+
+The two TOGAF Reference Models:
+1. **Technical Reference Model (TRM)** — the technology platform taxonomy
+2. **Integrated Information Infrastructure Reference Model (III-RM)** — the information integration model
+
+> **Critical relationship: the III-RM sits ON TOP of the TRM** — they are complementary, not competing. The TRM provides the platform; the III-RM provides the information integration services that run on that platform.
 
 ---
 
-## 3. Integrated Information Infrastructure Reference Model (III-RM)
+## 2. The Technical Reference Model (TRM) — Complete Specification
 
-Addresses **Boundaryless Information Flow** — seamless information sharing across organizational,
-geographic, and technology boundaries. Three layers:
+### 2.1 Purpose and Scope
+
+The **Technical Reference Model (TRM)** is TOGAF's foundational taxonomy of technology services. It describes the full set of technology platform services that any enterprise computing environment requires, organised into a coherent, two-dimensional structure.
+
+> **Official definition:** "A fundamental architecture upon which more specific architectures can be based. The TOGAF TRM provides a model and taxonomy of generic platform services."
+
+The TRM serves three primary purposes:
+1. **Taxonomy** — a standard vocabulary for all technology services
+2. **Reference** — a starting point for Phase D (Technology Architecture)
+3. **Comparison** — enables organisations to assess their technology landscape against a standard
+
+### 2.2 The TRM Two-Dimensional Structure
+
+The TRM is structured across two dimensions:
 
 ```
-+-------------------------------------------+
-|          BUSINESS APPLICATIONS            |  generate & consume information
-+-------------------------------------------+
-|   SHARED INFORMATION INFRASTRUCTURE       |  middleware, integration, messaging,
-|          (middleware)                     |  data exchange
-+-------------------------------------------+
-|          PLATFORM INFRASTRUCTURE          |  technical foundation (~ TRM's platform)
-+-------------------------------------------+
+TECHNICAL REFERENCE MODEL — STRUCTURAL OVERVIEW
+=================================================
+
+  ┌─────────────────────────────────────────────────────────────────────┐
+  │                    BUSINESS APPLICATIONS                            │
+  │         (the applications that deliver business value)              │
+  └─────────────────────────────────────────────────────────────────────┘
+                                  │
+                   uses / depends upon
+                                  │
+  ┌─────────────────────────────────────────────────────────────────────┐
+  │                  APPLICATION PLATFORM                                │
+  │                                                                     │
+  │  ┌─────────────┐ ┌──────────────┐ ┌──────────────┐ ┌────────────┐  │
+  │  │ Data        │ │ Transaction  │ │ Network      │ │ Operating  │  │
+  │  │ Management  │ │ Processing   │ │ Services     │ │ System     │  │
+  │  │ Services    │ │ Services     │ │              │ │ Services   │  │
+  │  └─────────────┘ └──────────────┘ └──────────────┘ └────────────┘  │
+  │  ┌─────────────┐ ┌──────────────┐ ┌──────────────┐ ┌────────────┐  │
+  │  │ Security    │ │ Location &   │ │ User         │ │ System     │  │
+  │  │ Services    │ │ Directory    │ │ Interface    │ │ Management │  │
+  │  │             │ │ Services     │ │ Services     │ │ Services   │  │
+  │  └─────────────┘ └──────────────┘ └──────────────┘ └────────────┘  │
+  │  ┌─────────────┐ ┌──────────────┐ ┌──────────────┐ ┌────────────┐  │
+  │  │ Software    │ │ Graphics &   │ │ Distributed  │ │ Data       │  │
+  │  │ Engineering │ │ Imaging      │ │ Computing    │ │ Interchange│  │
+  │  │ Services    │ │ Services     │ │ Services     │ │ Services   │  │
+  │  └─────────────┘ └──────────────┘ └──────────────┘ └────────────┘  │
+  └─────────────────────────────────────────────────────────────────────┘
+                                  │
+                 connects through / runs on
+                                  │
+  ┌─────────────────────────────────────────────────────────────────────┐
+  │              COMMUNICATIONS INFRASTRUCTURE                          │
+  │   (network protocols, connectivity, physical infrastructure)        │
+  └─────────────────────────────────────────────────────────────────────┘
 ```
 
-Primary use: **Phase C** information integration architecture.
+### 2.3 The Twelve TRM Service Categories — Complete Detail
 
----
+The Application Platform of the TRM contains **12 service categories**, each representing a cluster of related technology ABBs:
 
-## 4. How They Relate
+| # | Service Category | Key Functions | Modern Examples (SBBs) |
+|---|-----------------|---------------|----------------------|
+| 1 | **Data Management Services** | Database management, data storage, query processing, data lifecycle | Oracle DB, PostgreSQL, MongoDB, Snowflake |
+| 2 | **Data Interchange Services** | Data format conversion, message translation, data mapping | Apache Kafka, MuleSoft, IBM MQ |
+| 3 | **Transaction Processing Services** | ACID transactions, distributed transactions, two-phase commit | Java EE, .NET Framework, Spring Boot |
+| 4 | **Network Services** | Name resolution, remote access, routing, protocol management | DNS, VPN, SD-WAN, Load Balancers |
+| 5 | **Operating System Services** | Process management, memory management, file systems, scheduling | Linux (RHEL, Ubuntu), Windows Server |
+| 6 | **Security Services** | Authentication, authorisation, encryption, audit logging, certificate management | Active Directory, HashiCorp Vault, Okta |
+| 7 | **Location and Directory Services** | Directory lookup, naming services, resource discovery | LDAP, Active Directory, Consul, Kubernetes DNS |
+| 8 | **User Interface Services** | Display management, windowing, rendering, accessibility | React, Angular, Vue.js, HTML5 browsers |
+| 9 | **System Management Services** | Configuration management, monitoring, alerting, capacity management | Prometheus, Grafana, Ansible, Terraform |
+| 10 | **Software Engineering Services** | Development tools, build systems, testing frameworks, version control | Git, Jenkins, Maven, JUnit, Sonar |
+| 11 | **Graphics and Imaging Services** | Image rendering, graphics processing, visualisation | GPU drivers, OpenGL, DirectX, WebGL |
+| 12 | **Distributed Computing Services** | Remote procedure calls, object brokering, distributed coordination | gRPC, ZooKeeper, etcd, Kubernetes API |
 
-```
-     III-RM  (information integration layer)
-        |  sits ON TOP of
-     TRM     (technology platform)
-```
+### 2.4 The TRM Interface Layer
 
-- TRM = the platform; III-RM = the integration layer running on that platform.
-- III-RM's *Platform Infrastructure* ≈ TRM's *Application Platform*.
-- Both are Foundation Architecture → customized into Common Systems → Industry-Specific →
-  Organisation-Specific.
-
----
-
-## 5. Boundaryless Information Flow
-
-The III-RM's mission: information flows freely across boundaries — **not** "everything accessible to
-everyone" (access control, security, privacy still apply). The Shared Information Infrastructure
-layer decouples information producers from consumers.
-
----
-
-## 6. Real-World Examples
-
-- **Banking:** Phase D architect checks the platform design against the TRM → discovers missing
-  network-management and monitoring services.
-- **Insurance:** III-RM guides an integration bus so claims, policy, and CRM systems share data
-  (Boundaryless Information Flow) rather than point-to-point custom code.
-- **Government:** TRM customized into an Organisation-Specific technology reference for a department.
-
----
-
-## 7. Common Mistakes
-
-| Mistake | Correct Approach |
-|---------|-----------------|
-| III-RM is an alternative to TRM | Complementary — **III-RM sits on top of TRM** |
-| TRM = vendor selection guide | TRM = **completeness checklist** |
-| Boundaryless Info Flow = TRM | It's the **III-RM** |
-| TRM/III-RM are Organisation-Specific | Both are **Foundation Architecture** |
-| III-RM middle layer = Application Software | It's the **Shared Information Infrastructure** |
-
----
-
-## 8. Frequently Confused Concepts
-
-1. **TRM vs III-RM** — technology platform vs information integration.
-2. **TRM Application Platform vs III-RM Platform Infrastructure** — same underlying foundation,
-   different framing.
-3. **Foundation vs Common Systems Architecture** — most generic vs cross-industry level.
-4. **TRM API vs REST/SOAP** — a conceptual interface boundary vs a protocol.
-5. **Completeness checklist vs selection guide** — what categories to address vs which products to
-   buy.
-
----
-
-## 9. Foundation Exam Questions
-
-**Q1.** Primary Phase D use of the TRM: **a completeness checklist** ✓
-
-**Q2.** The III-RM addresses **Boundaryless Information Flow** ✓
-
-**Q3.** Relationship: **complementary — III-RM sits on top of the TRM** ✓
-
-**Q4.** Both sit at the **Foundation Architecture** level ✓
-
-**Q5.** The III-RM's middle layer is **Shared Information Infrastructure** ✓
-
-**Q6.** Boundaryless Information Flow is **the vision that information flows freely across boundaries,
-addressed by the III-RM** ✓
-
-**Q7.** The TRM's API is **the interface boundary between Application Platform and Application
-Software** ✓
-
-**Q8.** In Phase D the TRM is used **as a completeness checklist against its taxonomy** ✓
-
-**Q9.** Both are Foundation Architecture because **they are the most generic, universally applicable
-patterns** ✓
-
-**Q10.** For designing the information integration layer, consult the **III-RM** ✓
-
----
-
-## 10. Practitioner Scenario
-
-**Scenario:** A Phase D Technology Architecture looks complete for compute and storage but the
-programme keeps hitting integration failures where systems can't share data. Which model addresses
-each concern?
-
-- A) Use the TRM for both
-- B) **Use the TRM as a completeness checklist for the platform (compute/storage/network/security),
-  and the III-RM for the information integration layer enabling Boundaryless Information Flow** ✓
-- C) Replace the TRM with the III-RM
-- D) Neither applies at Phase D
-
-**Why B:** Platform completeness is a TRM concern; cross-system information sharing is the III-RM's
-purpose, and the III-RM runs on top of the TRM.
-
----
-
-## 11. Interview Questions
-
-1. **What is the TRM and its Phase D use?** — Foundation technology-platform taxonomy used as a
-   completeness checklist.
-2. **What challenge does the III-RM address?** — Boundaryless Information Flow via shared information
-   infrastructure.
-3. **How do TRM and III-RM relate?** — Complementary; III-RM sits on top of the TRM.
-4. **What is Boundaryless Information Flow?** — Information flows freely across boundaries (with
-   security still applying).
-5. **Why Foundation Architecture?** — Most generic, universally applicable starting points.
-
----
-
-## 12. Five-Minute Revision Sheet
+Between the Application Platform and Business Applications, the TRM defines an **Application Platform Interface (API)** layer:
 
 ```
-+======================================================================+
-|            REFERENCE MODELS (TRM & III-RM) — REVISION SHEET       |
-+======================================================================+
-| BOTH = Foundation Architecture (most generic; any enterprise)       |
-+----------------------------------------------------------------------+
-| TRM (Technical Reference Model):                                    |
-|   Purpose: technology platform taxonomy                            |
-|   Phase D use: COMPLETENESS CHECKLIST                              |
-|   Layers: Application Platform / Application Software / Business Apps|
-+----------------------------------------------------------------------+
-| III-RM (Integrated Info Infrastructure RM):                        |
-|   Purpose: BOUNDARYLESS INFORMATION FLOW                           |
-|   Phase C use: information integration architecture                |
-|   Layers: Business Apps / Shared Info Infrastructure / Platform Infra|
-+----------------------------------------------------------------------+
-| KEY: III-RM sits ON TOP of the TRM (complementary)                 |
-+----------------------------------------------------------------------+
-| EXAM TRAPS:                                                          |
-|   x III-RM is NOT an alternative to TRM (complementary)          |
-|   x TRM = completeness checklist, NOT vendor selection           |
-|   x Boundaryless Info Flow = III-RM, not TRM                      |
-|   x Both are Foundation, not Organisation-Specific               |
-+======================================================================+
+TRM INTERFACE LAYER
+====================
+
+  Business Applications
+         │
+         │ Application Platform Interface (API)
+         │ (the published contracts between applications and platform)
+         ▼
+  Application Platform
+  (the 12 service categories above)
+         │
+         │ Communications Infrastructure Interface (CII)
+         │ (the published contracts between platform and network)
+         ▼
+  Communications Infrastructure
+
+  KEY PRINCIPLE: Applications access platform services ONLY through
+  the API layer. This enforces:
+  • Technology Independence (change platform without changing apps)
+  • Interoperability (standard interfaces work across products)
+  • Substitutability (swap one platform SBB for another)
 ```
+
+---
+
+## 3. The Integrated Information Infrastructure Reference Model (III-RM)
+
+### 3.1 Purpose and Scope
+
+The **III-RM** extends the TRM with a set of ABBs specifically enabling **Boundaryless Information Flow** — the ability for information to flow freely, securely, and reliably across heterogeneous systems, organisations, and technical boundaries.
+
+> **Official definition:** "Supports the vision of Boundaryless Information Flow by providing a model and taxonomy for information integration services."
+
+The III-RM addresses the reality that most enterprises have:
+- Multiple heterogeneous systems that do not naturally communicate
+- Organisational silos preventing information sharing
+- Legacy systems with incompatible data formats
+- External partners needing controlled access to enterprise data
+
+The III-RM provides ABBs that bridge these gaps.
+
+### 3.2 Boundaryless Information Flow
+
+**Boundaryless Information Flow** is The Open Group's vision for the ideal information environment:
+
+```
+BOUNDARYLESS INFORMATION FLOW — THE VISION
+============================================
+
+  WITHOUT Boundaryless Information Flow:
+  ────────────────────────────────────────
+  ┌──────┐   ✗    ┌──────┐   ✗    ┌──────┐
+  │ ERP  │───────│ CRM  │───────│ SCM  │
+  │System│       │System│       │System│
+  └──────┘       └──────┘       └──────┘
+  Silos — no integration; manual re-entry; delays; errors
+
+  WITH Boundaryless Information Flow (III-RM):
+  ─────────────────────────────────────────────
+  ┌──────┐       ┌──────┐       ┌──────┐
+  │ ERP  │──────►│ III-RM ◄─────│ SCM  │
+  │System│       │ Integration  │System│
+  └──────┘  ┌───►│ Services  │  └──────┘
+             │   └──────┬────┘
+  ┌──────┐   │          │       ┌──────┐
+  │ CRM  ├───┘          └──────►│Portal│
+  │System│                      │System│
+  └──────┘                      └──────┘
+  Integrated — information flows freely; single source of truth
+```
+
+### 3.3 III-RM Structure — Full Architecture
+
+```
+III-RM COMPLETE STRUCTURE
+==========================
+
+  ┌─────────────────────────────────────────────────────────────────────┐
+  │                        BUSINESS APPLICATIONS                        │
+  │   ┌───────────────────┐  ┌───────────────────┐  ┌───────────────┐  │
+  │   │  Brokering        │  │  Vertical          │  │Infrastructure │  │
+  │   │  Applications     │  │  Applications      │  │Applications   │  │
+  │   │  ─────────────    │  │  ─────────────     │  │────────────── │  │
+  │   │  Knowledge Mgmt   │  │  Industry-Specific │  │Sys Management │  │
+  │   │  Collaboration    │  │  ERP / SCM / CRM   │  │Network Mgmt   │  │
+  │   └───────────────────┘  └───────────────────┘  └───────────────┘  │
+  └───────────────────────────────────────┬─────────────────────────────┘
+                                          │
+  ┌─────────────────────────────────────────────────────────────────────┐
+  │          INTEGRATED INFORMATION INFRASTRUCTURE (III)                 │
+  │                                                                     │
+  │  ┌──────────────────────────────────────────────────────────────┐   │
+  │  │   Portal / Identity Services                                  │   │
+  │  │   (single sign-on, unified portal, user personalisation)     │   │
+  │  └──────────────────────────────────────────────────────────────┘   │
+  │  ┌──────────────────────────────────────────────────────────────┐   │
+  │  │   Content Management Services                                 │   │
+  │  │   (document management, records management, digital assets)  │   │
+  │  └──────────────────────────────────────────────────────────────┘   │
+  │  ┌──────────────────────────────────────────────────────────────┐   │
+  │  │   Information Discovery Services                              │   │
+  │  │   (search, cataloguing, metadata management)                 │   │
+  │  └──────────────────────────────────────────────────────────────┘   │
+  │  ┌──────────────────────────────────────────────────────────────┐   │
+  │  │   Integration Services                                        │   │
+  │  │   (message brokering, data transformation, orchestration,   │   │
+  │  │    process integration, directory services)                  │   │
+  │  └──────────────────────────────────────────────────────────────┘   │
+  └───────────────────────────────────────┬─────────────────────────────┘
+                                          │
+  ┌─────────────────────────────────────────────────────────────────────┐
+  │                    APPLICATION PLATFORM (TRM)                       │
+  │                 (12 service categories from TRM)                    │
+  └─────────────────────────────────────────────────────────────────────┘
+                                          │
+  ┌─────────────────────────────────────────────────────────────────────┐
+  │                COMMUNICATIONS INFRASTRUCTURE                        │
+  └─────────────────────────────────────────────────────────────────────┘
+```
+
+### 3.4 The Four III-RM Service Clusters — Complete Detail
+
+| III-RM Service Cluster | Sub-Services | Modern SBB Examples |
+|------------------------|-------------|-------------------|
+| **Portal / Identity Services** | Single Sign-On (SSO), Federated Identity, User Personalisation, Role-Based Access | Okta, Azure AD B2C, Ping Identity, Keycloak |
+| **Content Management Services** | Document Management, Records Management, Digital Asset Management, Web Content Management | SharePoint, Documentum, Contentful, Adobe Experience Manager |
+| **Information Discovery Services** | Enterprise Search, Metadata Management, Data Catalogue, Knowledge Graph | Elasticsearch, Alation, Collibra, Apache Atlas |
+| **Integration Services** | Message Brokering, Data Transformation, Process Orchestration, Event Streaming, API Management | Apache Kafka, MuleSoft, Dell Boomi, Kong, Apache Camel |
+
+---
+
+## 4. Comparing TRM and III-RM — The Definitive Distinction
+
+```
+TRM vs III-RM — DEFINITIVE COMPARISON
+========================================
+
+  DIMENSION              TRM                        III-RM
+  ──────────────────     ────────────────────────   ────────────────────────
+  Focus                  Technology PLATFORM         Information INTEGRATION
+  Scope                  Infrastructure services     Application integration
+  Answers                "What platform do I need?"  "How do I connect systems?"
+  Position               Foundation layer            Sits ABOVE the TRM
+  Granularity            Platform services           Integration patterns
+  Primary user           Technology Architect        Integration Architect
+  ADM Phase              Phase D (Technology Arch)   Phase C (App Arch) + D
+  Goal                   Technology platform clarity Boundaryless Info Flow
+  Service count          12 categories               4 clusters
+  Dependency             Independent                 DEPENDS ON TRM
+  Example question       "Which OS service category  "How does CRM data reach
+                          covers DNS?"               the customer portal?"
+```
+
+**The relationship is vertical, not competing:**
+- TRM provides the **foundation layer** (platform services, OS, network)
+- III-RM provides the **integration layer** that runs ON the TRM platform
+- Business Applications run ON the III-RM integration layer
+- Stack order: Communications Infrastructure → TRM → III-RM → Business Applications
+
+---
+
+## 5. Reference Models and the Enterprise Continuum
+
+Both reference models occupy a specific position in the Enterprise Continuum:
+
+```
+REFERENCE MODELS IN THE ENTERPRISE CONTINUUM
+==============================================
+
+  ◄─────────────────────────────────────────────────────────────────────►
+  GENERIC                                                       SPECIFIC
+
+  Foundation Architecture    Common Systems    Industry    Org-Specific
+  ───────────────────────    ──────────────    ────────    ────────────
+  TRM                        ↑                 ↑           ↑
+  III-RM                     Extend/inherit    Extend/     Extend/
+                             from TRM/III-RM   inherit     inherit
+                             (e.g., cloud      (e.g.,      (ACME Corp
+                             reference arch)   BIAN for    tech stack)
+                                               banking)
+
+  Architecture Repository Levels:
+  ┌─────────────────────────────────────────────────────────────────┐
+  │ Foundation Architecture → TRM ABBs + III-RM ABBs (most reusable)│
+  ├─────────────────────────────────────────────────────────────────┤
+  │ Common Systems Architecture → Cross-industry patterns           │
+  ├─────────────────────────────────────────────────────────────────┤
+  │ Industry Architecture → Sector-specific models                  │
+  ├─────────────────────────────────────────────────────────────────┤
+  │ Organisation-Specific → Your enterprise's actual architecture   │
+  └─────────────────────────────────────────────────────────────────┘
+```
+
+**Key principle:** Organisations should start from Foundation Architecture (TRM/III-RM), extend to Common Systems, then Industry, then Org-Specific. This is the "continuum" — moving from generic to specific while inheriting from more generic levels.
+
+---
+
+## 6. Using Reference Models in the ADM
+
+Reference Models are actively used throughout the ADM cycle:
+
+| ADM Phase | How Reference Models Are Used |
+|-----------|------------------------------|
+| **Preliminary** | Establish reference model adoption policy; import TRM and III-RM into Architecture Repository |
+| **Phase A: Vision** | Use TRM vocabulary when describing target state technology capabilities |
+| **Phase B: Business** | III-RM Integration Services vocabulary for business process integration requirements |
+| **Phase C: Application** | III-RM Portal, Content, Discovery, Integration services inform application architecture |
+| **Phase C: Data** | III-RM Information Discovery Services inform data architecture |
+| **Phase D: Technology** | TRM 12 categories directly used to structure Technology Architecture; each TRM category → Technology ABBs for the enterprise |
+| **Phase E: Opportunities** | TRM categories guide SBB selection; III-RM integration services selected as SBBs |
+| **Phase F: Migration** | Reference model alignment used to sequence technology deployment |
+| **Phase G: Governance** | Compliance reviews check that deployed SBBs align with TRM/III-RM ABB expectations |
+
+```
+PHASE D EXAMPLE — TRM APPLIED
+================================
+
+  TRM Category             Enterprise ABB              Selected SBB
+  ─────────────────────    ───────────────────────     ──────────────────
+  Security Services    →   Enterprise Identity         Okta Workforce
+                           Provider (ABB)              Identity (SBB)
+
+  Data Management      →   Relational Database         PostgreSQL 15 on
+  Services                 Service (ABB)               AWS RDS (SBB)
+
+  Network Services     →   API Gateway Service         Kong API Gateway
+                           (ABB)                       (SBB)
+
+  System Management    →   Infrastructure              Prometheus +
+  Services                 Monitoring Platform         Grafana (SBBs)
+                           (ABB)
+```
+
+---
+
+## 7. Customising Reference Models for Organisational Use
+
+Organisations do not use TRM/III-RM verbatim — they customise them:
+
+```
+REFERENCE MODEL CUSTOMISATION PROCESS
+========================================
+
+  Step 1: Import
+  ──────────────
+  Import TRM and III-RM into Architecture Repository
+  as the Foundation Architecture level
+
+  Step 2: Review and Tailor
+  ─────────────────────────
+  Review each TRM category and III-RM cluster
+  • Relevant? → Retain as-is
+  • Needs extension? → Add sub-categories
+  • Not applicable? → Mark as "out of scope" (document why)
+  • Missing? → Add new categories specific to your industry
+
+  Step 3: Map to Existing Technology
+  ────────────────────────────────────
+  Map current technology SBBs to TRM categories
+  Identify gaps where no SBB exists for a TRM category
+
+  Step 4: Define Enterprise ABBs
+  ────────────────────────────────
+  Define enterprise-specific ABBs within each TRM category
+  These become the Organisation-Specific Architecture level
+
+  Step 5: Populate Standards Information Base
+  ────────────────────────────────────────────
+  Select approved SBBs for each ABB
+  Publish in SIB; communicate to all architects
+
+  EXAMPLE:
+  TRM: "User Interface Services"
+  Enterprise ABB: "Customer Web Channel"
+  Enterprise SBB: "React 18 + TypeScript (SIB approved)"
+  Enterprise SBB: "iOS Native Swift (SIB approved)"
+  Enterprise SBB: "Android Kotlin (SIB approved)"
+```
+
+---
+
+## 8. Reference Models and Industry Standards
+
+The TRM and III-RM deliberately align with major industry standards to enable interoperability:
+
+| TRM Category | Key Standards Referenced |
+|-------------|-------------------------|
+| Data Management Services | SQL, JDBC, ODBC, OData, SPARQL |
+| Data Interchange Services | XML, JSON, Avro, Protocol Buffers, EDI |
+| Network Services | TCP/IP, HTTP/S, DNS, LDAP, SMTP |
+| Security Services | OAuth 2.0, OIDC, SAML 2.0, X.509, TLS 1.3 |
+| User Interface Services | HTML5, CSS3, W3C WCAG 2.1, REST |
+| Distributed Computing Services | gRPC, REST, GraphQL, WebSockets |
+
+| III-RM Cluster | Key Standards Referenced |
+|---------------|-------------------------|
+| Portal / Identity | SAML 2.0, OAuth 2.0, OIDC, FIDO2 |
+| Content Management | CMIS, Dublin Core, OAI-PMH |
+| Information Discovery | OWL, RDF, SPARQL, OpenSearch |
+| Integration Services | AMQP, CloudEvents 1.0, AsyncAPI, OpenAPI 3.0 |
+
+---
+
+## 9. Real-World Examples Across Four Industries
+
+### 9.1 Financial Services (European Bank — MiFID II Compliance)
+
+**Context:** Bank applying TRM and III-RM to design its regulatory reporting infrastructure.
+
+**TRM Application:**
+
+| TRM Category | Enterprise ABB | Selected SBB | MiFID II Relevance |
+|-------------|---------------|-------------|-------------------|
+| Data Management | Trade Data Repository | Refinitiv DataScope | Stores all executed trade data; 5-year retention |
+| Transaction Processing | Real-Time Trade Reporting Engine | Custom Java microservice | Submits trade reports to ESMA within T+1 |
+| Security Services | Regulatory Access Control | Azure AD + custom RBAC | Role-based access to sensitive trade data |
+| System Management | Regulatory Audit Platform | Splunk SIEM | Immutable audit trail for all regulatory events |
+
+**III-RM Application:**
+
+| III-RM Cluster | ABB | SBB | Purpose |
+|---------------|-----|-----|---------|
+| Integration Services | Trade Data Integration Hub | Apache Kafka + Schema Registry | Aggregates trade events from 12 trading systems |
+| Information Discovery | Regulatory Data Catalogue | Apache Atlas | Tracks lineage of all reported data elements |
+| Portal / Identity | Compliance Officer Portal | Custom React + Okta | Compliance monitoring dashboard |
+
+### 9.2 Healthcare (NHS — Patient Data Integration)
+
+**Context:** NHS applying III-RM to enable cross-trust patient data sharing.
+
+**III-RM Application:**
+
+| III-RM Cluster | Healthcare ABB | NHS SBB | Purpose |
+|---------------|---------------|---------|---------|
+| Integration Services | NHS FHIR Integration Platform | NHS API Platform (APIM) | FHIR R4 API gateway for all clinical data exchange |
+| Information Discovery | Patient Data Catalogue | NHS Data Dictionary | Standardised clinical data definitions |
+| Portal / Identity | NHS Login | NHS One Login Service | Single patient identity across all NHS services |
+| Content Management | Clinical Document Repository | NHS Spine Document Store | Structured clinical notes in CDA format |
+
+**TRM Application:**
+
+| TRM Category | NHS ABB | NHS SBB |
+|-------------|---------|---------|
+| Security Services | Clinical Identity Management | NHS Spine IAM |
+| Network Services | NHS N3/HSCN Network | Health and Social Care Network |
+| Data Management | Spine Patient Data Store | NHS Spine (Oracle-based) |
+
+### 9.3 Government (UK Cabinet Office — GDS Digital Platform)
+
+**Context:** Government Digital Service applying TRM/III-RM to build GOV.UK platform.
+
+**TRM Mapping:**
+
+| TRM Category | GDS ABB | GDS SBB |
+|-------------|---------|---------|
+| User Interface Services | GOV.UK Frontend Framework | GOV.UK Design System (React components) |
+| Security Services | GOV.UK Identity | GOV.UK One Login (OIDC) |
+| Data Management | Government Data Repository | AWS S3 + Glue (GovCloud) |
+| System Management | GOV.UK Platform Monitoring | Prometheus + Grafana (GDS hosted) |
+
+**III-RM Mapping:**
+
+| III-RM Cluster | GDS ABB | GDS SBB |
+|---------------|---------|---------|
+| Integration Services | Cross-Government API Platform | GOV.UK API catalogue + Kong |
+| Portal / Identity | Citizen Identity Hub | GOV.UK One Login |
+| Information Discovery | Government Data Discovery | data.gov.uk (CKAN-based) |
+
+### 9.4 Retail (Global Retailer — Omnichannel Platform)
+
+**Context:** Retailer applying III-RM to integrate 18 systems across digital and physical channels.
+
+**III-RM Application:**
+
+| III-RM Cluster | Retail ABB | Selected SBB | Business Purpose |
+|---------------|-----------|-------------|-----------------|
+| Integration Services | Retail Event Bus | Apache Kafka + Confluent Schema Registry | Real-time inventory events; order state machine |
+| Portal / Identity | Customer Identity Platform | Auth0 (Okta) | Single customer identity across web, app, in-store |
+| Content Management | Product Content Hub | Contentful (headless CMS) | Single source of truth for product descriptions |
+| Information Discovery | Product Search Platform | Elasticsearch 8.x + custom ML ranking | Personalised product discovery; 200ms response time |
+
+**TRM Application:**
+
+| TRM Category | Retail ABB | Selected SBB |
+|-------------|-----------|-------------|
+| Transaction Processing | Order Management Engine | Custom Kotlin microservices |
+| Data Management | Retail Data Platform | Snowflake (warehouse) + PostgreSQL (operational) |
+| Network Services | Global CDN | Cloudflare (30+ PoPs for sub-100ms global delivery) |
+
+---
+
+## 10. Reference Models and the Standards Information Base
+
+The Standards Information Base (SIB) is directly informed by TRM and III-RM:
+
+```
+TRM/III-RM → SIB RELATIONSHIP
+================================
+
+  TRM Category: "Security Services"
+          │
+          ▼
+  Enterprise ABBs defined:
+  • Identity Provider
+  • Certificate Authority
+  • SIEM Platform
+          │
+          ▼
+  SIB Entries (approved SBBs):
+  ┌────────────────────────────────────────────────────────────────┐
+  │ Identity Provider: Okta Workforce Identity 2024.x (APPROVED)  │
+  │ Certificate Authority: AWS Certificate Manager (APPROVED)      │
+  │ Certificate Authority: DigiCert Enterprise (APPROVED)          │
+  │ SIEM Platform: Splunk Enterprise Security (APPROVED)           │
+  │ SIEM Platform: Microsoft Sentinel (APPROVED — Azure only)      │
+  │ Identity Provider: Active Directory (APPROVED — on-prem legacy)│
+  │ Identity Provider: Ping Identity — DEPRECATED; migrate by 2026 │
+  └────────────────────────────────────────────────────────────────┘
+
+  PRINCIPLE: Every TRM category should have at least one
+  pre-approved SBB in the SIB. Gaps in SIB coverage indicate
+  governance risk — architects must seek ad hoc approval for
+  each project.
+```
+
+---
+
+## 11. Reference Model Governance
+
+Reference Models are governed artefacts in the Architecture Repository:
+
+```
+REFERENCE MODEL GOVERNANCE LIFECYCLE
+======================================
+
+  Initial Adoption            Review Cycle             Update Triggers
+  ──────────────────          ─────────────────        ───────────────────
+  • Preliminary Phase         • Annual review           • New TOGAF version
+  • Architecture Board        • Technology refresh      • Industry standard
+    approves adoption           assessment                change
+  • Stored in Architecture    • Architecture Board      • New technology
+    Repository                  reviews updates           category required
+  • Communicated to all       • SIB refreshed to        • Regulatory
+    architects                  reflect current SBBs      requirement
+
+  OWNER: Architecture Function (Chief Architect or Architecture Board)
+  FREQUENCY: Annual review minimum; triggered review on major tech shift
+```
+
+---
+
+## 12. Common Mistakes and Examiner Traps
+
+| # | Mistake | Correct Understanding |
+|---|---------|----------------------|
+| 1 | Saying III-RM replaces TRM | III-RM EXTENDS the TRM; it sits above TRM; both are needed |
+| 2 | Confusing TRM with a technology product catalogue | TRM is an ABB taxonomy (what services are needed); NOT a product list (SBBs) |
+| 3 | Thinking TRM has more than 12 categories | TRM has exactly 12 service categories in the Application Platform |
+| 4 | Believing reference models are only used in Phase D | TRM used in Phase D; III-RM relevant in Phases C and D; both relevant throughout |
+| 5 | Confusing "Boundaryless Information Flow" as a TOGAF concept with cloud | Boundaryless Information Flow is about integration across organisational/system silos; cloud is one enabler, not the definition |
+| 6 | Thinking reference models are mandatory to adopt verbatim | Reference models are STARTING POINTS; organisations customise and extend them |
+| 7 | Placing TRM and III-RM at Organisation-Specific level | Both are at FOUNDATION ARCHITECTURE level — the most generic end of Enterprise Continuum |
+| 8 | Confusing SIB with the TRM | SIB = approved technology standards (SBBs); TRM = taxonomy of service categories (ABBs) |
+| 9 | Believing III-RM is about the internet/web | III-RM addresses internal and external information integration; web is one channel but not the scope |
+| 10 | Thinking reference models are only for large enterprises | Reference models apply to organisations of any size; smaller orgs use a subset of the 12 TRM categories |
+
+---
+
+## 13. Frequently Confused Concepts
+
+| Concept A | Concept B | Key Distinction |
+|-----------|-----------|-----------------|
+| **TRM** | **III-RM** | TRM = technology platform services (12 categories, infrastructure focus); III-RM = information integration services (4 clusters, runs ON TRM) |
+| **TRM** | **Standards Information Base (SIB)** | TRM = taxonomy of ABBs (WHAT services are needed); SIB = list of approved SBBs (WHICH products are permitted) |
+| **Foundation Architecture** | **Organisation-Specific Architecture** | Foundation = TRM/III-RM (most generic, universally applicable); Organisation-Specific = your enterprise's actual implemented architecture |
+| **Reference Model** | **Reference Architecture** | Reference Model = taxonomy of generic components (TRM/III-RM); Reference Architecture = opinionated implementation pattern for a specific context |
+| **Boundaryless Information Flow** | **API-first architecture** | Boundaryless Information Flow = vision of unrestricted information exchange across all boundaries; API-first = specific implementation approach supporting that vision |
+| **Application Platform Interface** | **Application Programming Interface (API)** | API in TRM context = interface layer between Business Applications and Application Platform (TRM concept); API in general IT = programmatic interface to a software component |
+
+---
+
+## 14. Foundation Exam Questions and Model Answers
+
+**Q1. What are the two reference models provided by TOGAF?**
+A: The **Technical Reference Model (TRM)** and the **Integrated Information Infrastructure Reference Model (III-RM)**. The TRM provides a taxonomy of technology platform services; the III-RM provides information integration services enabling Boundaryless Information Flow.
+
+**Q2. Where do TRM and III-RM sit in the Enterprise Continuum?**
+A: At the **Foundation Architecture** level — the leftmost, most generic end of the Enterprise Continuum. They represent the most universally applicable, industry-agnostic architecture patterns. Organisations extend them to create Common Systems, Industry-Specific, and Organisation-Specific architectures.
+
+**Q3. How many service categories does the TOGAF TRM Application Platform contain?**
+A: **Twelve (12)** service categories: Data Management, Data Interchange, Transaction Processing, Network Services, Operating System Services, Security Services, Location and Directory Services, User Interface Services, System Management Services, Software Engineering Services, Graphics and Imaging Services, and Distributed Computing Services.
+
+**Q4. What is the relationship between the TRM and the III-RM?**
+A: The **III-RM sits on top of the TRM** — they are complementary and hierarchical. The TRM provides the foundational technology platform; the III-RM provides information integration services that run on the TRM platform. The stack is: Communications Infrastructure → TRM Application Platform → III-RM Integration Services → Business Applications.
+
+**Q5. What is the concept of "Boundaryless Information Flow" that the III-RM supports?**
+A: **Boundaryless Information Flow** is The Open Group's vision of an information environment where any authorised person or system can access the information they need, where and when they need it, regardless of organisational, system, or technical boundaries. The III-RM provides the ABBs (integration services, portal, content management, discovery) that enable this vision.
+
+**Q6. How does an organisation use the TRM in ADM Phase D?**
+A: In **Phase D (Technology Architecture)**, the organisation maps the TRM's 12 service categories to their enterprise context. For each relevant TRM category, they define enterprise-specific Technology ABBs, then select SBBs (specific products) to realise each ABB. The TRM provides the structural framework and vocabulary; the organisation adds specificity.
+
+**Q7. What are the four service clusters of the III-RM?**
+A: (1) **Portal / Identity Services** — single sign-on, federated identity, personalisation; (2) **Content Management Services** — document management, records management, digital assets; (3) **Information Discovery Services** — enterprise search, metadata management, data cataloguing; (4) **Integration Services** — message brokering, data transformation, process orchestration, event streaming.
+
+**Q8. How are TRM/III-RM related to the Standards Information Base (SIB)?**
+A: The TRM and III-RM provide the **ABB taxonomy** (what categories of technology services are needed). The **SIB** lists the approved **SBBs** — specific technology products and standards — that are permitted to realise those ABBs. The TRM/III-RM defines the what; the SIB defines the which.
+
+**Q9. Are TRM and III-RM mandatory to use exactly as published?**
+A: No. They are **starting points** (Foundation Architecture level). Organisations customise and extend them: adding sub-categories for industry-specific needs, marking irrelevant categories as out-of-scope, and extending with organisation-specific ABBs. The goal is a coherent, complete ABB taxonomy; the TRM/III-RM provide the foundation.
+
+**Q10. In which layer of the TRM do Business Applications sit?**
+A: **Above** the Application Platform — Business Applications are not part of the Application Platform itself. The TRM structure is: Communications Infrastructure (bottom) → Application Platform (12 categories) → Business Applications (top). Business Applications access platform services through the Application Platform Interface (API) layer.
+
+---
+
+## 15. Practitioner Scenarios
+
+### Scenario 1: Applying TRM to a Legacy Modernisation Programme
+
+**Background:** A UK utility company (electricity distribution) is modernising 23-year-old SCADA infrastructure alongside customer-facing digital systems. The CTO wants a unified Technology Architecture. The Architecture team has been asked to use TOGAF TRM as the foundation.
+
+**Task:** Describe how you would apply the TRM to structure the Technology Architecture for this programme.
+
+**Model Answer:**
+
+**Step 1 — TRM Tailoring for Utilities Context.**
+Review all 12 TRM categories against the utility company's context:
+- All 12 categories are relevant (both SCADA and customer systems need them)
+- Add utility-specific sub-categories: "Real-Time Control Services" under Transaction Processing (for SCADA real-time constraints); "OT/IT Convergence Services" under Network Services (for OT network security)
+
+**Step 2 — Map Current Technology (Baseline).**
+For each TRM category, document current SBBs:
+
+| TRM Category | Legacy SBB (Baseline) | Issues |
+|-------------|----------------------|--------|
+| Data Management | Oracle 11g (EoL 2020) | Unsupported; security risk |
+| Network Services | Proprietary SCADA network | Air-gapped; no IT integration |
+| Security Services | Local AD per site (47 sites) | No enterprise SSO; 47 separate admin domains |
+| User Interface | Internet Explorer 11 | EoL; no mobile support |
+
+**Step 3 — Define Target ABBs (per TRM Category).**
+Define enterprise ABBs for each category:
+- "Enterprise Identity Provider" (from Security Services category)
+- "Industrial IoT Data Platform" (new sub-category under Data Management)
+- "OT/IT Converged Network" (from Network Services category)
+- "Multi-Channel Digital Platform" (from User Interface Services)
+
+**Step 4 — Select Target SBBs (Phase E).**
+Map ABBs to SBBs, applying Architecture Principles:
+
+| ABB | Selected SBB | Rationale |
+|-----|-------------|-----------|
+| Enterprise Identity Provider | Okta Workforce Identity | Replaces 47 local ADs; cloud-hosted; supports MFA |
+| Industrial IoT Data Platform | OSIsoft PI (now AVEVA) | Industry standard for OT data; SCADA integration |
+| OT/IT Converged Network | Cisco SD-WAN + Purdue Model segmentation | Security by Design; OT/IT isolation with controlled data flow |
+| Multi-Channel Digital Platform | React + GOV.UK design patterns | Mobile-first; accessibility compliant |
+
+**Step 5 — Gap Analysis using TRM.**
+Compare baseline SBBs against target SBBs per TRM category:
+- 5 categories: significant gap (new SBBs needed)
+- 4 categories: enhancement (same SBB, upgrade)
+- 3 categories: retain (no change required)
+
+The TRM structure ensures every technology area is assessed — no gaps in analysis coverage.
+
+---
+
+### Scenario 2: Using III-RM to Design an Information Integration Strategy
+
+**Background:** A National Health Service Trust has 14 clinical systems (EHR, PAS, PACS, Lab systems, Pharmacy, etc.) that do not currently share data. Clinicians must log into multiple systems to access a complete patient picture. Patient safety incidents have been linked to information silos.
+
+**Task:** Apply the III-RM to design an information integration strategy.
+
+**Model Answer:**
+
+**Step 1 — Map Clinical Systems to III-RM Requirements.**
+Each clinical system failure maps to a III-RM gap:
+
+| Clinical Problem | III-RM Gap | III-RM Cluster |
+|-----------------|-----------|---------------|
+| 14 separate logins | No single identity | Portal / Identity Services |
+| No cross-system patient view | No information discovery | Information Discovery Services |
+| Systems can't exchange data | No integration layer | Integration Services |
+| No single patient record location | No content management | Content Management Services |
+
+**Step 2 — Define III-RM ABBs for NHS Trust.**
+Using III-RM clusters as the framework:
+
+| III-RM Cluster | NHS Trust ABB |
+|---------------|--------------|
+| Portal / Identity | NHS Trust Clinician Identity Platform (SSO across all 14 systems) |
+| Content Management | Clinical Document Repository (single location for clinical notes) |
+| Information Discovery | Patient Data Discovery Service (search across all systems by NHS number) |
+| Integration Services | Clinical Integration Platform (HL7 FHIR R4 messaging between all systems) |
+
+**Step 3 — Select SBBs using NHS-approved standards.**
+Applying "Interoperability" Architecture Principle (HL7 FHIR mandatory):
+
+| ABB | Selected SBB | NHS Mandate |
+|-----|-------------|------------|
+| Clinician Identity Platform | NHS Login (NHS Digital service) | NHS mandatory; supports Smart Card |
+| Clinical Document Repository | MESH (Message Exchange for Social Care and Health) | NHS standard |
+| Patient Data Discovery | NHS Spine Patient Demographics Service (PDS) | Single national patient index |
+| Clinical Integration Platform | NHS API Platform (MuleSoft-based) | NHS Digital approved; FHIR R4 |
+
+**Step 4 — Design Boundaryless Information Flow for the Trust.**
+With all four III-RM clusters implemented:
+- Clinician logs in once via NHS Login (Portal/Identity) → SSO to all 14 systems
+- Patient search via PDS (Information Discovery) → finds patient across all systems
+- Clinical notes stored in MESH (Content Management) → accessible to any authorised system
+- Clinical Integration Platform (Integration Services) → real-time event notifications (lab result → EHR)
+
+**Patient safety outcome:** Complete patient timeline available in under 10 seconds from any clinical system; no system-switching required; estimated 23% reduction in medication errors (based on similar NHS implementations).
+
+**Lesson:** III-RM provides the framework to diagnose integration failures and design the solution. Each III-RM cluster maps directly to a type of information boundary that the architecture must dissolve.
+
+---
+
+## 16. Revision Sheet
+
+```
+╔══════════════════════════════════════════════════════════════════════════════╗
+║           REFERENCE MODELS (TRM & III-RM) — RAPID REVISION SHEET           ║
+╠══════════════════════════════════════════════════════════════════════════════╣
+║                                                                              ║
+║  TWO TOGAF REFERENCE MODELS:                                                ║
+║  1. TRM  — Technical Reference Model (PLATFORM services)                    ║
+║  2. III-RM — Integrated Information Infrastructure RM (INTEGRATION services)║
+║                                                                              ║
+╠══════════════════════════════════════════════════════════════════════════════╣
+║  POSITION: Foundation Architecture level — leftmost in Enterprise Continuum ║
+║  NATURE: Pre-built ABB collections (NOT SBBs; NOT product catalogues)       ║
+╠══════════════════════════════════════════════════════════════════════════════╣
+║                                                                              ║
+║  TRM STRUCTURE:                                                              ║
+║  Business Applications                                                       ║
+║    → Application Platform (12 categories) ← APPLICATION PLATFORM INTERFACE ║
+║      └── Data Mgmt · Data Interchange · Transaction Processing               ║
+║          Network Services · OS Services · Security Services                  ║
+║          Location/Directory · User Interface · System Management             ║
+║          Software Engineering · Graphics/Imaging · Distributed Computing     ║
+║    → Communications Infrastructure ← COMMUNICATIONS INFRASTRUCTURE IF       ║
+║                                                                              ║
+╠══════════════════════════════════════════════════════════════════════════════╣
+║  III-RM STRUCTURE (sits ABOVE TRM):                                          ║
+║  4 Service Clusters:                                                         ║
+║  1. Portal / Identity Services (SSO, federated identity)                    ║
+║  2. Content Management Services (documents, records, digital assets)        ║
+║  3. Information Discovery Services (search, metadata, data catalogue)       ║
+║  4. Integration Services (messaging, transformation, orchestration)         ║
+║                                                                              ║
+║  PURPOSE: Enable BOUNDARYLESS INFORMATION FLOW                               ║
+║  (information flows freely across org and system boundaries)                 ║
+╠══════════════════════════════════════════════════════════════════════════════╣
+║  TRM vs III-RM:                                                              ║
+║  TRM = WHAT platform services exist                                          ║
+║  III-RM = HOW information integrates across systems (runs ON the TRM)       ║
+╠══════════════════════════════════════════════════════════════════════════════╣
+║  ADM USE:                                                                    ║
+║  Phase D → TRM (Technology Architecture)                                     ║
+║  Phase C + D → III-RM (App + Tech Architecture)                             ║
+╠══════════════════════════════════════════════════════════════════════════════╣
+║  EXAM TRAPS:                                                                 ║
+║  ✗ III-RM replaces TRM → WRONG (III-RM extends/sits above TRM)             ║
+║  ✗ TRM has product lists → WRONG (TRM has ABBs; SIB has approved SBBs)     ║
+║  ✗ TRM has more than 12 categories → WRONG (exactly 12)                     ║
+║  ✗ Foundation Architecture = org-specific → WRONG (most generic level)      ║
+║  ✗ Reference models must be used verbatim → WRONG (starting points only)    ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+```
+
+---
+
+> **Official TOGAF Reference:** https://pubs.opengroup.org/togaf-standard/arch-content/chap32.html
+> **Architecture Content Framework:** https://pubs.opengroup.org/togaf-standard/arch-content/
+> **TOGAF Standard Overview:** https://www.opengroup.org/togaf
+> **Open Group Boundaryless Information Flow:** https://www.opengroup.org/bif
+> *TOGAF® is a registered trademark of The Open Group.*
