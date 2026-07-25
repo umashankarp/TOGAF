@@ -483,3 +483,94 @@ A UK retail bank runs a full ADM cycle to replace a 30-year-old core banking sys
 
 SOURCE: https://pubs.opengroup.org/togaf-standard/adm/
 ```
+
+---
+
+## 19. Key Terms — Definition vs What It Is NOT
+
+| Term | Exam-Accurate Definition | Common Confusion — What It Is NOT |
+|------|--------------------------|-----------------------------------|
+| **ADM** | The Architecture Development Method — an iterative method for developing and managing the lifecycle of an Enterprise Architecture | NOT a project methodology; NOT a waterfall sequence run once and stopped |
+| **ADM Cycle** | Preliminary → A → B → C → D → E → F → G → H, with Requirements Management continuously at the centre | NOT a one-way loop — phases iterate, revisit, and may run concurrently |
+| **Requirements Management** | The continuous central process managing requirements flowing *into and out of* every ADM phase | NOT a phase — it has no position in the sequence and is never "completed" |
+| **Phase Objectives** | The stated goals a phase must achieve before exit | NOT the same as *steps* — TOGAF phases have both and the exam distinguishes them |
+| **Deliverable** | A contractually specified, formally reviewed and approved work product | NOT an artifact — deliverables *contain* artifacts |
+| **ADM Iteration** | Repeating phases or groups of phases to progressively deepen or extend architecture | NOT rework or failure — iteration is the intended operating mode |
+| **Baseline Architecture** | The existing as-is architecture at the start of a cycle | NOT necessarily documented — it often has to be discovered and captured |
+| **Target Architecture** | The intended future-state architecture | NOT necessarily reachable in one step — Transition Architectures bridge the gap |
+
+---
+
+## 20. How It Connects — TOGAF Pillar Map
+
+| Pillar | Relationship to the ADM Cycle |
+|--------|-------------------------------|
+| **ADM** | *(this topic)* The engine — all other pillars feed it or are produced by it |
+| **Architecture Content Framework** | Specifies the deliverables and artifacts each phase must produce, giving cross-phase consistency |
+| **Content Metamodel** | Provides the entities (actor, process, data entity, application component, technology component) the ADM populates as it moves B → C → D |
+| **Enterprise Continuum** | Phases B/C/D work in the **Architecture Continuum** (ABBs); Phase E crosses into the **Solutions Continuum** (SBBs) |
+| **Architecture Repository** | Read at the start of each phase (reuse) and written to at the end (new assets); Phase H maintains it |
+| **Architecture Governance** | A gate at every phase exit; Phase G is where governance becomes the primary activity; the Architecture Board approves phase outputs |
+| **Capability-Based Planning** | Shapes Phase B (capability gaps) and Phase E (grouping work packages around capability increments rather than technology) |
+
+---
+
+## 21. Foundation vs Practitioner — How This Topic Is Tested
+
+| Dimension | Foundation (Part 1) | Practitioner (Part 2) |
+|-----------|---------------------|------------------------|
+| **What is asked** | Phase order, phase names, which output belongs to which phase | Which phase the scenario is *actually in*, and what the architect should do next |
+| **Typical stem** | "In which phase is the Statement of Architecture Work created?" | "Mid-way through Phase D the sponsor changes the scope. What should the architect do?" |
+| **Correct-answer signal** | Exact phase-to-output mapping | Returns to the affected phase, updates requirements via Requirements Management, and re-engages governance |
+| **Distractor style** | Adjacent phases (A vs Preliminary; E vs F) | Options that skip governance, bypass Requirements Management, or jump straight to implementation |
+
+**Flag:** Foundation asks **where** something happens; Practitioner asks **what to do when the cycle is disturbed**. At Practitioner level, the option that updates requirements and re-engages governance beats the option that simply presses on.
+
+---
+
+## 22. Exam Traps — One-Line Discriminators
+
+| Confusion | One-Line Rule |
+|-----------|---------------|
+| Preliminary vs Phase A | Preliminary sets up the **capability to do architecture**; Phase A sets up **this particular architecture project** |
+| Phase E vs Phase F | E **identifies and groups** (work packages, Transition Architectures); F **schedules and resources** (Migration Plan) |
+| Phase G vs Phase H | G governs **implementation of the current cycle**; H manages **change after it lands** |
+| Requirements Management as a phase | It is the **centre**, not a phase — never answer "the last phase" |
+| Which phases do gap analysis | Gap analysis happens in **B, C and D**; Phase E *consolidates* gaps, it does not perform them |
+| ADM as linear | The ADM is **iterative** — "complete each phase once, in order, then stop" is always wrong |
+| Phase D vs Phase E boundary | Phase D ends with ABBs defined; the **ABB→SBB** translation happens in Phase E |
+| Architecture Vision vs ADD | Vision = Phase A, high-level; Architecture Definition Document = built across B/C/D, detailed |
+
+---
+
+## 23. 30-Second Memory Aid
+
+**Phase mnemonic — "Prepare, A Very Careful Design Enables Faster Governed Handover"**
+> **P**reliminary · **A** Vision · **B** Business · **C** Information Systems · **D** Technology · **E** Opportunities & Solutions · **F** Migration Planning · **G** Implementation Governance · **H** Change Management
+
+**E→F→G→H — "Group, Schedule, Police, Patrol":**
+> E = **Group** the gaps · F = **Schedule** the work · G = **Police** the build · H = **Patrol** for change
+
+```
++======================================================================+
+| THE ADM CYCLE - ONE BOX                                              |
++======================================================================+
+|   PRELIM  -> capability, principles, board, tailored framework       |
+|      A    -> Architecture Vision + Statement of Architecture Work    |
+|      B    -> Business Architecture       \                           |
+|      C    -> Data + Application Arch      >  each does GAP ANALYSIS  |
+|      D    -> Technology Architecture     /   ADD complete end of D   |
+|      E    -> Work Packages, Transition Architectures, Roadmap (SBBs) |
+|      F    -> Migration Plan (sequenced, resourced, costed)           |
+|      G    -> Compliance reviews, Architecture Contracts, dispensation|
+|      H    -> Change requests classified -> may trigger a new cycle   |
+|                                                                      |
+|   CENTRE  -> REQUIREMENTS MANAGEMENT (continuous, never "done")      |
++======================================================================+
+| x Gap analysis = B, C, D  (NOT E)                                    |
+| x ABB -> SBB happens in E (NOT D)                                    |
+| x Req Mgmt is the centre, NOT a phase                                |
++======================================================================+
+```
+
+SOURCE: https://pubs.opengroup.org/togaf-standard/adm/

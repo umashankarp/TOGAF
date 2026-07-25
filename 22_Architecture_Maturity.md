@@ -796,3 +796,97 @@ Investment of £3M next year projected to deliver:
 > **TOGAF Standard Overview:** https://www.opengroup.org/togaf
 > **Open Group Architecture Governance:** https://pubs.opengroup.org/togaf-standard/adm-practitioners/
 > *TOGAF® is a registered trademark of The Open Group.*
+
+---
+
+## 17. Key Terms — Definition vs What It Is NOT
+
+> **Accuracy flag — ACMM level names.** The maturity model TOGAF references is the US Department of Commerce **ACMM**, whose six levels are **0 None · 1 Initial · 2 Under Development · 3 Defined · 4 Managed · 5 Measured**. Some third-party material (and earlier sections of this guide) substitutes CMMI-style naming ending in "Optimising". Both are six levels 0–5; if a question lists "Under Development" at level 2 it is using the ACMM naming, which is the one TOGAF cites.
+
+| Term | Exam-Accurate Definition | Common Confusion — What It Is NOT |
+|------|--------------------------|-----------------------------------|
+| **Architecture Maturity Model** | A framework for assessing how capable and consistent an organization's architecture practice is, and for planning its improvement | NOT a measure of architecture *quality* — it measures the **practice**, not the designs |
+| **ACMM** | Architecture Capability Maturity Model — the US DoC model TOGAF references, with **nine capability areas** assessed across **six levels (0–5)** | NOT CMMI, though it is CMMI-derived and often confused with it |
+| **Maturity assessment** | The activity of scoring current capability, agreeing a target level, and identifying the gap | NOT an audit — its purpose is improvement planning, not blame |
+| **Capability area** *(ACMM)* | One of the nine dimensions scored — including architecture process, architecture development, business linkage, senior management involvement, operating unit participation, architecture communication, IT security, architecture governance, and IT investment/acquisition strategy | NOT the four architecture domains — different axis entirely |
+| **Target maturity** | The level the organization decides is appropriate for its context and ambition | NOT automatically level 5 — over-maturity is waste for many organizations |
+| **CMMI** | Capability Maturity Model Integration — the general process maturity model from which architecture maturity models derive | NOT TOGAF-specific |
+| **Maturity vs capability** | Maturity = **how consistently and repeatably** you do it; Capability = **whether you can do it at all** | NOT interchangeable, though the words often are in casual use |
+| **When assessed** | Baseline maturity is assessed in the **Preliminary Phase**; re-assessed as the capability evolves | NOT a Phase G or Phase H activity, though results inform them |
+
+---
+
+## 18. How It Connects — TOGAF Pillar Map
+
+| Pillar | Relationship to Architecture Maturity |
+|--------|----------------------------------------|
+| **ADM** | Assessed in the **Preliminary Phase** to size the architecture capability; informs how much of the ADM to adopt and how heavily to tailor |
+| **Architecture Content Framework** | Maturity determines which deliverables the organization can realistically produce and sustain |
+| **Content Metamodel** | Low maturity argues for a minimal metamodel; high maturity supports the full extensions |
+| **Enterprise Continuum** | Mature organizations reuse further left (generic assets); immature ones rebuild organization-specific assets repeatedly |
+| **Architecture Repository** | Repository completeness and currency are themselves maturity indicators |
+| **Architecture Governance** | Governance effectiveness is one of the assessed capability areas; maturity and governance rise together |
+| **Capability-Based Planning** | The maturity gap is expressed as **architecture capability increments** — the same planning technique applied to the EA function itself |
+
+---
+
+## 19. Foundation vs Practitioner — How This Topic Is Tested
+
+| Dimension | Foundation (Part 1) | Practitioner (Part 2) |
+|-----------|---------------------|------------------------|
+| **What is asked** | What maturity models are for; the levels; where assessment happens | What to do with an organization whose maturity does not support its ambition |
+| **Typical stem** | "In which phase is architecture maturity assessed?" | "A firm at maturity level 1 wants full enterprise-wide governed architecture within six months. What should the architect advise?" |
+| **Correct-answer signal** | Preliminary Phase; maturity measures the **practice** | Set a **realistic target maturity** and improve incrementally — do not attempt to jump multiple levels at once |
+| **Distractor style** | Confusing maturity with architecture quality | Options that promise full maturity immediately, or that dismiss maturity work as unnecessary |
+
+**Flag:** Practitioner scenarios reward **proportionality**. Recommending level 5 for a small organization, or full governance apparatus for a first architecture engagement, is the classic wrong answer — the assessor expects target maturity matched to business need.
+
+---
+
+## 20. Exam Traps — One-Line Discriminators
+
+| Confusion | One-Line Rule |
+|-----------|---------------|
+| Maturity vs architecture quality | Maturity assesses **the practice**, not the designs it produces |
+| ACMM vs CMMI | ACMM = **architecture-specific** (nine capability areas); CMMI = **general process maturity** |
+| Number of levels | **Six** — levels **0 to 5**, because level 0 (None) exists |
+| Where assessed | **Preliminary Phase** |
+| Target level | Chosen to fit context — **level 5 is not automatically the goal** |
+| Maturity vs capability | Maturity = **how repeatably**; capability = **whether at all** |
+| Capability areas vs domains | ACMM capability areas are **not** the BDAT domains |
+| Speed of improvement | Maturity rises **one level at a time** — multi-level jumps are not credible |
+
+---
+
+## 21. 30-Second Memory Aid
+
+**Six levels — count from zero: "None, Initial, Under Development, Defined, Managed, Measured."**
+> The trap is forgetting **level 0** exists — six levels, numbered 0–5.
+
+**One-line framing — "Maturity is about the factory, not the product."**
+
+```
++======================================================================+
+| ARCHITECTURE MATURITY - ONE BOX                                      |
++======================================================================+
+| MODEL : ACMM (US DoC) - referenced by TOGAF                          |
+|         9 CAPABILITY AREAS  x  6 LEVELS (0-5)                        |
++======================================================================+
+| LEVELS:  0 NONE                                                      |
+|          1 INITIAL            ad hoc, hero-driven                    |
+|          2 UNDER DEVELOPMENT  process emerging                       |
+|          3 DEFINED            documented and understood              |
+|          4 MANAGED            measured and enforced                  |
+|          5 MEASURED           continuously improved                  |
+|  [some material uses CMMI naming ending "Optimising" - same 0-5]     |
++======================================================================+
+| ASSESSED IN: PRELIMINARY PHASE                                       |
+| USED FOR   : sizing the architecture capability + tailoring the ADM  |
++======================================================================+
+| x Maturity != architecture quality                                   |
+| x Level 5 is NOT automatically the right target                      |
+| x Do not skip levels - improve incrementally                         |
++======================================================================+
+```
+
+SOURCE: https://pubs.opengroup.org/togaf-standard/adm-practitioners/

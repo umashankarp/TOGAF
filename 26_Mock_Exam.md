@@ -9,18 +9,19 @@
 
 ## Introduction — About the Exams
 
-### Foundation Exam (Level 1)
+### Foundation Exam — Part 1 (OGEA-101)
 - **Format:** 40 multiple-choice questions
 - **Duration:** 60 minutes
-- **Pass Mark:** 55% (22/40)
+- **Pass Mark:** **60% (24/40)** — *not* the legacy TOGAF 9 figure of 55% (22/40)
 - **Open/Closed book:** Closed book
+- **Syllabus weighting:** Concepts 8 · ADM 14 · ADM Techniques 6 · Applying the ADM 4 · Architecture Governance 3 · Architecture Content 5
 - **Delivery:** Proctored (in-person or online)
 - **Focus:** Knowledge and comprehension of TOGAF terminology, concepts, and the ADM cycle
 
-### Practitioner Exam (Level 2)
+### Practitioner Exam — Part 2 (OGEA-102)
 - **Format:** 8 gradient scoring questions (scenario-based, multiple choice)
 - **Duration:** 90 minutes
-- **Pass Mark:** 60% (24/40 points; 5 points per question maximum)
+- **Pass Mark:** 60% (24/40 points; 5 points per question maximum — best 5, second 3, third 1, worst 0)
 - **Open/Closed book:** Open book (reference material provided)
 - **Delivery:** Proctored (in-person or online)
 - **Focus:** Application of TOGAF concepts to real-world scenarios; ability to justify architectural decisions
@@ -29,9 +30,131 @@
 
 ---
 
+# PART 0 — STARTER WARM-UP PAPER (10 Questions)
+
+**Purpose:** Get a feel for Foundation question format before committing to a full timed paper.
+**Format:** 10 questions · 15 minutes · Pass = 7/10 (set deliberately above the real 60% — this is a warm-up, not a benchmark)
+**Instructions:** Answer all 10 before scrolling to the answer key. Write your answers down as `1-B, 2-D, ...` so you can grade honestly.
+
+> **Note on paper lengths in this file:** the real Foundation exam is **40 questions in 60 minutes**. Part 0 (10 questions) and Part A (60 questions) deliberately differ — Part 0 is a format taster, Part A over-provisions so you get more practice items than a single real paper.
+
+---
+
+## Warm-Up Questions
+
+**Q1.** Which of the following best describes the primary purpose of the TOGAF ADM?
+- A) To define enterprise IT security policy
+- B) To provide a repeatable process for developing and managing enterprise architecture
+- C) To document software design patterns
+- D) To manage day-to-day IT operations
+
+**Q2.** In which ADM phase is the Architecture Vision created?
+- A) Phase A
+- B) Phase B
+- C) Phase C
+- D) Preliminary Phase
+
+**Q3.** What is the main purpose of Requirements Management in the ADM?
+- A) To approve budgets for architecture projects
+- B) To ensure requirements are identified, stored, and fed into and out of relevant ADM phases
+- C) To replace the need for stakeholder engagement
+- D) To define the technology architecture
+
+**Q4.** The Enterprise Continuum is best described as:
+- A) A governance board that approves architectures
+- B) A view of the Architecture Repository showing the evolution from generic to organization-specific solutions
+- C) A single diagram showing the current IT landscape
+- D) A migration planning technique
+
+**Q5.** Which artifact type in the Content Metamodel shows a structural mapping, such as an actor's role in a process?
+- A) Catalog
+- B) Matrix
+- C) Diagram
+- D) Building block
+
+**Q6.** What is the primary output of Phase E (Opportunities & Solutions)?
+- A) Architecture Vision
+- B) Consolidated set of gap resolutions grouped into work packages/transition architectures
+- C) Detailed technology roadmap
+- D) Business case for governance
+
+**Q7.** Who typically has final authority to approve an architecture at completion of a phase?
+- A) The lead architect alone
+- B) The Architecture Board
+- C) The project sponsor's direct manager
+- D) The enterprise CTO by default
+
+**Q8.** Which of the following is NOT one of the four architecture domains in TOGAF?
+- A) Business Architecture
+- B) Data Architecture
+- C) Security Architecture
+- D) Technology Architecture
+
+**Q9.** A Transition Architecture is best defined as:
+- A) The final target architecture with no further change expected
+- B) An architecture describing the enterprise at an agreed point in time between Baseline and Target
+- C) A diagram used only in Phase A
+- D) A governance artifact used to reject non-compliant designs
+
+**Q10.** What is the main purpose of the Architecture Compliance review?
+- A) To check that a project's architecture conforms to the agreed enterprise architecture
+- B) To approve project budgets
+- C) To select vendors for implementation
+- D) To create the Statement of Architecture Work
+
+---
+
+--- ANSWER KEY ---
+
+---
+
+## Warm-Up — Answer Key
+
+| Q | Ans | Explanation | Concept Tested | Study File |
+|---|-----|-------------|----------------|-----------|
+| 1 | **B** | The ADM is the **method** — an iterative, repeatable process for developing and managing the lifecycle of an enterprise architecture. It is not a security policy, a design-pattern catalogue, or an operations process. | ADM purpose | [02](02_ADM_Cycle_Overview.md) |
+| 2 | **A** | The **Architecture Vision** deliverable is created in **Phase A**. The Preliminary Phase precedes it and establishes the *capability*, not the vision. | Phase A outputs | [07](07_Phase_A_Architecture_Vision.md) |
+| 3 | **B** | Requirements Management is the **continuous central process** — it does not *execute* a phase, it feeds requirements **into and out of** every phase. It never replaces stakeholder engagement and does not own budgets. | Requirements Management | [16](16_Requirements_Management.md) |
+| 4 | **B** | The Enterprise Continuum is a **classification model / view of the Repository**, spanning Foundation → Common Systems → Industry → Organization-Specific. It is not a body, a diagram, or a technique. | Enterprise Continuum | [04](04_Enterprise_Continuum.md) |
+| 5 | **B** | A **Matrix** shows relationships *between* model entities (e.g. Actor/Role matrix). A Catalog is a *list* of one entity type; a Diagram is a *picture*; a Building Block is not an artifact type at all. | Content Metamodel artifact types | [03](03_Architecture_Content_Framework.md) |
+| 6 | **B** | Phase E consolidates the gap results from B/C/D into **work packages and Transition Architectures**. The Architecture Vision is Phase A; the detailed migration/implementation plan is Phase F. | Phase E outputs | [12](12_Phase_E_Opportunities_Solutions.md) |
+| 7 | **B** | The **Architecture Board** holds approval authority for architectures and compliance decisions. Individual roles (lead architect, CTO, sponsor's manager) do not by default. | Architecture Governance | [25](25_Architecture_Governance.md) |
+| 8 | **C** | The four domains are **Business, Data, Application, Technology (BDAT)**. **Security Architecture** is a cross-cutting concern applied across all four — the single most common Foundation trap. | Four architecture domains | [01](01_TOGAF_Overview.md) |
+| 9 | **B** | A Transition Architecture describes the enterprise at an **agreed, intermediate point in time** between Baseline and Target — a deliverable state, not the final target and not a mere diagram. | Transition Architecture | [12](12_Phase_E_Opportunities_Solutions.md) |
+| 10 | **A** | Architecture Compliance Review verifies that an implementation project **conforms to the agreed architecture**. Budgets, vendor selection and the SoAW are all different activities. | Compliance / Phase G | [14](14_Phase_G_Implementation_Governance.md) |
+
+**Answer string for quick checking:** `1-B · 2-A · 3-B · 4-B · 5-B · 6-B · 7-B · 8-C · 9-B · 10-A`
+
+---
+
+### Warm-Up — What Your Score Means
+
+| Score | Reading | Next Step |
+|-------|---------|-----------|
+| 9–10 | Format is not your problem — content depth is | Go straight to Part A (full 60-question mock) |
+| 7–8 | Solid base, predictable gaps | Read the study files for your misses, then Part A |
+| 5–6 | You recognise terms but don't yet separate them | Re-read files 01–04 and 12, focusing on the *Exam Traps* sections |
+| ≤4 | Too early for mocks | Do a full first pass of files 01–16 before returning here |
+
+### Topic Areas Covered in This Warm-Up
+
+| Topic Area | Questions | If you missed these, restudy |
+|-----------|-----------|------------------------------|
+| ADM structure & purpose | Q1, Q2 | [01](01_TOGAF_Overview.md) · [02](02_ADM_Cycle_Overview.md) · [07](07_Phase_A_Architecture_Vision.md) |
+| Content Framework & Metamodel | Q5 | [03](03_Architecture_Content_Framework.md) |
+| Enterprise Continuum | Q4 | [04](04_Enterprise_Continuum.md) |
+| Phase E / Transition Architecture | Q6, Q9 | [12](12_Phase_E_Opportunities_Solutions.md) |
+| Requirements Management | Q3 | [16](16_Requirements_Management.md) |
+| Governance & Compliance | Q7, Q10 | [14](14_Phase_G_Implementation_Governance.md) · [25](25_Architecture_Governance.md) |
+| Core terminology (BDAT domains) | Q8 | [01](01_TOGAF_Overview.md) |
+
+> **Pattern to notice:** 6 of 10 answers were option **B**. Real Open Group papers randomise answer positions — never use answer-letter distribution as a guessing strategy.
+
+---
+
 # PART A — FOUNDATION MOCK EXAM (60 Questions)
 
-**Format:** 60 questions · 60 minutes · Pass = 55% (33/60)
+**Format:** 60 questions · 60 minutes · Pass = 60% (36/60) — matching the real Part 1 pass mark of 60%
 **Instructions:** Choose the BEST single answer for each question. Correct answers are marked ✓. For self-testing, cover the ✓ marks and work through all questions before checking answers.
 
 ---
@@ -437,7 +560,7 @@ FOUNDATION EXAM ANSWER KEY
   Q9  B   Q19 B   Q29 D   Q39 B   Q49 C   Q59 B
   Q10 B   Q20 C   Q30 C   Q40 D   Q50 C   Q60 D
 
-  Pass mark: 33/60 (55%)
+  Pass mark: 36/60 (60%)  [real Part 1 = 24/40 = 60%]
   Score yourself and review any incorrect answers using the section references in this guide.
 ```
 
@@ -583,6 +706,8 @@ FOUNDATION EXAM ANSWER KEY
 - E) Rate the project as Partially Compliant and advise the project team to update the ADD themselves to include the non-standard API protocol, resolving the compliance issue
 
 **Explanation:** This scenario tests understanding of compliance status levels and the difference between Dispensation and Architecture Change Request. Option D correctly identifies: items 2 (AWS services not in SIB) → Dispensation required; item 3 (non-standard API not in ADD) → Architecture Change Request required (it changes the approved architecture, not just a project deviation); item 4 (security assessment missing) → must be completed before go-live. Option C is close but incorrectly classifies item 3 as a remediation plan rather than an Architecture Change Request. Option E allows the project team to update the ADD without Architecture Board approval — not compliant. Option B is too extreme. Option A ignores three non-compliant items.
+
+> ⚠️ **Terminology note:** this scenario's options use the informal phrase "Partially Compliant". That is **not** a TOGAF term. The Standard's six compliance status levels are **Irrelevant · Consistent · Compliant · Conformant · Fully Conformant · Non-Conformant**. In TOGAF terms the project here is **Non-Conformant** — some features are implemented not in accordance with the specification. Expect the official wording in the real exam; see [25_Architecture_Governance.md](25_Architecture_Governance.md) and [14_Phase_G_Implementation_Governance.md](14_Phase_G_Implementation_Governance.md).
 
 ---
 

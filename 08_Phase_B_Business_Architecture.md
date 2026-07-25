@@ -565,6 +565,97 @@ These changes appear in Phase B artifacts (Org Decomposition, Actor/Role Catalog
 
 ---
 
-*Study Guide maintained for TOGAF 10 Foundation (OG0-093) and Practitioner (OG0-094) certification.*
+*Study Guide maintained for TOGAF 10 Foundation — Part 1 (OGEA-101) and Practitioner — Part 2 (OGEA-102) certification.*
 *Official reference: The Open Group — https://www.opengroup.org/togaf*
 *Phase B specification: https://pubs.opengroup.org/togaf-standard/adm/chap07.html*
+
+---
+
+## 18. Key Terms — Definition vs What It Is NOT
+
+| Term | Exam-Accurate Definition | Common Confusion — What It Is NOT |
+|------|--------------------------|-----------------------------------|
+| **Business Architecture** | The architecture domain describing business strategy, governance, organization, and key business processes — the first domain developed in the ADM | NOT organizational design or process re-engineering as such; it *describes and structures*, it does not run the change programme |
+| **Business Capability** | A particular **ability** the business possesses or can exercise — expressed as *WHAT* the business does | NOT a process (*HOW*), NOT a function (*who is organised to do it*), NOT an application |
+| **Value Stream** | An end-to-end collection of value-adding activities delivering a result to a stakeholder or customer | NOT a business process — value streams are **stakeholder-outcome oriented** and cross organizational boundaries |
+| **Business Process** | A defined sequence of activities with inputs and outputs producing a specific result | NOT a capability — a process is one *way of exercising* a capability |
+| **Business Function** | A grouping of business behaviour based on skills, resources, and organization | NOT a value stream — functions are internal groupings, value streams cut across them |
+| **Business Service** | Supports business capabilities through an explicitly defined interface, with an explicit consumer | NOT an application service — the consumer is a business actor, not a system |
+| **Organization Map** | Artifact showing organizational units and their relationships to capabilities and value streams | NOT a personnel org chart — it maps **architectural** relationships |
+| **Business Architecture Gap** | The difference between Baseline and Target Business Architecture, classified using the gap categories | NOT a list of problems — gaps are classified (new, retain, remove, replace) and drive the roadmap |
+
+---
+
+## 19. How It Connects — TOGAF Pillar Map
+
+| Pillar | Relationship to Phase B |
+|--------|--------------------------|
+| **ADM** | The first architecture domain developed; its outputs constrain Phases C and D — **business drives IT, never the reverse** |
+| **Architecture Content Framework** | Produces the business sections of the Architecture Definition Document and Architecture Requirements Specification, plus business catalogs/matrices/diagrams |
+| **Content Metamodel** | Populates the core business entities: actor, role, business service, function, process, capability, value stream, organization unit |
+| **Enterprise Continuum** | Industry reference models (BIAN, ACORD, TM Forum, ARTS) give ready-made business capability taxonomies — reuse before reinvent |
+| **Architecture Repository** | Baseline business models are retrieved from the Architecture Landscape; target models written back |
+| **Architecture Governance** | The Business Architecture is a formal review point; business stakeholders sign off before IS architecture begins |
+| **Capability-Based Planning** | Phase B is the **natural home** of capability-based planning — capability maps and heat maps here become the increments planned in Phases E/F |
+
+---
+
+## 20. Foundation vs Practitioner — How This Topic Is Tested
+
+| Dimension | Foundation (Part 1) | Practitioner (Part 2) |
+|-----------|---------------------|------------------------|
+| **What is asked** | Definitions and distinctions: capability vs process vs function vs value stream | Which business artifact to produce for a stated concern, and how to sequence capability work |
+| **Typical stem** | "Which of the following best describes a Value Stream?" | "The COO cannot see which capabilities are weakest before investment decisions. What should the architect produce?" |
+| **Correct-answer signal** | Capability = WHAT, process = HOW, value stream = end-to-end stakeholder outcome | A **capability map / heat map** anchoring investment; business agreement obtained before moving to Phase C |
+| **Distractor style** | Definitions that swap capability and process | Options that jump to application or technology solutions before business agreement |
+
+**Flag:** Foundation tests the **vocabulary**; Practitioner tests **business-before-IT sequencing**. Any Practitioner option that resolves a business problem by selecting an application or platform, while Business Architecture is still unagreed, is designed to be wrong.
+
+---
+
+## 21. Exam Traps — One-Line Discriminators
+
+| Confusion | One-Line Rule |
+|-----------|---------------|
+| Capability vs Process | Capability = **WHAT** the business can do (stable); Process = **HOW** it does it (changeable) |
+| Capability vs Function | Capability is **ability**; Function is **organized grouping of behaviour** |
+| Value Stream vs Process | Value stream = **end-to-end value to a stakeholder**; process = **a sequence of activities** inside it |
+| Business Service vs Application Service | Business service is consumed by a **business actor**; application service by a **system** |
+| Organization Map vs org chart | Org map links units to **capabilities and value streams**; an org chart shows reporting lines |
+| Phase B before Phase C | Business Architecture **always precedes** Information Systems Architecture |
+| Where gap analysis happens | Phase B performs **business** gap analysis; Phase E only consolidates gaps |
+| Capability map vs Capability Assessment | Map = structural model (**Phase B**); Assessment = readiness/gap evaluation (**Phase A**) |
+
+---
+
+## 22. 30-Second Memory Aid
+
+**The four-way distinction — "WHAT / HOW / WHO / FOR WHOM":**
+> **Capability** = WHAT we can do · **Process** = HOW we do it · **Function** = WHO is organised to do it · **Value Stream** = FOR WHOM the value flows
+
+**Sequencing rule — "B before C before D. Business drives IT."**
+
+```
++======================================================================+
+| PHASE B - BUSINESS ARCHITECTURE - ONE BOX                            |
++======================================================================+
+| CAPABILITY   : WHAT the business can do        (noun, stable)        |
+| PROCESS      : HOW it is done                  (verb, changeable)    |
+| FUNCTION     : WHO is grouped to do it         (org-shaped)          |
+| VALUE STREAM : END-TO-END value to a stakeholder (crosses functions) |
++======================================================================+
+| KEY ARTIFACTS: Business Capability Map / heat map                    |
+|                Value Stream map                                      |
+|                Organization Map                                      |
+|                Business Interaction & Actor/Role matrices            |
+| KEY OUTPUTS  : Business sections of the ADD                          |
+|                Architecture Requirements Specification (business)    |
+|                Business components of the Architecture Roadmap       |
+|                BUSINESS GAP ANALYSIS                                 |
++======================================================================+
+| x Capability != Process   x Value Stream != Process                  |
+| x Never solve a Phase B problem with a Phase C/D answer              |
++======================================================================+
+```
+
+SOURCE: https://pubs.opengroup.org/togaf-standard/adm/chap06.html

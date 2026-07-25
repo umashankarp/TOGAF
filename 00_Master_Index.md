@@ -10,7 +10,7 @@
 
 ## About This Guide
 
-This consolidated study guide covers TOGAF 10 (10th Edition, published April 2022) for both the **Foundation (Level 1)** and **Practitioner (Level 2)** certifications. All 26 topic files have been systematically enhanced with:
+This consolidated study guide covers TOGAF 10 (10th Edition, published April 2022) for both the **Foundation (Level 1)** and **Practitioner (Level 2)** certifications. All 27 topic files have been systematically enhanced with:
 
 - Full descriptive content for every topic (15+ sections per file)
 - ASCII diagrams for all key TOGAF models and frameworks
@@ -30,8 +30,24 @@ This consolidated study guide covers TOGAF 10 (10th Edition, published April 202
 
 | Exam | Questions | Time | Pass Mark | Format |
 |------|-----------|------|-----------|--------|
-| Foundation (Level 1) | 40 multiple-choice | 60 min | 55% (22/40) | Closed book |
-| Practitioner (Level 2) | 8 scenario questions (gradient scoring) | 90 min | 60% (24/40 pts) | Open book |
+| Foundation — Part 1 (OGEA-101) | 40 multiple-choice | 60 min | **60% (24/40)** | Closed book |
+| Practitioner — Part 2 (OGEA-102) | 8 scenario questions (gradient scoring 5/3/1/0) | 90 min | 60% (24/40 pts) | Open book |
+| Combined (OGEA-103) | 48 questions (both parts) | 150 min | Both parts must pass | Part 2 section open book |
+
+> **Pass mark note:** Part 1 is **60%, not 55%**. The 55% (22/40) figure is the legacy TOGAF 9 Foundation pass mark and is still widely repeated in third-party material. Both TOGAF 10 papers require 60%.
+
+**Official Part 1 syllabus weighting (40 questions):**
+
+| Syllabus area | Questions |
+|---------------|-----------|
+| Concepts | 8 |
+| Introduction to the ADM | 14 |
+| Introduction to ADM Techniques | 6 |
+| Introduction to Applying the ADM | 4 |
+| Introduction to Architecture Governance | 3 |
+| Architecture Content | 5 |
+
+> Over half the Foundation paper (22 of 40) comes from **Concepts + the ADM**. Weight your revision accordingly.
 
 **Study Sequence:**
 
@@ -42,6 +58,18 @@ This consolidated study guide covers TOGAF 10 (10th Edition, published April 202
 
 **Consistent Structure in Every File:**
 - Definition → Core Concepts → Diagrams → ADM Context → Real-World Examples → Common Mistakes → Frequently Confused Concepts → Foundation Q&A → Practitioner Scenarios → Rapid Revision Sheet
+
+**Plus the five "Exam Lens" sections that close every topic file:**
+
+| Section | What it gives you |
+|---------|-------------------|
+| **Key Terms — Definition vs What It Is NOT** | Every term paired with the thing people wrongly equate it with |
+| **How It Connects — TOGAF Pillar Map** | One row per pillar: ADM, Content Framework, Content Metamodel, Enterprise Continuum, Repository, Governance, Capability-Based Planning |
+| **Foundation vs Practitioner — How This Topic Is Tested** | Stem style, correct-answer signal, and distractor style for each paper |
+| **Exam Traps — One-Line Discriminators** | The single sentence that separates each commonly confused pair |
+| **30-Second Memory Aid** | Mnemonic plus a compressed ASCII box for last-day revision |
+
+> **Reusable prompts** for building more guides, quizzing yourself, and generating full mock papers are in **[28_Study_Prompt_System.md](28_Study_Prompt_System.md)**.
 
 ---
 
@@ -84,11 +112,19 @@ This consolidated study guide covers TOGAF 10 (10th Edition, published April 202
 
 ---
 
-## Part 3 — Advanced Topics
+## Part 3 — ADM Techniques and Applying the ADM
+
+> These topics carry roughly **10 of the 40 Foundation marks** (ADM Techniques 6 + Applying the ADM 4) and dominate Practitioner scenarios.
 
 | # | Topic | File | Key Concepts |
 |---|-------|------|-------------|
-| 27 | Architecture Capability | [27_Architecture_Capability.md](27_Architecture_Capability.md) | PPTCG (five dimensions); eight core components; Architecture Maturity Levels 0–5; ACMM nine capability areas; Architecture Roles; TOGAF Skills Framework; Organisation Models; Capability Roadmap; value measurement |
+| 27 | Architecture Capability | [27_Architecture_Capability.md](27_Architecture_Capability.md) | Capability Framework components; Architecture Maturity Levels 0–5; ACMM nine capability areas; Architecture Roles; TOGAF Skills Framework (7 × 4); Organisation Models; Capability Roadmap; value measurement |
+| 29 | Capability-Based Planning | [29_Capability_Based_Planning.md](29_Capability_Based_Planning.md) | Business-driven and business-led; capability increments realised by Transition Architectures; horizontal vs vertical axes; capability dimensions; heat maps |
+| 30 | Risk Management | [30_Risk_Management.md](30_Risk_Management.md) | Initial vs **residual** risk; effect × frequency classification; Extremely High/High/Moderate/Low; five-activity process; monitored in Phase G |
+| 31 | Business Scenarios & Transformation Readiness | [31_Business_Scenarios_Readiness.md](31_Business_Scenarios_Readiness.md) | Process, environment, actors (human **and** computer), desired outcome; SMART; readiness factors; feeds risk and roadmap sequencing |
+| 32 | Security Architecture & the ADM | [32_Security_Architecture.md](32_Security_Architecture.md) | Security is **cross-cutting, not a domain**; phase-by-phase security; authN vs authZ; securable Transition Architectures; time-limited dispensations |
+| 33 | Using TOGAF with Other Frameworks | [33_TOGAF_With_Other_Frameworks.md](33_TOGAF_With_Other_Frameworks.md) | Zachman (ontology), ArchiMate (notation), ITIL (operations), COBIT (IT governance), PRINCE2/PMBOK (delivery), SAFe/Agile (intentional architecture, minimum viable architecture) |
+| 34 | Architecture Patterns & Interoperability | [34_Patterns_Interoperability.md](34_Patterns_Interoperability.md) | Pattern content (Problem/Context/Forces/Solution); patterns in the Reference Library; interoperability degrees — Business → Information → Technical |
 
 ---
 
@@ -96,7 +132,8 @@ This consolidated study guide covers TOGAF 10 (10th Edition, published April 202
 
 | # | Topic | File | Content |
 |---|-------|------|---------|
-| 26 | Mock Exams | [26_Mock_Exam.md](26_Mock_Exam.md) | Foundation: 60 questions (6 sections); Practitioner: 8 gradient-scored scenarios; Answer keys; Exam-day strategy |
+| 26 | Mock Exams | [26_Mock_Exam.md](26_Mock_Exam.md) | **Part 0: 10-question warm-up paper** (format taster, with answer key and score interpretation); Foundation: 60 questions (6 sections); Practitioner: 8 gradient-scored scenarios; Answer keys; Exam-day strategy |
+| 28 | Study Prompt System | [28_Study_Prompt_System.md](28_Study_Prompt_System.md) | Master knowledge-guide prompt; topic-cycle → file mapping; quiz-me mode; mock test generator prompt; grade-me follow-up; corrected exam format facts |
 
 ---
 
@@ -125,8 +162,10 @@ THE FOUR ARCHITECTURAL DOMAINS:
 GAP ANALYSIS PHASES: B, C, and D (NOT E — Phase E consolidates results)
 
 ARCHITECTURE PRINCIPLES:
-  5 mandatory components: Name · Statement · Rationale · Implications · Metrics
+  4 components (Open Group template): Name · Statement · Rationale · Implications
+    [some third-party material adds "Metrics" as a 5th — see Corrections below]
   5 categories: Business (8) · Data (6) · Application (3) · Technology (4) · Security (4+)
+  Quality criteria: Understandable · Robust · Complete · Consistent · Stable
   Highest-order principle: BP-1 — Primacy of Principles
   Total TOGAF sample principles: 21
   Defined in: PRELIMINARY PHASE
@@ -138,12 +177,15 @@ BUILDING BLOCKS:
   Pre-approved SBBs stored in: STANDARDS INFORMATION BASE (SIB)
 
 REFERENCE MODELS:
-  TRM: 12 service categories; Application Platform layer; Foundation Architecture
-  III-RM: 4 clusters; Boundaryless Information Flow; ON TOP of TRM (not replacing it)
+  TRM: service taxonomy; Application Platform layer; FOUNDATION Architecture
+  III-RM: Boundaryless Information Flow; described by the Standard as a
+          COMMON SYSTEMS Architecture, and as a subset of the TRM in overall
+          scope that EXPANDS certain parts   [see Corrections below]
+  TOGAF 10: reference models moved OUT of core fundamental content
 
 ENTERPRISE CONTINUUM (left to right):
   Foundation → Common Systems → Industry → Organisation-Specific
-  TRM/III-RM are at FOUNDATION level
+  TRM = Foundation level · III-RM = Common Systems level
 
 ARCHITECTURE REPOSITORY — 6 COMPONENTS:
   Architecture Metamodel · Architecture Landscape · Reference Library
@@ -153,22 +195,77 @@ GOVERNANCE:
   Architecture Board established in: PRELIMINARY PHASE
   Architecture Board issues: DISPENSATIONS (time-limited, formal, specific)
   Dispensations are: NEVER PERMANENT
-  Compliance status levels: Fully Compliant · Partially Compliant · Non-Compliant · Architecturally Divergent
+  Compliance status levels — SIX official TOGAF terms:
+    Irrelevant · Consistent · Compliant · Conformant · Fully Conformant · Non-Conformant
+    ("Fully Compliant / Partially Compliant / Architecturally Divergent"
+     are NOT TOGAF terms — see Corrections below)
 
 ARCHITECTURE CAPABILITY:
   Definition: Organisational ability to perform and govern enterprise architecture work
   Established in: PRELIMINARY PHASE
-  5 Dimensions: PPTCG — People · Process · Technology · Culture · Governance
+  Standard's Architecture Capability Framework components:
+    Architecture Board · Architecture Compliance · Architecture Contracts ·
+    Architecture Governance · Architecture Maturity Models · Skills Framework
+  PPTCG (People · Process · Technology · Culture · Governance) is a TEACHING
+    MNEMONIC, not Open Group wording — see Corrections below
   8 Core Components: Architecture Board · Principles · Framework · Repository ·
                      Organisation/Roles · Skills/Training · Governance Processes · Maturity Assessment
   Organisation Models: Centralised · Federated (most common) · Decentralised · Virtual
   TOGAF Skills Framework: 7 categories (Generic; Business; EA; Programme/Project; IT General; Technical IT; Legal)
 
 ARCHITECTURE MATURITY:
-  6 Levels: 0 (None) → 1 (Initial) → 2 (Defined) → 3 (Managed) → 4 (Measured) → 5 (Optimising)
   Framework: ACMM (Architecture Capability Maturity Model) — 9 capability areas
-  5 PPTCG Dimensions: People · Process · Technology · Culture · Governance
+  6 Levels (ACMM naming, 0–5):
+    0 None → 1 Initial → 2 Under Development → 3 Defined → 4 Managed → 5 Measured
+    [some material substitutes CMMI naming ending "Optimising" — see Corrections]
+  Assessed in: PRELIMINARY PHASE
+  Skills Framework: 7 categories × 4 proficiency levels
+    (1 Background · 2 Awareness · 3 Knowledge · 4 Expert)
+  NOTE: proficiency = 1–4 (people); maturity = 0–5 (the practice)
 ```
+
+---
+
+## Corrections — Where Common Study Material Diverges from the Standard
+
+These points appear differently in much third-party TOGAF material (and in earlier revisions of this guide). Each is flagged inline in the relevant topic file. **Answer with the "Open Group Standard" column.**
+
+**Verified against The Open Group's published certification pages (July 2026):**
+
+| # | Point | Commonly Taught | Open Group Standard | Flagged in |
+|---|-------|-----------------|---------------------|-----------|
+| 0 | **Part 1 pass mark** | 55% (22/40) — *the TOGAF 9 figure* | **60% (24/40)** — both papers require 60% | [01](01_TOGAF_Overview.md) · [26](26_Mock_Exam.md) · [28](28_Study_Prompt_System.md) |
+| 0b | **Exam codes** | OG0-091/092/093/094 (TOGAF 9) | **OGEA-101** (Part 1) · **OGEA-102** (Part 2) · **OGEA-103** (Combined) | [01](01_TOGAF_Overview.md) |
+| 0c | **Compliance status levels** | Fully Compliant / Partially Compliant / Non-Compliant / Architecturally Divergent | **Six terms:** Irrelevant · Consistent · Compliant · Conformant · Fully Conformant · Non-Conformant | [14](14_Phase_G_Implementation_Governance.md) · [25](25_Architecture_Governance.md) |
+
+**Verified against the TOGAF documentation and Standard content:**
+
+| # | Point | Commonly Taught | Open Group Standard | Flagged in |
+|---|-------|-----------------|---------------------|-----------|
+| 1 | Architecture Principle components | **5** — Name, Statement, Rationale, Implications, **Metrics** | **4** — Name, Statement, Rationale, Implications | [19](19_Architecture_Principles.md) |
+| 2 | III-RM placement on the Continuum | Foundation Architecture, "sits on top of the TRM" | **Common Systems Architecture**; a *subset of the TRM in overall scope that expands certain parts* | [21](21_Reference_Models.md) |
+| 3 | ACMM maturity level names | 0 None, 1 Initial, 2 Defined, 3 Managed, 4 Measured, 5 Optimising | **0 None, 1 Initial, 2 Under Development, 3 Defined, 4 Managed, 5 Measured** (both are six levels, 0–5) | [22](22_Architecture_Maturity.md) |
+| 4 | "PPTCG" capability dimensions | Presented as official TOGAF terminology | A **teaching mnemonic**; the Standard describes the capability via the Architecture Capability Framework components | [27](27_Architecture_Capability.md) |
+
+**Also worth knowing:** gap-analysis category sets such as "REAP" or six-way new/retire/retain/replace/migrate/enhance schemes are training elaborations. The Standard's technique is the **gap matrix** — baseline as rows, target as columns, plus a **"New" row** and an **"Eliminated" column**. See [24](24_Gap_Analysis_ADD.md).
+
+**TOGAF 10 structure (10th Edition):** the Standard is organised as **six Fundamental Content documents** — Introduction and Core Concepts · Architecture Development Method · ADM Techniques · Applying the ADM · Architecture Content · Enterprise Architecture Capability and Governance — supported by the **TOGAF Library** of Series Guides. The **TRM and III-RM moved out of the core** into the Library, so a Part 1 question about the Standard's content should not be answered with "reference models".
+
+### Open Item — Architecture Repository component list
+
+The Standard says **six classes of architectural information**, but which six appears to differ between editions. This guide currently uses the older list. See the flag in [05_Architecture_Repository.md](05_Architecture_Repository.md).
+
+| | This guide (9.1-era) | Indicated for TOGAF 10 |
+|---|---|---|
+| 4 | Standards Information Base (SIB) | **Standards Library** *(apparent rename)* |
+| 5 | Reference Library | **Architecture Requirements Repository** |
+| 6 | Governance Log | **Solutions Landscape** |
+
+**Safe exam strategy until confirmed:** learn **all eight** terms — Architecture Metamodel, Architecture Capability, Architecture Landscape, Standards Information Base / Standards Library, Reference Library, Governance Log, Architecture Requirements Repository, Solutions Landscape — and what each holds. **Resolve at:** https://pubs.opengroup.org/togaf-standard/architecture-content/chap07.html
+
+---
+
+> **Source access note:** `pubs.opengroup.org` now requires an Open Group login. Document-level links below remain correct, but you will be prompted to sign in. Exam facts above were confirmed from The Open Group's public certification pages.
 
 ---
 
@@ -197,7 +294,7 @@ ARCHITECTURE MATURITY:
 
 ## File Completion Status
 
-All 28 files have been fully enhanced with comprehensive TOGAF 10 content:
+All 29 files have been fully enhanced with comprehensive TOGAF 10 content. Every topic file (01–25, 27) additionally ends with the five **Exam Lens** sections described above:
 
 | File | Status | Key Enhancement |
 |------|--------|----------------|
@@ -227,8 +324,15 @@ All 28 files have been fully enhanced with comprehensive TOGAF 10 content:
 | 23_ADM_Iteration_Partitioning.md | ✅ Complete | Three iteration forms; four partition types |
 | 24_Gap_Analysis_ADD.md | ✅ Complete | Six gap categories; Gap Matrix; ADD lifecycle |
 | 25_Architecture_Governance.md | ✅ Complete | Architecture Board; Dispensations; Compliance Reviews |
-| 26_Mock_Exam.md | ✅ Complete | 60 Foundation + 8 Practitioner scenarios; answer keys |
-| 27_Architecture_Capability.md | ✅ Complete | PPTCG; eight components; ACMM; Roles; Skills Framework; Organisation Models; Capability Roadmap |
+| 26_Mock_Exam.md | ✅ Complete | **Part 0 warm-up (10 Q)** + 60 Foundation + 8 Practitioner scenarios; answer keys |
+| 27_Architecture_Capability.md | ✅ Complete | Capability Framework components; ACMM; Roles; Skills Framework (7 × 4); Organisation Models; Capability Roadmap |
+| 28_Study_Prompt_System.md | ✅ Complete | Master guide prompt; topic cycle; quiz-me mode; mock generator; grade-me follow-up; corrected exam facts |
+| 29_Capability_Based_Planning.md | ✅ Complete | Business-led planning; capability increments; dimensions; heat maps |
+| 30_Risk_Management.md | ✅ Complete | Initial vs residual risk; effect × frequency; five activities |
+| 31_Business_Scenarios_Readiness.md | ✅ Complete | Business Scenarios (SMART); Business Transformation Readiness Assessment |
+| 32_Security_Architecture.md | ✅ Complete | Security as cross-cutting concern; phase-by-phase security activity |
+| 33_TOGAF_With_Other_Frameworks.md | ✅ Complete | Zachman, ArchiMate, ITIL, COBIT, PRINCE2, SAFe/Agile, DoDAF |
+| 34_Patterns_Interoperability.md | ✅ Complete | Pattern content template; three degrees of interoperability |
 
 ---
 

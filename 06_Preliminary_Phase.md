@@ -442,3 +442,93 @@ The ACMM (Architecture Capability Maturity Model) levels 0–5 are assessed in t
 
 SOURCE: https://pubs.opengroup.org/togaf-standard/adm/chap05.html
 ```
+
+---
+
+## 16. Key Terms — Definition vs What It Is NOT
+
+| Term | Exam-Accurate Definition | Common Confusion — What It Is NOT |
+|------|--------------------------|-----------------------------------|
+| **Preliminary Phase** | The phase that prepares the organization to **do** architecture — establishing the Architecture Capability, principles, governance, and tailored framework | NOT the start of a specific architecture project — that is Phase A |
+| **Architecture Capability** | The organizational ability to perform and govern EA work (people, process, technology, culture, governance) | NOT a business capability; NOT a tool purchase |
+| **Organizational Model for Enterprise Architecture** | Defines the scope, roles, responsibilities, budget, and governance structure of the EA function | NOT an org chart of the whole business — it covers the *architecture* function |
+| **Tailored Architecture Framework** | TOGAF adapted to the organization — terminology, phases used, deliverables required, tools selected | NOT TOGAF applied unchanged — tailoring is expected, not optional |
+| **Architecture Principles** | General rules and guidelines with **five mandatory components**: Name, Statement, Rationale, Implications, Metrics | NOT requirements (project-specific) and NOT policies (compliance rules) |
+| **Architecture Governance Framework** | The structures and processes by which architecture is controlled — board, contracts, compliance, dispensations | NOT corporate governance or IT governance, though it nests under them |
+| **Request for Architecture Work** | The document that **triggers** an ADM cycle — output of the Preliminary Phase, input to Phase A | NOT the Statement of Architecture Work — that is the agreed scope produced *in* Phase A |
+| **Business Principles, Goals and Drivers** | Restated in the Preliminary Phase to anchor architecture work to business intent | NOT created by the architect — they are *restated* from existing business strategy |
+
+---
+
+## 17. How It Connects — TOGAF Pillar Map
+
+| Pillar | Relationship to the Preliminary Phase |
+|--------|----------------------------------------|
+| **ADM** | The phase **before** the cycle proper; it makes every later phase possible and is revisited when the capability itself must change |
+| **Architecture Content Framework** | The Preliminary Phase decides **which** deliverables and artifacts the organization will actually require (tailoring) |
+| **Content Metamodel** | Tailored here — the organization decides which metamodel extensions (governance, motivation, data, services) it will adopt |
+| **Enterprise Continuum** | Initialised here — the organization decides how it will classify assets |
+| **Architecture Repository** | **Initially populated** here — the Repository is stood up with the tailored metamodel, initial SIB, and reference material |
+| **Architecture Governance** | Established here — the **Architecture Board is constituted in the Preliminary Phase**, not in Phase G |
+| **Capability-Based Planning** | The maturity assessment (PPTCG / ACMM) run here identifies the architecture capability increments needed |
+
+---
+
+## 18. Foundation vs Practitioner — How This Topic Is Tested
+
+| Dimension | Foundation (Part 1) | Practitioner (Part 2) |
+|-----------|---------------------|------------------------|
+| **What is asked** | What is established in Preliminary vs Phase A; where principles and the board come from | How to stand up or repair an architecture capability in a described organization |
+| **Typical stem** | "In which phase are Architecture Principles defined?" | "A firm has architects but no consistent standards, no board, and inconsistent deliverables. What should be done first?" |
+| **Correct-answer signal** | "Preliminary Phase" for capability, principles, board, tailoring, initial Repository | Establish/repair the **capability and governance first** — before producing more architecture |
+| **Distractor style** | Attributing principles or the board to Phase A or Phase G | Options that start designing a target architecture while the capability gap is the real problem |
+
+**Flag:** This is the highest-yield Preliminary/Phase A boundary in both papers. Foundation: *which phase owns it*. Practitioner: *the organization is not ready — go back and build the capability*. When a Practitioner scenario describes governance chaos, the answer is usually Preliminary work, even if the project is nominally mid-ADM.
+
+---
+
+## 19. Exam Traps — One-Line Discriminators
+
+| Confusion | One-Line Rule |
+|-----------|---------------|
+| Preliminary vs Phase A | Preliminary prepares the **organization**; Phase A prepares the **project** |
+| Where principles are defined | **Preliminary Phase** — Phase A *applies* and validates them, it does not create them |
+| Where the Architecture Board is set up | **Preliminary Phase** — Phase G *uses* it |
+| Request for Architecture Work vs Statement of Architecture Work | Request = **trigger** (out of Preliminary); Statement = **agreed scope** (out of Phase A) |
+| Principles vs requirements vs policies | Principle = enduring rule; Requirement = project-specific need; Policy = compliance obligation |
+| Tailoring as optional | TOGAF **must** be tailored — "use TOGAF exactly as published" is a wrong answer |
+| Business principles origin | **Restated**, not invented, by the architect |
+| Preliminary as one-off | It is **revisited** whenever the capability, principles, or governance need to change |
+
+---
+
+## 20. 30-Second Memory Aid
+
+**What Preliminary produces — "P-R-I-G-O":**
+> **P**rinciples · **R**epository (initial) · **I**nitial tailored framework · **G**overnance (Board) · **O**rganizational Model
+
+**One-line test:** *"Am I setting up the machine, or running the machine?"* Setting up = **Preliminary**. Running = **Phase A onward**.
+
+```
++======================================================================+
+| PRELIMINARY PHASE - ONE BOX                                          |
++======================================================================+
+| QUESTION IT ANSWERS: "Are we able to do architecture at all?"        |
++======================================================================+
+| ESTABLISHES:                                                         |
+|   - Architecture CAPABILITY (People/Process/Technology/Culture/Gov)  |
+|   - Architecture PRINCIPLES (Name/Statement/Rationale/Implications/  |
+|                              Metrics - all 5 mandatory)              |
+|   - ARCHITECTURE BOARD + governance framework                        |
+|   - TAILORED framework + tools + tailored metamodel                  |
+|   - INITIAL Architecture Repository                                  |
+|   - Organizational Model for EA                                      |
+| TRIGGERS: Request for Architecture Work  -> feeds Phase A            |
++======================================================================+
+| x Principles are NOT defined in Phase A                              |
+| x Board is NOT created in Phase G                                    |
+| x Prelim = set up the MACHINE; Phase A = run it for ONE project      |
++======================================================================+
+```
+
+SOURCE: https://pubs.opengroup.org/togaf-standard/adm/chap04.html

@@ -857,3 +857,94 @@ The company has Architecture Principles: "Technology Independence", "Control Tec
 > **Architecture Content Framework:** https://pubs.opengroup.org/togaf-standard/arch-content/chap30.html
 > **TOGAF Standard Overview:** https://www.opengroup.org/togaf
 > *TOGAF® is a registered trademark of The Open Group.*
+
+---
+
+## 20. Key Terms — Definition vs What It Is NOT
+
+| Term | Exam-Accurate Definition | Common Confusion — What It Is NOT |
+|------|--------------------------|-----------------------------------|
+| **Building Block** | A package of functionality defined to meet business needs across an organization; potentially re-usable | NOT an artifact — artifacts *describe* building blocks |
+| **Architecture Building Block (ABB)** | Describes required capability and shapes the specification of SBBs — the **WHAT**, technology-agnostic | NOT a product, NOT a vendor choice, NOT implementation-specific |
+| **Solution Building Block (SBB)** | Defines what products and components will implement the required capability — the **HOW** | NOT produced in Phases B/C/D — SBB selection belongs to **Phase E** |
+| **Building block specification** | Definition of what the building block does, its interfaces, and its interoperability requirements | NOT the internal design — a building block is specified by its **boundary**, not its innards |
+| **ABB→SBB relationship** | **Many-to-many** — one ABB may be realised by several SBBs, and one SBB may realise several ABBs | NOT one-to-one — this is a frequently examined fact |
+| **Re-usability** | A building block is ideally re-usable and replaceable, and well specified | NOT guaranteed — re-usability is a design goal, not an automatic property |
+| **Building block boundary** | Defined by what the block does and what it exposes, allowing it to be replaced without redesigning consumers | NOT arbitrary — poor boundaries are what make architectures brittle |
+| **Building block evolution** | Building blocks evolve to exploit technology and standards, and may be assembled from, or be sub-assemblies of, other building blocks | NOT static — evolution is expected across ADM cycles |
+
+---
+
+## 21. How It Connects — TOGAF Pillar Map
+
+| Pillar | Relationship to Building Blocks |
+|--------|----------------------------------|
+| **ADM** | ABBs are developed in **Phases A–D**; the ABB→SBB translation occurs in **Phase E**; Phase G verifies delivered SBBs conform to specified ABBs |
+| **Architecture Content Framework** | Building blocks are the *things*; catalogs, matrices, and diagrams are the *artifacts that describe them* |
+| **Content Metamodel** | Building blocks map to metamodel entities across all four domains (business service, data component, application component, technology component) |
+| **Enterprise Continuum** | **ABBs populate the Architecture Continuum; SBBs populate the Solutions Continuum** — this is the cleanest mapping in TOGAF |
+| **Architecture Repository** | Re-usable ABBs and patterns sit in the **Reference Library**; pre-approved SBBs and mandated products sit in the **SIB** |
+| **Architecture Governance** | Compliance review asks one core question: do the delivered SBBs satisfy the agreed ABBs? |
+| **Capability-Based Planning** | Building blocks are grouped into work packages that deliver capability increments |
+
+---
+
+## 22. Foundation vs Practitioner — How This Topic Is Tested
+
+| Dimension | Foundation (Part 1) | Practitioner (Part 2) |
+|-----------|---------------------|------------------------|
+| **What is asked** | ABB vs SBB; which phase each belongs to; the many-to-many cardinality | Whether a proposed solution component legitimately satisfies the specified capability |
+| **Typical stem** | "Architecture Building Blocks are associated with which part of the Enterprise Continuum?" | "A vendor proposes a suite covering three specified ABBs plus functions nobody asked for. What should the architect do?" |
+| **Correct-answer signal** | ABB = Architecture Continuum, Phases A–D; SBB = Solutions Continuum, Phase E | Evaluate the SBB **against the ABB specification and the SIB**, and govern the surplus scope rather than accepting it silently |
+| **Distractor style** | Placing SBBs in Phases B/C/D; asserting one-to-one mapping | Options that accept the product because it is convenient, or reject it without assessing fit against the specification |
+
+**Flag:** Foundation tests the **taxonomy and timing**; Practitioner tests **conformance judgement**. When a Practitioner scenario names a product, the correct move is always to test it against the ABB specification and SIB — never to evaluate the product on its own merits.
+
+---
+
+## 23. Exam Traps — One-Line Discriminators
+
+| Confusion | One-Line Rule |
+|-----------|---------------|
+| ABB vs SBB | ABB = **WHAT is needed** (abstract); SBB = **HOW it is delivered** (specific) |
+| Which phase | ABBs: **A–D**; SBBs: **E** |
+| Which continuum | ABB → **Architecture** Continuum; SBB → **Solutions** Continuum |
+| Cardinality | **Many-to-many**, never one-to-one |
+| Building block vs artifact | Building block **is**; artifact **describes** |
+| Where approved SBBs live | The **Standards Information Base** |
+| Building block vs component | "Component" is a metamodel entity type; "building block" is the packaging concept spanning domains |
+| Specification scope | Specified by **boundary and interfaces**, not internal design |
+
+---
+
+## 24. 30-Second Memory Aid
+
+**The two-word test — "ABB = Ability. SBB = Solution."**
+> If you can name a vendor, it is an **SBB**. If you cannot, it is an **ABB**.
+
+**Timing — "Abstract early, Specific late": A–D abstract, E specific.**
+
+```
++======================================================================+
+| BUILDING BLOCKS - ONE BOX                                            |
++======================================================================+
+| ARCHITECTURE BUILDING BLOCK (ABB)   | SOLUTION BUILDING BLOCK (SBB)  |
+|   WHAT capability is required       |   HOW it will be delivered     |
+|   technology-agnostic               |   product/vendor specific      |
+|   Phases A - B - C - D              |   Phase E                      |
+|   Architecture Continuum            |   Solutions Continuum          |
+|   Reference Library (re-usable)     |   Standards Info Base (approved)|
+|   e.g. "Customer Master Data mgmt"  |   e.g. a named MDM product     |
++======================================================================+
+| RELATIONSHIP: MANY-TO-MANY                                           |
+|   one ABB  -> may need several SBBs                                  |
+|   one SBB  -> may satisfy several ABBs                               |
++======================================================================+
+| PHASE G asks: do the delivered SBBs satisfy the agreed ABBs?         |
++======================================================================+
+| x SBBs are NOT selected in Phase C or D                              |
+| x The mapping is NEVER one-to-one                                    |
++======================================================================+
+```
+
+SOURCE: https://pubs.opengroup.org/togaf-standard/arch-content/

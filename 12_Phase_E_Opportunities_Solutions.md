@@ -568,3 +568,92 @@ Phase E prioritises work packages using multiple criteria:
 *Source: The Open Group TOGAF Standard, 10th Edition — https://www.opengroup.org/togaf*
 *Phase E Opportunities and Solutions: https://pubs.opengroup.org/togaf-standard/adm/chap11.html*
 *Architecture Roadmap: https://pubs.opengroup.org/togaf-standard/arch-tools/*
+
+---
+
+## 15. Key Terms — Definition vs What It Is NOT
+
+| Term | Exam-Accurate Definition | Common Confusion — What It Is NOT |
+|------|--------------------------|-----------------------------------|
+| **Phase E — Opportunities & Solutions** | The phase that **consolidates** the gap analysis results from Phases B, C, and D, identifies delivery vehicles, and produces the first complete Architecture Roadmap | NOT where gap analysis is performed — B/C/D do that; E consolidates them |
+| **Work Package** | A set of actions identified to achieve one or more objectives for the business — the unit of delivery | NOT a project — a project is a delivery vehicle that may implement one or more work packages |
+| **Transition Architecture** | A formal description of the enterprise at an **agreed architecturally significant state** between the Baseline and Target Architectures | NOT a milestone or a phase gate — it is a **complete, coherent architecture** in its own right |
+| **Architecture Roadmap** | The listing of individual increments of change, with timelines, showing progression from Baseline to Target | NOT the Migration Plan — the roadmap shows **what and in what order**, the plan shows **when, by whom, and at what cost** |
+| **Solution Building Block (SBB)** | The concrete, implementable component selected to realise an ABB | NOT defined in Phases B/C/D — those define ABBs; **Phase E is where ABB becomes SBB** |
+| **Implementation Factor Assessment and Deduction Matrix** | Documents factors (risks, constraints, dependencies) affecting implementation and their consequences | NOT a risk register in the project sense — it is architecture-level |
+| **Consolidated Gaps, Solutions and Dependencies Matrix** | Groups gaps from all domains, assigns solutions, and exposes dependencies between them | NOT the gap analysis itself — it is the **consolidation** of gaps already found |
+| **Capability Increment** | A discrete, deliverable step of business capability delivered by a Transition Architecture | NOT a technology release — capability increments are expressed in business outcomes |
+
+---
+
+## 16. How It Connects — TOGAF Pillar Map
+
+| Pillar | Relationship to Phase E |
+|--------|--------------------------|
+| **ADM** | The pivot from **architecture definition** (B/C/D) to **architecture realisation** (F/G); the first phase concerned with delivery feasibility |
+| **Architecture Content Framework** | Produces the Architecture Roadmap, Transition Architectures, work packages, and the Implementation and Migration Plan (initial version) |
+| **Content Metamodel** | Links gaps to solutions and to the building blocks that will deliver them |
+| **Enterprise Continuum** | The phase where architecture work **crosses from the Architecture Continuum to the Solutions Continuum** — ABB to SBB |
+| **Architecture Repository** | Selected SBBs and reusable solution patterns are drawn from, and returned to, the Repository |
+| **Architecture Governance** | Transition Architectures and the roadmap are approved by the Architecture Board; they become the baseline for Phase G compliance |
+| **Capability-Based Planning** | Central here — work packages are grouped into **capability increments**, each realised by a Transition Architecture |
+
+---
+
+## 17. Foundation vs Practitioner — How This Topic Is Tested
+
+| Dimension | Foundation (Part 1) | Practitioner (Part 2) |
+|-----------|---------------------|------------------------|
+| **What is asked** | Phase E outputs; definition of Transition Architecture and work package | How to sequence delivery when the target is too large to deliver at once |
+| **Typical stem** | "What is the primary output of Phase E?" | "The target architecture needs three years, but the board wants demonstrable value in nine months. What should the architect do?" |
+| **Correct-answer signal** | Consolidated gaps grouped into **work packages and Transition Architectures** | Define **Transition Architectures** delivering coherent capability increments — each a viable end state, not an arbitrary cut |
+| **Distractor style** | Confusing Phase E outputs with Phase F's Migration Plan | Options that deliver a technically convenient slice with no business capability, or that defer all value to the end |
+
+**Flag:** Transition Architecture is tested in both papers but with opposite emphasis. Foundation: *it is an intermediate agreed state*. Practitioner: *each transition must be independently coherent and deliver business value* — a slice that leaves the enterprise unable to operate is never the best answer.
+
+---
+
+## 18. Exam Traps — One-Line Discriminators
+
+| Confusion | One-Line Rule |
+|-----------|---------------|
+| Phase E vs Phase F | E = **identify and group** (roadmap, transitions); F = **schedule and resource** (migration plan) |
+| Where gap analysis happens | **B, C, D** perform it; **E consolidates** it |
+| Transition Architecture vs milestone | Transition = a **complete, operable architecture**; a milestone is just a date |
+| Roadmap vs Migration Plan | Roadmap = **what and in what order**; Plan = **when, who, how much** |
+| Work package vs project | Work package = **unit of architectural change**; project = **delivery vehicle** |
+| ABB vs SBB timing | ABBs in **A–D**; SBB selection in **E** |
+| Transition count | There may be **zero, one, or many** Transition Architectures — only use them when the target cannot be reached in one step |
+| Business value slicing | Increment on **capability**, not on technology layers |
+
+---
+
+## 19. 30-Second Memory Aid
+
+**Phase E in four words — "Consolidate, Group, Sequence, Solutionise."**
+
+**The E/F split — "E draws the map. F books the journey."**
+
+```
++======================================================================+
+| PHASE E - OPPORTUNITIES & SOLUTIONS - ONE BOX                        |
++======================================================================+
+| INPUT  : gap analyses from B + C + D (already performed)             |
+| DO     : 1 CONSOLIDATE gaps across all four domains                  |
+|          2 GROUP related gaps into WORK PACKAGES                     |
+|          3 Translate ABB -> SBB   (cross into Solutions Continuum)   |
+|          4 Define TRANSITION ARCHITECTURES (coherent end states)     |
+|          5 Assess implementation factors and dependencies            |
+| OUTPUT : ARCHITECTURE ROADMAP                                        |
+|          TRANSITION ARCHITECTURES                                    |
+|          WORK PACKAGES                                               |
+|          Implementation & Migration Plan (initial / v0.1)            |
++======================================================================+
+| BASELINE ---> [Transition 1] ---> [Transition 2] ---> TARGET         |
+|   each transition = operable, valuable, agreed state                 |
++======================================================================+
+| x E does NOT perform gap analysis    x E != Migration Plan (that's F)|
++======================================================================+
+```
+
+SOURCE: https://pubs.opengroup.org/togaf-standard/adm/chap09.html

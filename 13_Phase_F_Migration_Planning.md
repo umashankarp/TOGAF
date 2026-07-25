@@ -561,3 +561,91 @@ A key Phase F activity is aligning the Implementation and Migration Plan with co
 *Source: The Open Group TOGAF Standard, 10th Edition — https://www.opengroup.org/togaf*
 *Phase F Migration Planning: https://pubs.opengroup.org/togaf-standard/adm/chap12.html*
 *Architecture Roadmap: https://pubs.opengroup.org/togaf-standard/arch-tools/*
+
+---
+
+## 16. Key Terms — Definition vs What It Is NOT
+
+| Term | Exam-Accurate Definition | Common Confusion — What It Is NOT |
+|------|--------------------------|-----------------------------------|
+| **Phase F — Migration Planning** | The phase that finalises the Implementation and Migration Plan, ensuring it is coordinated with the enterprise's other change activity and business planning cycles | NOT where work packages are first identified — that is Phase E |
+| **Implementation and Migration Plan** | The detailed, resourced, costed, and sequenced plan for realising the Transition Architectures | NOT the Architecture Roadmap — the roadmap is the ordered set of increments, the plan is the executable schedule |
+| **Business Value Assessment** | Technique for assessing and prioritising work packages by business value and risk | NOT a financial business case alone — value, risk, and dependency all weigh |
+| **Implementation Governance Model** | Defines how architecture governance will apply during implementation, prepared in Phase F for use in Phase G | NOT the Architecture Governance Framework — that is enterprise-wide and set in the Preliminary Phase |
+| **Transition Architecture (in Phase F)** | Confirmed and scheduled here, having been defined in Phase E | NOT redefined in F — F sequences and resources what E defined |
+| **Architecture Roadmap (finalised)** | The roadmap updated with agreed dates, dependencies, and resourcing | NOT a new roadmap — Phase F refines the Phase E output |
+| **Project/Portfolio alignment** | Ensuring architecture increments align to existing portfolio, budget, and delivery cycles | NOT architecture surrendering to project convenience — alignment is negotiated, not conceded |
+| **Cost/benefit and risk validation** | Final confirmation that the sequence delivers value and that risks are acceptable | NOT the Business Transformation Readiness Assessment (Phase A) |
+
+---
+
+## 17. How It Connects — TOGAF Pillar Map
+
+| Pillar | Relationship to Phase F |
+|--------|--------------------------|
+| **ADM** | Converts the Phase E roadmap into an executable, funded plan; hands over to Phase G for governed delivery |
+| **Architecture Content Framework** | Produces the finalised Implementation and Migration Plan and the Implementation Governance Model |
+| **Content Metamodel** | Adds timing, dependency, and resourcing attributes to the work packages already modelled |
+| **Enterprise Continuum** | Solution assets selected in E are confirmed as deliverable, and reusable solutions are prioritised to reduce cost |
+| **Architecture Repository** | The approved plan and updated roadmap are stored; the Architecture Landscape is updated with planned states |
+| **Architecture Governance** | The Architecture Board approves the plan; Architecture Contracts are prepared for the implementers |
+| **Capability-Based Planning** | Sequencing is driven by capability increments and their dependencies, aligned to business planning cycles |
+
+---
+
+## 18. Foundation vs Practitioner — How This Topic Is Tested
+
+| Dimension | Foundation (Part 1) | Practitioner (Part 2) |
+|-----------|---------------------|------------------------|
+| **What is asked** | What Phase F produces; the E/F boundary | How to prioritise and sequence competing work packages under real constraints |
+| **Typical stem** | "In which phase is the Implementation and Migration Plan finalised?" | "Budget covers only half the roadmap this year. How should the architect decide what goes first?" |
+| **Correct-answer signal** | Phase F = finalised, resourced, sequenced plan | Prioritise on **business value, risk, and dependency**, keeping each Transition Architecture coherent |
+| **Distractor style** | Attributing work package identification to F | Options that sequence by technical convenience, by loudest stakeholder, or that break a transition into an unusable state |
+
+**Flag:** Practitioner scenarios here are almost always **prioritisation under constraint**. The winning answer uses an explicit value-and-risk technique and preserves the integrity of each Transition Architecture; the second-best usually gets the technique right but ignores dependencies.
+
+---
+
+## 19. Exam Traps — One-Line Discriminators
+
+| Confusion | One-Line Rule |
+|-----------|---------------|
+| Phase E vs Phase F | E **identifies and groups**; F **sequences, resources, and costs** |
+| Roadmap vs Implementation and Migration Plan | Roadmap = **ordered increments**; Plan = **executable schedule with owners and money** |
+| Implementation Governance Model vs Governance Framework | Model = **for this implementation** (Phase F); Framework = **enterprise-wide** (Preliminary) |
+| Phase F vs Phase G | F **plans** the delivery; G **governs** it while it happens |
+| Prioritisation basis | Business **value and risk**, not technical convenience |
+| Who owns the plan | Architecture contributes; **the business owns funding and scheduling decisions** |
+| Transition integrity | Never sequence a transition into a state the enterprise cannot operate |
+| Architecture Contracts | Prepared around the F→G boundary, **signed** to govern implementation |
+
+---
+
+## 20. 30-Second Memory Aid
+
+**E vs F — "E = WHAT and IN WHAT ORDER. F = WHEN, WHO, HOW MUCH."**
+
+**Prioritisation triad — "V-R-D": Value · Risk · Dependency.**
+
+```
++======================================================================+
+| PHASE F - MIGRATION PLANNING - ONE BOX                               |
++======================================================================+
+| INPUT  : Architecture Roadmap + Transition Architectures (from E)    |
+| DO     : - assess BUSINESS VALUE of each work package                |
+|          - confirm dependencies and risks                            |
+|          - align to portfolio, budget, business planning cycles      |
+|          - sequence into a funded, resourced schedule                |
+|          - prepare Implementation Governance Model                   |
+| OUTPUT : IMPLEMENTATION AND MIGRATION PLAN (finalised)               |
+|          finalised Architecture Roadmap                              |
+|          Implementation Governance Model -> used in Phase G          |
++======================================================================+
+| PRIORITISE ON: Value + Risk + Dependency  (NOT technical preference) |
++======================================================================+
+| x F does not identify work packages (that was E)                     |
+| x F plans; G governs delivery                                        |
++======================================================================+
+```
+
+SOURCE: https://pubs.opengroup.org/togaf-standard/adm/chap10.html

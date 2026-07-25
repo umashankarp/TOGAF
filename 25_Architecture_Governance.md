@@ -716,7 +716,9 @@ A: A Dispensation (waiver) is a formal, time-limited permission issued by the Ar
 A: Architecture Governance is established in the **Preliminary Phase** — before Phase A begins. The Preliminary Phase constitutes the Architecture Board, approves the initial Architecture Principles, establishes the Architecture Repository, and defines the governance processes. Phase A's Architecture Vision has governance context because the Preliminary Phase established it.
 
 **Q5. What are the four compliance status levels for Architecture Compliance Reviews?**
-A: (1) **Fully Compliant** — implementation matches Target Architecture in all material aspects; (2) **Partially Compliant** — complies with most requirements; minor deviations have approved dispensations; Architecture Board approves with conditions; (3) **Non-Compliant** — significant unapproved deviations; Architecture Board rejects and requires remediation; (4) **Architecturally Divergent** — so different from Target Architecture that a new ADM cycle or fundamental redesign is required.
+A: TOGAF defines **six** compliance levels, based on how the implementation relates to the architecture specification: (1) **Irrelevant** — the implementation has no features in common with the specification; (2) **Consistent** — some features are implemented in accordance with the specification, but not all of it; (3) **Compliant** — all implemented features are covered by the specification (nothing extra), though not all specified features are present; (4) **Conformant** — all specified features are implemented, plus some additional features; (5) **Fully Conformant** — full correspondence between specification and implementation; (6) **Non-Conformant** — some features are implemented **not** in accordance with the specification.
+
+> ⚠️ **Correction:** earlier revisions of this guide listed "Fully Compliant / Partially Compliant / Non-Compliant / Architecturally Divergent". **Those are not TOGAF terms** — use the six above. The distinction that most often decides a question is **Compliant** (nothing beyond the spec, but incomplete) vs **Conformant** (spec fully met, plus extras).
 
 **Q6. What is the difference between a Dispensation and an Architecture Change Request?**
 A: A **Dispensation** is a time-limited permission for one project to deviate from an approved standard — the standard itself does not change. An **Architecture Change Request** is a formal request to change the approved standard for all future work — if approved by the Architecture Board, it updates the Architecture Repository, the SIB, or Architecture Principles permanently (or until changed again).
@@ -885,13 +887,17 @@ Architecture Board moves from processing individual dispensations to:
 ║  ≠ Architecture Change Request (Dispensation = one project temporary;       ║
 ║    Change Request = permanent change for all future work)                   ║
 ╠══════════════════════════════════════════════════════════════════════════════╣
-║  COMPLIANCE STATUS LEVELS:                                                   ║
-║  1. Fully Compliant → Approve                                               ║
-║  2. Partially Compliant → Approve with conditions + remediation plan        ║
-║  3. Non-Compliant → Reject; remediation required                           ║
-║  4. Architecturally Divergent → New ADM cycle or fundamental redesign       ║
+║  COMPLIANCE STATUS LEVELS — SIX OFFICIAL TOGAF TERMS:                       ║
+║  1. Irrelevant       → no features in common with the specification         ║
+║  2. Consistent       → some features per spec, but not all of the spec      ║
+║  3. Compliant        → all implemented features are covered by the spec     ║
+║  4. Conformant       → all spec features implemented, PLUS extra features   ║
+║  5. Fully Conformant → full correspondence spec <-> implementation          ║
+║  6. Non-Conformant   → some features implemented NOT per the specification  ║
 ╠══════════════════════════════════════════════════════════════════════════════╣
 ║  EXAM TRAPS:                                                                 ║
+║  ✗ "Fully Compliant / Partially Compliant / Architecturally Divergent"      ║
+║      → WRONG: not TOGAF terms. Use the six levels above.                    ║
 ║  ✗ Governance established in Phase A → WRONG (Preliminary Phase)           ║
 ║  ✗ Dispensations are permanent → WRONG (always time-limited)               ║
 ║  ✗ Any architect can issue dispensations → WRONG (Architecture Board only) ║
@@ -907,3 +913,96 @@ Architecture Board moves from processing individual dispensations to:
 > **TOGAF Standard Overview:** https://www.opengroup.org/togaf
 > **ADM Practitioners Guide:** https://pubs.opengroup.org/togaf-standard/adm-practitioners/
 > *TOGAF® is a registered trademark of The Open Group.*
+
+---
+
+## 16. Key Terms — Definition vs What It Is NOT
+
+| Term | Exam-Accurate Definition | Common Confusion — What It Is NOT |
+|------|--------------------------|-----------------------------------|
+| **Architecture Governance** | The practice by which enterprise architectures are managed and controlled at an enterprise-wide level | NOT corporate or IT governance — architecture governance **nests inside** them |
+| **Architecture Board** | The cross-organizational body responsible for governing the architecture, with representation from all key stakeholders | NOT a design authority for solutions, and NOT the architect's line management |
+| **Governance framework — three elements** | **Process, Content, and Context** — the conceptual structure of architecture governance | NOT the same as the governance *processes* listed below |
+| **Governance processes** | Policy Management, Compliance, Dispensation, Monitoring and Reporting, Business Control, and Environment Management | NOT project management processes |
+| **Architecture Contract** | The joint agreement between development partners and sponsors on deliverables, quality, and fitness-for-purpose | NOT a commercial contract — its subject is architectural conformance |
+| **Dispensation** | A **time-limited, conditional** waiver allowing a deviation from the mandated architecture or standards | NOT permanent, NOT unconditional, and NOT grantable by an individual architect |
+| **Compliance assessment** | The formal judgement of a project's conformance, expressed on the TOGAF gradations | NOT binary pass/fail |
+| **Governance Log** | The Repository component recording all governance decisions, assessments, contracts, and dispensations | NOT a project issue log |
+
+---
+
+## 17. How It Connects — TOGAF Pillar Map
+
+| Pillar | Relationship to Architecture Governance |
+|--------|------------------------------------------|
+| **ADM** | **Established in the Preliminary Phase**; gates every phase exit; becomes the primary activity in **Phase G**; classifies change in **Phase H** |
+| **Architecture Content Framework** | Deliverables are the objects of review; Architecture Contracts and compliance assessments are themselves deliverables |
+| **Content Metamodel** | Governance extensions model the decisions, contracts, and responsible parties |
+| **Enterprise Continuum** | The board decides which assets are promoted to more re-usable levels and become mandated |
+| **Architecture Repository** | Holds the **Governance Log** and the **SIB** — the two instruments governance depends on |
+| **Architecture Capability** | Governance is one of the core components of the architecture capability established in the Preliminary Phase |
+| **Capability-Based Planning** | Governance gates funding of successive capability increments — each must be delivered as agreed before the next proceeds |
+
+---
+
+## 18. Foundation vs Practitioner — How This Topic Is Tested
+
+| Dimension | Foundation (Part 1) | Practitioner (Part 2) |
+|-----------|---------------------|------------------------|
+| **What is asked** | Who approves architecture; what dispensations and contracts are; where governance is established | How to govern a specific breach, conflict, or overload of exceptions |
+| **Typical stem** | "Who typically has final authority to approve an architecture at completion of a phase?" | "Dispensation requests have risen sharply and teams treat them as routine. What should the architect do?" |
+| **Correct-answer signal** | The **Architecture Board**; governance established in the **Preliminary Phase** | Treat the volume as a **signal that the standards are wrong** — review the baseline standards, not just the individual requests |
+| **Distractor style** | Naming the CTO, sponsor, or lead architect as default approver | Options that grant all requests, refuse all requests, or tighten enforcement without asking why exceptions are rising |
+
+**Flag:** Foundation asks **who decides**; Practitioner asks **what the pattern of decisions is telling you**. A high dispensation rate is the classic Practitioner signal that the **architecture or standards need revision** — answers that only process the requests faster score poorly.
+
+---
+
+## 19. Exam Traps — One-Line Discriminators
+
+| Confusion | One-Line Rule |
+|-----------|---------------|
+| Where governance is established | **Preliminary Phase** — Phase G **exercises** it |
+| Architecture Board vs project board | The Architecture Board governs **architecture**, across projects |
+| Dispensation vs exemption | Dispensation = **time-limited and conditional**; permanent waiver is always wrong |
+| Architecture Contract vs commercial contract | Architectural fitness vs commercial terms |
+| Governance framework elements | **Process, Content, Context** |
+| Compliance outcome | A **gradation**, not pass/fail |
+| Who grants dispensations | The **Architecture Board** — never an individual architect |
+| Rising exception volume | A signal to **review the standards**, not merely to enforce harder |
+
+---
+
+## 20. 30-Second Memory Aid
+
+**Governance framework — "P-C-C": Process · Content · Context.**
+
+**The board's instruments — "C-C-D-L": Contract · Compliance review · Dispensation · Log.**
+
+**Dispensation rule — "Time-boxed, conditional, logged — never permanent."**
+
+```
++======================================================================+
+| ARCHITECTURE GOVERNANCE - ONE BOX                                    |
++======================================================================+
+| ESTABLISHED IN : PRELIMINARY PHASE                                   |
+| EXERCISED IN   : every phase gate - intensively in PHASE G           |
+| DECIDED BY     : THE ARCHITECTURE BOARD (cross-organizational)       |
++======================================================================+
+| FRAMEWORK  : Process | Content | Context                             |
+| PROCESSES  : Policy Mgmt - Compliance - Dispensation                 |
+|              Monitoring & Reporting - Business Control - Environment |
+| INSTRUMENTS: Architecture CONTRACT   -> binds delivery               |
+|              COMPLIANCE REVIEW       -> tests conformance            |
+|              DISPENSATION            -> time-limited deviation       |
+|              GOVERNANCE LOG          -> records every decision       |
++======================================================================+
+| SIGNAL TO READ: many dispensations = the STANDARDS are wrong,        |
+|                 not just the projects                                |
++======================================================================+
+| x Board != project board   x Dispensation is NEVER permanent         |
+| x Governance is established in PRELIM, not in Phase G                |
++======================================================================+
+```
+
+SOURCE: https://pubs.opengroup.org/togaf-standard/adm-practitioners/

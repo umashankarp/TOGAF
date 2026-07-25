@@ -601,3 +601,94 @@ Selecting Salesforce or Adobe first would produce a data model constrained by ve
 *Source: The Open Group TOGAF Standard, 10th Edition — https://www.opengroup.org/togaf*
 *Phase C Data Architecture: https://pubs.opengroup.org/togaf-standard/adm/chap09.html*
 *DAMA-DMBOK alignment: https://www.dama.org/cpages/body-of-knowledge*
+
+---
+
+## 19. Key Terms — Definition vs What It Is NOT
+
+| Term | Exam-Accurate Definition | Common Confusion — What It Is NOT |
+|------|--------------------------|-----------------------------------|
+| **Data Architecture** | The part of Phase C describing the structure of an organization's logical and physical data assets and data management resources | NOT database design — Data Architecture is logical and enterprise-wide; database schemas are implementation |
+| **Data Entity** | An encapsulation of data recognised by a business domain expert as a discrete, meaningful thing | NOT a table and NOT a file — those are physical realisations |
+| **Conceptual Data Model** | The highest-level model — key business data entities and their relationships, technology-neutral | NOT a logical or physical model — no keys, no types, no platform |
+| **Logical Data Model** | Detailed entities, attributes, and relationships, still independent of any DBMS | NOT physical — normalisation belongs here, indexing does not |
+| **Data Component** | A boundary-drawn grouping of data entities treated as a unit (an ABB or SBB for data) | NOT the same as a data entity — a component groups entities |
+| **Application/Data Matrix (CRUD)** | Artifact mapping which applications **C**reate, **R**ead, **U**pdate, **D**elete which data entities | NOT a data flow diagram — it shows *rights and ownership*, not movement |
+| **Data Dissemination Diagram** | Shows the relationship between data entities, business services, and application components — how data moves and is provisioned | NOT the CRUD matrix — this one shows *flow and provisioning* |
+| **Data Governance** | The framework of ownership, stewardship, quality, and lifecycle rules for data assets | NOT Architecture Governance — a different governance domain, though it is subject to it |
+
+---
+
+## 20. How It Connects — TOGAF Pillar Map
+
+| Pillar | Relationship to Data Architecture |
+|--------|-----------------------------------|
+| **ADM** | First half of Phase C (Information Systems); constrained by Phase B outputs and constrains Phase D infrastructure choices |
+| **Architecture Content Framework** | Produces the data sections of the ADD and Architecture Requirements Specification, plus data catalogs, matrices, and diagrams |
+| **Content Metamodel** | Populates data entities, data components, and their relationships to business entities (which process uses which entity) |
+| **Enterprise Continuum** | Industry data models (HL7 FHIR, ACORD, BIAN, ARTS) sit at **Industry** level and should be evaluated before bespoke modelling |
+| **Architecture Repository** | Baseline data models retrieved from the Architecture Landscape; data standards mandated via the SIB |
+| **Architecture Governance** | Data ownership, privacy, and retention decisions are governance-controlled; non-compliance may require a dispensation |
+| **Capability-Based Planning** | Data readiness frequently gates capability increments — a capability cannot be delivered if its data foundations are absent |
+
+---
+
+## 21. Foundation vs Practitioner — How This Topic Is Tested
+
+| Dimension | Foundation (Part 1) | Practitioner (Part 2) |
+|-----------|---------------------|------------------------|
+| **What is asked** | Model levels (conceptual/logical/physical); which artifact does what | Which data artifact resolves a stated concern — usually ownership, duplication, or migration |
+| **Typical stem** | "Which model shows key business data entities without technology detail?" | "Three systems each claim to master customer data. What should the architect produce to resolve this?" |
+| **Correct-answer signal** | Conceptual = business entities only; CRUD matrix = create/read/update/delete rights | The **Application/Data (CRUD) matrix** to expose ownership conflicts, then a mastering decision through governance |
+| **Distractor style** | Confusing conceptual with logical; calling a CRUD matrix a data flow | Options that pick a technology (MDM product) before establishing ownership |
+
+**Flag:** Practitioner scenarios about **duplicate or conflicting data ownership** almost always resolve to the CRUD matrix — it is the artifact designed to make ownership conflicts visible. Foundation will instead ask you to define what a CRUD matrix *is*.
+
+---
+
+## 22. Exam Traps — One-Line Discriminators
+
+| Confusion | One-Line Rule |
+|-----------|---------------|
+| Data Architecture vs database design | Architecture is **logical and enterprise-wide**; database design is **physical and system-specific** |
+| Conceptual vs Logical vs Physical | Conceptual = **business entities**; Logical = **attributes and keys, DBMS-neutral**; Physical = **platform-specific** |
+| Data Entity vs Data Component | Entity = **one meaningful thing**; Component = **a grouping of entities** |
+| CRUD matrix vs Data Dissemination diagram | CRUD = **who owns/changes what**; Dissemination = **how data flows and is provisioned** |
+| Data Architecture vs Data Governance | Architecture = **structure**; Governance = **ownership, quality and rules** |
+| Phase C order | Data and Application are both Phase C; either order is permitted, but **both follow Phase B** |
+| Data Migration diagram vs Migration Plan | Data Migration diagram = **Phase C artifact**; Migration Plan = **Phase F deliverable** |
+| Master data conflicts | Resolve via **ownership decision through governance**, not by buying a tool |
+
+---
+
+## 23. 30-Second Memory Aid
+
+**Model levels — "C-L-P: Concept, Columns, Cluster":**
+> **C**onceptual = business entities · **L**ogical = attributes/keys, no platform · **P**hysical = platform and storage
+
+**Artifact test — "Matrix says WHO, Diagram says HOW it moves."**
+
+```
++======================================================================+
+| PHASE C - DATA ARCHITECTURE - ONE BOX                                |
++======================================================================+
+| CONCEPTUAL : key business data entities, no technology               |
+| LOGICAL    : attributes, keys, relationships, DBMS-neutral           |
+| PHYSICAL   : platform-specific  (implementation, not architecture)   |
++======================================================================+
+| KEY ARTIFACTS:                                                       |
+|   Data Entity / Data Component catalog   -> what data exists         |
+|   Application/Data (CRUD) matrix         -> WHO owns and changes it  |
+|   Data Entity / Business Function matrix -> who uses it              |
+|   Data Dissemination diagram             -> HOW it flows             |
+|   Data Security / Data Migration / Data Lifecycle diagrams           |
+| OUTPUTS: data sections of ADD + Requirements Spec + Roadmap          |
+|          DATA GAP ANALYSIS                                           |
++======================================================================+
+| x Data Architecture != database design                               |
+| x CRUD matrix != data flow diagram                                   |
+| x Ownership conflict -> CRUD matrix + governance, NOT a product      |
++======================================================================+
+```
+
+SOURCE: https://pubs.opengroup.org/togaf-standard/adm/chap07.html

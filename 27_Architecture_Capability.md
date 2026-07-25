@@ -1036,3 +1036,98 @@ Architecture diagrams ARE the mechanism of value delivery — they are the evide
 > **TOGAF Standard Overview:** https://www.opengroup.org/togaf
 > **Certification:** https://www.opengroup.org/certifications/togaf-certification-for-people
 > *TOGAF® is a registered trademark of The Open Group.*
+
+---
+
+## 18. Key Terms — Definition vs What It Is NOT
+
+> **Accuracy flag — "PPTCG".** *People · Process · Technology · Culture · Governance* is a **useful training mnemonic, not Open Group terminology**. The Standard's **Architecture Capability Framework** describes the capability through: the **Architecture Board**, **Architecture Compliance**, **Architecture Contracts**, **Architecture Governance**, **Architecture Maturity Models**, and the **Architecture Skills Framework**. Use PPTCG to structure your thinking; quote the six components above if a question asks what the Standard defines.
+
+| Term | Exam-Accurate Definition | Common Confusion — What It Is NOT |
+|------|--------------------------|-----------------------------------|
+| **Architecture Capability** | The organization's ability to perform and govern enterprise architecture work, established and matured through the Preliminary Phase | NOT a Business Capability (Phase B) — same word, different concept |
+| **Architecture Capability Framework** | The part of TOGAF describing the organization, processes, skills, roles, and responsibilities needed to operate an architecture function | NOT the ADM — the ADM is the method the capability executes |
+| **Organizational Model for Enterprise Architecture** | Defines scope, roles, responsibilities, budget, governance, and the boundary between architecture and delivery | NOT a business org chart |
+| **Architecture Skills Framework** | TOGAF's model of the skills an architecture function needs, across **seven categories** and **four proficiency levels** | NOT a job-grading scheme |
+| **Seven skill categories** | Generic Skills; Business Skills and Methods; Enterprise Architecture Skills; Programme or Project Management Skills; IT General Knowledge Skills; Technical IT Skills; Legal Environment | NOT the four architecture domains |
+| **Four proficiency levels** | **1 Background · 2 Awareness · 3 Knowledge · 4 Expert** | NOT maturity levels — maturity measures the *practice*, proficiency measures a *person* |
+| **Operating model options** | Centralised, Federated, Decentralised, or Virtual architecture functions | NOT prescribed — TOGAF does not mandate one; fit depends on the enterprise |
+| **Value measurement** | Demonstrating architecture's contribution through agreed metrics and business outcomes | NOT counting deliverables produced |
+
+---
+
+## 19. How It Connects — TOGAF Pillar Map
+
+| Pillar | Relationship to Architecture Capability |
+|--------|------------------------------------------|
+| **ADM** | The capability is **established in the Preliminary Phase** and is what makes running the ADM possible at all; revisited when the capability itself must change |
+| **Architecture Content Framework** | The capability determines which deliverables can realistically be produced and maintained |
+| **Content Metamodel** | Tailored to capability level — a low-maturity function should adopt a minimal metamodel |
+| **Enterprise Continuum** | A stronger capability reuses further left; a weak one rebuilds organization-specific assets repeatedly |
+| **Architecture Repository** | The Repository's **Architecture Capability** component holds the processes and parameters governing the Repository itself |
+| **Architecture Governance** | The Architecture Board is the central institution of the capability |
+| **Capability-Based Planning** | Applied **reflexively** — the EA function's own gaps are planned as capability increments, exactly like business capabilities |
+
+---
+
+## 20. Foundation vs Practitioner — How This Topic Is Tested
+
+| Dimension | Foundation (Part 1) | Practitioner (Part 2) |
+|-----------|---------------------|------------------------|
+| **What is asked** | Where capability is established; skills framework structure; operating model names | How to build, size, or repair an architecture function for a described organization |
+| **Typical stem** | "In which phase is the Architecture Capability established?" | "A group has architects in each division working to different standards with no shared repository. What should be done first?" |
+| **Correct-answer signal** | **Preliminary Phase**; capability = ability to *do and govern* EA | Establish the shared capability foundations — governance, principles, repository — usually via a **federated** model preserving divisional autonomy |
+| **Distractor style** | Confusing Architecture Capability with Business Capability | Options that impose full centralisation, or that start producing architecture before the capability exists |
+
+**Flag:** Practitioner scenarios describing **inconsistency across divisions** are capability questions, not design questions. The best answer builds shared governance and a shared repository while leaving divisions room to operate — full centralisation is nearly always the second-best-at-most option.
+
+---
+
+## 21. Exam Traps — One-Line Discriminators
+
+| Confusion | One-Line Rule |
+|-----------|---------------|
+| Architecture Capability vs Business Capability | Architecture = ability to **do EA**; Business = ability to **do business** |
+| Where established | **Preliminary Phase** |
+| Capability vs maturity | Capability = **can we do it**; maturity = **how repeatably we do it** |
+| Proficiency vs maturity levels | Proficiency (**1–4**) applies to **people**; maturity (**0–5**) applies to the **practice** |
+| Skills categories count | **Seven** |
+| Operating model | TOGAF **does not mandate** one — federated is common, not required |
+| Capability Framework vs ADM | Framework = **the function**; ADM = **the method it runs** |
+| Measuring value | By **business outcomes**, not deliverable counts |
+
+---
+
+## 22. 30-Second Memory Aid
+
+**Two numbers not to mix — "People 1–4, Practice 0–5":**
+> Skills **proficiency** = 1 Background, 2 Awareness, 3 Knowledge, 4 Expert
+> Architecture **maturity** = levels 0 to 5
+
+**Operating models — "C-F-D-V": Centralised · Federated · Decentralised · Virtual.**
+
+```
++======================================================================+
+| ARCHITECTURE CAPABILITY - ONE BOX                                    |
++======================================================================+
+| WHAT : the ability to PERFORM and GOVERN enterprise architecture     |
+| WHERE: established in the PRELIMINARY PHASE                          |
++======================================================================+
+| STANDARD'S CAPABILITY FRAMEWORK COMPONENTS:                          |
+|   Architecture Board      | Architecture Governance                  |
+|   Architecture Compliance | Architecture Maturity Models             |
+|   Architecture Contracts  | Architecture Skills Framework            |
+|   [PPTCG = People/Process/Technology/Culture/Governance is a         |
+|    teaching mnemonic, not Open Group wording]                        |
++======================================================================+
+| SKILLS FRAMEWORK : 7 categories x 4 proficiency levels               |
+|   1 Background - 2 Awareness - 3 Knowledge - 4 Expert                |
+| OPERATING MODELS : Centralised | Federated | Decentralised | Virtual |
++======================================================================+
+| x Architecture Capability != Business Capability                     |
+| x Proficiency 1-4 (people) != Maturity 0-5 (practice)                |
+| x Full centralisation is rarely the best Practitioner answer         |
++======================================================================+
+```
+
+SOURCE: https://pubs.opengroup.org/togaf-standard/adm-practitioners/

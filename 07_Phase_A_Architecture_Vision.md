@@ -668,6 +668,97 @@ The Vision should explicitly scope the first delivery to the minimum viable capa
 
 ---
 
-*Study Guide maintained for TOGAF 10 Foundation (OG0-093) and Practitioner (OG0-094) certification.*
+*Study Guide maintained for TOGAF 10 Foundation — Part 1 (OGEA-101) and Practitioner — Part 2 (OGEA-102) certification.*
 *Official reference: The Open Group — https://www.opengroup.org/togaf*
 *Phase A specification: https://pubs.opengroup.org/togaf-standard/adm/chap06.html*
+
+---
+
+## 19. Key Terms — Definition vs What It Is NOT
+
+| Term | Exam-Accurate Definition | Common Confusion — What It Is NOT |
+|------|--------------------------|-----------------------------------|
+| **Architecture Vision** | The high-level, aspirational **summary** of the target architecture created in Phase A — the "elevator pitch" and first-cut description of the end state | NOT the Architecture Definition Document — the ADD is the detailed version built across B/C/D |
+| **Statement of Architecture Work (SoAW)** | The **agreed and approved** definition of scope, approach, deliverables, schedule, roles, and resources for the architecture engagement | NOT the Request for Architecture Work — the Request *asks*, the Statement *agrees* |
+| **Request for Architecture Work** | The trigger document that initiates an ADM cycle; output of the Preliminary Phase (or Phase H), input to Phase A | NOT produced in Phase A — Phase A *receives* it |
+| **Business Scenario** | A technique for discovering and documenting business requirements by describing the business process, actors, environment, and desired outcome | NOT a use case and NOT a user story — it is broader, capturing business context and drivers |
+| **Capability Assessment** | Assessment of the enterprise's baseline and target capability — business, IT, and **architecture** capability — plus readiness | NOT the same as the Business Capability Map produced in Phase B |
+| **Business Transformation Readiness Assessment** | A technique evaluating the organization's readiness and appetite for the change the architecture implies | NOT a risk register, though it feeds risk identification |
+| **Communications Plan** | The plan for engaging stakeholders throughout the engagement, produced in Phase A | NOT the Stakeholder Map — the map identifies, the plan engages |
+| **Architecture Vision scope** | Breadth, depth, time horizon, and architecture domains to be covered — agreed in Phase A | NOT fixed forever — scope may be re-agreed via governance if it changes |
+
+---
+
+## 20. How It Connects — TOGAF Pillar Map
+
+| Pillar | Relationship to Phase A |
+|--------|--------------------------|
+| **ADM** | The first phase of the cycle proper; sets scope and approval that constrain B through H |
+| **Architecture Content Framework** | Produces two key deliverables — Architecture Vision and Statement of Architecture Work — plus early artifacts (Value Chain, Solution Concept diagram) |
+| **Content Metamodel** | Populates motivation entities first — drivers, goals, objectives, stakeholders — before structural entities in B/C/D |
+| **Enterprise Continuum** | Consulted to find reusable reference architectures that could shape the vision, rather than designing from a blank page |
+| **Architecture Repository** | Read for existing landscape and standards; the approved SoAW and Vision are written back |
+| **Architecture Governance** | The SoAW is the **governance approval gate** for the whole engagement; the Architecture Board signs it |
+| **Capability-Based Planning** | The Capability Assessment in Phase A establishes the capability baseline the roadmap will later increment |
+
+---
+
+## 21. Foundation vs Practitioner — How This Topic Is Tested
+
+| Dimension | Foundation (Part 1) | Practitioner (Part 2) |
+|-----------|---------------------|------------------------|
+| **What is asked** | Which deliverables come from Phase A; Request vs Statement | Whether the architect has enough agreement to proceed, and what to secure first |
+| **Typical stem** | "In which ADM phase is the Architecture Vision created?" | "The sponsor wants work to start immediately on Phase B, but scope and resourcing are unagreed. What should the architect do?" |
+| **Correct-answer signal** | Phase A for Vision + SoAW; Preliminary for principles/board | Secure the **approved Statement of Architecture Work** before proceeding; use Business Scenarios to surface requirements |
+| **Distractor style** | Confusing Request for / Statement of Architecture Work | Options that begin detailed design without agreed scope, or that escalate before attempting stakeholder agreement |
+
+**Flag:** Both papers test the Request/Statement pair, but Practitioner adds a consequence: proceeding **without an approved SoAW** is a governance failure. If a scenario says work started without sign-off, the fix is to stop and obtain approval — not to carry on faster.
+
+---
+
+## 22. Exam Traps — One-Line Discriminators
+
+| Confusion | One-Line Rule |
+|-----------|---------------|
+| Request for vs Statement of Architecture Work | Request = **"please do architecture"** (input); Statement = **"here is what we agreed"** (output) |
+| Architecture Vision vs ADD | Vision = **Phase A, high-level**; ADD = **B/C/D, detailed** |
+| Vision vs Solution Concept diagram | Vision is the **deliverable**; Solution Concept diagram is one **artifact** inside it |
+| Phase A vs Preliminary | Phase A scopes **this engagement**; Preliminary builds **the capability** |
+| Business Scenario vs use case | Business Scenario captures **business context and drivers**; a use case captures **system interaction** |
+| Capability Assessment vs Business Capability Map | Assessment = **readiness and gaps** (Phase A); Map = **structured model of what the business can do** (Phase B) |
+| Stakeholder Map vs Communications Plan | Map = **who they are**; Plan = **how and when you engage them** |
+| "Vision must be detailed" | The Vision is deliberately **high-level and aspirational** — detail belongs in B/C/D |
+
+---
+
+## 23. 30-Second Memory Aid
+
+**Phase A outputs — "V-S-C-C":**
+> **V**ision · **S**tatement of Architecture Work · **C**apability Assessment · **C**ommunications Plan
+
+**The pair to never mix — "Request comes IN, Statement goes OUT."**
+
+```
++======================================================================+
+| PHASE A - ARCHITECTURE VISION - ONE BOX                              |
++======================================================================+
+| QUESTION IT ANSWERS: "What are we doing, for whom, and how far?"     |
++======================================================================+
+| IN  : Request for Architecture Work                                  |
+|       Business principles/goals/drivers, Org Model, Tailored fwk     |
+| DO  : identify stakeholders + concerns                               |
+|       BUSINESS SCENARIOS technique -> surface requirements           |
+|       define scope: breadth / depth / time / domains                 |
+|       Business Transformation Readiness Assessment                    |
+|       high-level Baseline + Target (aspirational only)               |
+| OUT : ARCHITECTURE VISION                                            |
+|       STATEMENT OF ARCHITECTURE WORK  <- approved by Arch Board      |
+|       Capability Assessment, Communications Plan                     |
++======================================================================+
+| x Request (in) != Statement (out)                                    |
+| x Vision (A, high-level) != ADD (B/C/D, detailed)                    |
+| x No approved SoAW = do NOT proceed to Phase B                       |
++======================================================================+
+```
+
+SOURCE: https://pubs.opengroup.org/togaf-standard/adm/chap05.html

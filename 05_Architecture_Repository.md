@@ -456,3 +456,106 @@ The Architecture Metamodel is the **internal grammar** of the Architecture Repos
 
 SOURCE: https://pubs.opengroup.org/togaf-standard/arch-tools/
 ```
+
+---
+
+## 18. Key Terms — Definition vs What It Is NOT
+
+> **⚠ UNRESOLVED — verify before relying on the component list.**
+> The Standard consistently says **six classes of architectural information**, but the *membership* of those six appears to differ between editions, and this guide uses the older list.
+>
+> | | List used in this guide (TOGAF 9.1-era) | List indicated for TOGAF 10 *(Architecture Content, chap07)* |
+> |---|---|---|
+> | 1 | Architecture Metamodel | Architecture Metamodel |
+> | 2 | Architecture Capability | Architecture Capability |
+> | 3 | Architecture Landscape | Architecture Landscape |
+> | 4 | **Standards Information Base (SIB)** | **Standards Library** *(apparent rename)* |
+> | 5 | **Reference Library** | **Architecture Requirements Repository** |
+> | 6 | **Governance Log** | **Solutions Landscape** |
+>
+> TOGAF 9.2 also describes the **Architecture Requirements Repository** and **Solutions Landscape**, so all eight terms are live concepts — the open question is which six are enumerated as *the* classes in the 10th Edition, and whether "SIB" is now "Standards Library".
+>
+> **To resolve:** read https://pubs.opengroup.org/togaf-standard/architecture-content/chap07.html (Open Group login required). Until then, know **all eight terms and what each does** — that protects you whichever list a question uses. The definitions below are unaffected.
+
+| Term | Exam-Accurate Definition | Common Confusion — What It Is NOT |
+|------|--------------------------|-----------------------------------|
+| **Architecture Repository** | The holding area for all architecture-related output — models, patterns, standards, decisions, and governance records — across the enterprise | NOT the Enterprise Continuum (that is the classification applied to it) and NOT a document folder |
+| **Architecture Metamodel** | The Repository component describing the **organizationally tailored** application of the Content Metamodel — the schema in use | NOT the architecture content itself — it is the shape the content must take |
+| **Architecture Landscape** | The **live** architectural representation of assets in operation, held at three levels of granularity | NOT a historical archive — it represents what exists and is planned, not what was discarded |
+| **Reference Library** | Guidelines, templates, patterns, and reference architectures available for reuse | NOT the Standards Information Base — reference material is *available*, standards are *mandated* |
+| **Standards Information Base (SIB)** | The **mandated** standards with which new architectures must comply | NOT optional guidance — the SIB is compulsory, which is exactly what separates it from the Reference Library |
+| **Governance Log** | The record of governance activity — decisions, compliance assessments, dispensations, Architecture Contracts | NOT a project issue log — it records *architecture governance* decisions specifically |
+| **Architecture Capability** *(Repository component)* | The parameters, structures, and processes supporting governance of the Repository itself | NOT the same as the enterprise-wide Architecture Capability established in the Preliminary Phase, though it supports it |
+| **Architecture Landscape — three levels** | **Strategic** (broad, long-term), **Segment** (detailed, one business area), **Capability** (detailed, one capability increment) | NOT the same as the Enterprise Continuum's four levels — different axis entirely |
+
+---
+
+## 19. How It Connects — TOGAF Pillar Map
+
+| Pillar | Relationship to the Architecture Repository |
+|--------|---------------------------------------------|
+| **ADM** | Every phase reads the Repository at entry (reuse) and writes to it at exit (new assets); Phase H keeps it current |
+| **Architecture Content Framework** | Defines the form of the deliverables and artifacts the Repository holds |
+| **Content Metamodel** | Instantiated as the Repository's **Architecture Metamodel** component |
+| **Enterprise Continuum** | The classification scheme applied to Repository contents so assets can be located and reused |
+| **Architecture Governance** | The **Governance Log** lives inside the Repository; the Architecture Board's decisions, contracts and dispensations are recorded there |
+| **Building Blocks** | Approved SBBs and mandated standards are held in the **SIB**; reusable ABBs and patterns in the **Reference Library** |
+| **Capability-Based Planning** | The **Capability Architecture** level of the Architecture Landscape holds the architecture for each capability increment being delivered |
+
+---
+
+## 20. Foundation vs Practitioner — How This Topic Is Tested
+
+| Dimension | Foundation (Part 1) | Practitioner (Part 2) |
+|-----------|---------------------|------------------------|
+| **What is asked** | Name and count the six components; which component holds what | Which component the architect should consult or update in a given situation |
+| **Typical stem** | "Which Repository component holds the mandated standards?" | "A project proposes a technology not on the approved list. Which Repository component is consulted, and what is recorded where?" |
+| **Correct-answer signal** | Exact component names | Consults the **SIB** for the mandate, and records the outcome (dispensation or compliance) in the **Governance Log** |
+| **Distractor style** | Swapping SIB and Reference Library; inventing components ("Solutions Repository") | Options that update the architecture without recording the governance decision |
+
+**Flag:** The SIB/Reference Library distinction is tested at **both** levels but differently — Foundation asks which is which; Practitioner asks which one **binds** the project. Mandated (SIB) always beats advisory (Reference Library) when a scenario turns on compliance.
+
+---
+
+## 21. Exam Traps — One-Line Discriminators
+
+| Confusion | One-Line Rule |
+|-----------|---------------|
+| Repository vs Enterprise Continuum | Repository = **where stored**; Continuum = **how classified** |
+| SIB vs Reference Library | SIB = **must comply**; Reference Library = **may reuse** |
+| Architecture Metamodel vs Content Metamodel | Content Metamodel = the TOGAF **standard schema**; Architecture Metamodel = **your tailored instance** of it in the Repository |
+| Governance Log vs Architecture Contract | Contract = the **agreement**; Governance Log = the **record** that the agreement and its outcomes exist |
+| Architecture Landscape vs Continuum levels | Landscape = Strategic/Segment/Capability (**granularity**); Continuum = Foundation→Org-Specific (**generality**) |
+| Landscape vs Baseline Architecture | Landscape = **all** current and planned assets enterprise-wide; Baseline = the as-is scope of **one** ADM cycle |
+| "The Repository is a tool" | It is a **logical structure** — a tool may implement it, but the exam answer is the structure |
+| Number of components | **Six** — Metamodel, Landscape, Reference Library, SIB, Governance Log, Architecture Capability |
+
+---
+
+## 22. 30-Second Memory Aid
+
+**Six components — "My Large Reference Store Governs Capability":**
+> **M**etamodel · **L**andscape · **R**eference Library · **S**IB · **G**overnance Log · **C**apability
+
+**The binding distinction — "SIB = Shall, Library = Should."**
+
+**Landscape levels — "S-S-C, wide to narrow":** **S**trategic (enterprise, long-term) → **S**egment (one business area) → **C**apability (one increment).
+
+```
++======================================================================+
+| ARCHITECTURE REPOSITORY - SIX COMPONENTS                             |
++======================================================================+
+| 1 ARCHITECTURE METAMODEL  : the tailored schema (how we model)       |
+| 2 ARCHITECTURE LANDSCAPE  : live assets, 3 levels                    |
+|      Strategic -> Segment -> Capability   (wide -> narrow)           |
+| 3 REFERENCE LIBRARY       : patterns/templates you MAY reuse         |
+| 4 STANDARDS INFO BASE     : standards you MUST comply with  <- SIB   |
+| 5 GOVERNANCE LOG          : decisions, compliance, dispensations     |
+| 6 ARCHITECTURE CAPABILITY : processes governing the Repository       |
++======================================================================+
+| SIB = SHALL (mandated)      |  REFERENCE LIBRARY = SHOULD (advisory) |
+| REPOSITORY = where stored   |  CONTINUUM = how classified            |
++======================================================================+
+```
+
+SOURCE: https://pubs.opengroup.org/togaf-standard/arch-tools/

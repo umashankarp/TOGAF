@@ -798,3 +798,99 @@ The detailed Business Architecture, Data Architecture, and Application Architect
 ---
 
 *Last updated: 2025 | TOGAF 10 | Source: https://pubs.opengroup.org/togaf-standard/arch-content/chap35.html*
+
+---
+
+## 16. Key Terms — Definition vs What It Is NOT
+
+| Term | Exam-Accurate Definition | Common Confusion — What It Is NOT |
+|------|--------------------------|-----------------------------------|
+| **View** | "A representation of a system from the perspective of a related set of concerns" — **what you actually see** | NOT the viewpoint — the view is the *result*, the viewpoint is the *specification* |
+| **Viewpoint** | "A specification of the conventions for constructing and using a view" — **the template or lens** | NOT the picture — a viewpoint exists independently of any system and can be reused |
+| **Concern** | An interest in a system relevant to one or more of its stakeholders | NOT a requirement, and not owned by the architect — concerns belong to stakeholders |
+| **ISO/IEC/IEEE 42010** | The architecture description standard TOGAF aligns with for views, viewpoints, and concerns | NOT a TOGAF invention — TOGAF adopts it, which is itself an exam fact |
+| **Architecture Description** | The collection of artifacts that document an architecture, organised as views | NOT a single document — it is the whole set of views |
+| **View library** | The set of reusable viewpoints an organization maintains | NOT the Architecture Landscape — the landscape holds architectures, not the lenses |
+| **Stakeholder-driven view selection** | Views are chosen because stakeholders have concerns, not because the tool can draw them | NOT "produce every view TOGAF lists" — that is the classic anti-pattern |
+| **Model kind** *(42010 term)* | The conventions for one type of model used within a view | NOT the model itself |
+
+---
+
+## 17. How It Connects — TOGAF Pillar Map
+
+| Pillar | Relationship to Views and Viewpoints |
+|--------|---------------------------------------|
+| **ADM** | Viewpoints are selected in **Phase A** (with stakeholders); views are created in **Phases B, C, and D** as the architecture is developed |
+| **Architecture Content Framework** | Views are realised as catalogs, matrices, and diagrams — the artifact types are *how* views get expressed |
+| **Content Metamodel** | Supplies the entities and relationships a viewpoint tells you to render |
+| **Enterprise Continuum** | Reusable viewpoints from reference models and industry architectures avoid designing lenses from scratch |
+| **Architecture Repository** | Reusable viewpoints are held in the **Reference Library**; the resulting views form part of the Architecture Landscape |
+| **Architecture Governance** | Views are the evidence base for compliance review — the board reads views, not raw models |
+| **Stakeholder Management** | The **source of demand** — no stakeholder concern, no reason for the view |
+
+---
+
+## 18. Foundation vs Practitioner — How This Topic Is Tested
+
+| Dimension | Foundation (Part 1) | Practitioner (Part 2) |
+|-----------|---------------------|------------------------|
+| **What is asked** | The view/viewpoint distinction, and the 42010 link | Which view to produce for a named stakeholder with a named concern |
+| **Typical stem** | "Which of the following best describes a viewpoint?" | "The CISO is concerned about where customer data crosses trust boundaries. What should the architect produce?" |
+| **Correct-answer signal** | Viewpoint = specification/conventions; View = representation addressing concerns | The view that **directly addresses that concern** — targeted, not comprehensive |
+| **Distractor style** | Reversing the two definitions (the single most common TOGAF error) | Producing a full architecture pack, or a view that answers a neighbouring concern |
+
+**Flag:** Foundation asks you to **define**; Practitioner asks you to **select**. In Practitioner scenarios the trap is volume — an option offering "a complete set of views covering all domains" scores poorly against one that produces the specific view the stakeholder's concern demands.
+
+---
+
+## 19. Exam Traps — One-Line Discriminators
+
+| Confusion | One-Line Rule |
+|-----------|---------------|
+| View vs Viewpoint | **Viewpoint = the lens; View = the photograph taken through it** |
+| Viewpoint vs artifact | Viewpoint = **conventions**; artifact (catalog/matrix/diagram) = **the rendered output** |
+| Concern vs requirement | Concern = stakeholder's **area of interest**; requirement = **testable need** |
+| Who owns concerns | **Stakeholders** own concerns; architects address them |
+| Which phase selects viewpoints | Selected in **Phase A**; views produced in **B/C/D** |
+| Reuse | **Viewpoints** are reusable across engagements; **views** are specific to one architecture |
+| "Produce all TOGAF views" | Views exist to answer concerns — completeness for its own sake is an anti-pattern |
+| TOGAF vs 42010 | TOGAF **adopts** ISO/IEC/IEEE 42010 for architecture description |
+
+---
+
+## 20. 30-Second Memory Aid
+
+**The camera analogy (works for every question on this topic):**
+> **Viewpoint = the lens** (a specification you can reuse on any subject)
+> **View = the photograph** (what that lens produced, for this architecture)
+> **Concern = why you took the photo** (the stakeholder's interest)
+
+**Alphabetical anchor: "Viewpoint comes before View" — you must choose the lens before you get the picture.**
+
+```
++======================================================================+
+| VIEWS AND VIEWPOINTS - ONE BOX                                       |
++======================================================================+
+|  STAKEHOLDER  --has-->  CONCERN                                      |
+|       |                    |                                         |
+|       |              selects                                         |
+|       v                    v                                         |
+|  VIEWPOINT  = conventions for constructing a view   (the LENS)       |
+|       |                                                              |
+|       | applied to the architecture                                  |
+|       v                                                              |
+|  VIEW       = representation addressing those concerns (the PHOTO)   |
+|       |                                                              |
+|       | expressed as                                                 |
+|       v                                                              |
+|  ARTIFACTS  = catalog / matrix / diagram                             |
++======================================================================+
+| STANDARD: ISO/IEC/IEEE 42010 (TOGAF adopts it)                       |
+| PHASE   : viewpoints chosen in A - views built in B/C/D              |
++======================================================================+
+| x Do NOT reverse view and viewpoint - most common TOGAF error        |
+| x No concern -> no view. Never produce views for completeness.       |
++======================================================================+
+```
+
+SOURCE: https://pubs.opengroup.org/togaf-standard/adm/chap03.html

@@ -420,3 +420,92 @@ DELIVERABLE: Architecture Definition Document (Phase B — Business Architecture
 
 SOURCE: https://pubs.opengroup.org/togaf-standard/arch-content/
 ```
+
+---
+
+## 16. Key Terms — Definition vs What It Is NOT
+
+| Term | Exam-Accurate Definition | Common Confusion — What It Is NOT |
+|------|--------------------------|-----------------------------------|
+| **Architecture Content Framework** | A structured model defining the outputs of the ADM — deliverables, artifacts, and building blocks — and how they relate | NOT the ADM; the ADM is the *process*, the Content Framework is the *product specification* |
+| **Deliverable** | A contractually specified work product that is formally reviewed, agreed, and signed off | NOT an artifact — a deliverable is a *container* holding artifacts |
+| **Artifact** | A fine-grained architectural work product describing an aspect of the architecture; classed as **catalog, matrix, or diagram** | NOT a deliverable and NOT a building block — an artifact *describes* building blocks |
+| **Building Block** | A (potentially re-usable) component of business, IT, or architectural capability | NOT an artifact — building blocks are the *things*, artifacts are the *descriptions of the things* |
+| **Catalog** | A **list** of things of one entity type (e.g. Application Portfolio Catalog) | NOT a relationship view — one entity type only |
+| **Matrix** | A grid showing **relationships between two entity types** (e.g. Actor/Role Matrix, Application/Data Matrix) | NOT a list and NOT a picture — its whole purpose is the *mapping* |
+| **Diagram** | A **visual** rendering of architecture for stakeholder communication | NOT the authoritative model — it is a presentation of it |
+| **Content Metamodel** | The formal definition of entities, their attributes, and their relationships that architecture content describes | NOT a repository and NOT a continuum — it is the *schema*, not the store or the classification |
+
+---
+
+## 17. How It Connects — TOGAF Pillar Map
+
+| Pillar | Relationship to the Architecture Content Framework |
+|--------|---------------------------------------------------|
+| **ADM** | Every phase names the deliverables and artifacts it produces; the Content Framework standardises them so phases interlock |
+| **Content Metamodel** | The Content Framework's formal core — defines the entities that catalogs, matrices and diagrams render |
+| **Enterprise Continuum** | Classifies the content produced, Foundation → Organization-Specific, so it can be found and reused |
+| **Architecture Repository** | Physically stores deliverables and artifacts; the Repository's **Architecture Metamodel** component *is* the Content Metamodel in use |
+| **Architecture Governance** | Deliverables are the objects of formal review and sign-off; the Governance Log records decisions taken on them |
+| **Building Blocks** | ABBs and SBBs are the content artifacts describe; ABBs dominate Phases A–D, SBBs appear in Phase E |
+| **Capability-Based Planning** | Capability increments are expressed through Content Framework artifacts (capability catalogs, roadmaps) so planning and architecture share one vocabulary |
+
+---
+
+## 18. Foundation vs Practitioner — How This Topic Is Tested
+
+| Dimension | Foundation (Part 1) | Practitioner (Part 2) |
+|-----------|---------------------|------------------------|
+| **What is asked** | Which artifact type is which; deliverable vs artifact vs building block | Which *specific* artifact answers a stakeholder's concern |
+| **Typical stem** | "Which artifact type shows a structural mapping such as an actor's role in a process?" | "The CFO wants to know which applications support the claims process. Which artifact should the architect produce?" |
+| **Correct-answer signal** | Definitional precision — catalog = list, matrix = relationship, diagram = picture | The artifact that *directly* answers the named concern at the right level of detail |
+| **Distractor style** | Swapping catalog and matrix; calling a building block an artifact | Artifacts that are real and plausible but answer a *different* stakeholder question |
+
+**Flag:** Foundation tests the **taxonomy**; Practitioner tests **artifact selection**. When a Practitioner scenario names a stakeholder and a concern, the answer is usually a **matrix** if the concern is about relationships ("which X supports which Y") and a **catalog** if it is about inventory ("what do we have").
+
+---
+
+## 19. Exam Traps — One-Line Discriminators
+
+| Confusion | One-Line Rule |
+|-----------|---------------|
+| Deliverable vs Artifact | Deliverables are **signed off**; artifacts are **contained within** them |
+| Artifact vs Building Block | Artifacts **describe**; building blocks **are** |
+| Catalog vs Matrix | Catalog = **one** entity type (a list); Matrix = **two** entity types (a mapping) |
+| Matrix vs Diagram | Matrix = a grid you read; Diagram = a picture you show |
+| Content Framework vs Content Metamodel | Framework = the **whole output model**; Metamodel = the **entity schema inside it** |
+| Content Framework vs Enterprise Continuum | Framework defines **what content is**; Continuum defines **how content is classified** |
+| Content Framework vs Repository | Framework is the **specification**; Repository is the **filing cabinet** |
+| "The diagram is the architecture" | A diagram is a *view* of the architecture, never the architecture itself |
+
+---
+
+## 20. 30-Second Memory Aid
+
+**Artifact types — "C-M-D" = List, Link, Look:**
+> **C**atalog = **List** (one thing) · **M**atrix = **Link** (two things) · **D**iagram = **Look** (a picture)
+
+**Containment — "D-A-B" nests outward-in:**
+> **D**eliverable *contains* **A**rtifacts *which describe* **B**uilding Blocks
+
+```
++======================================================================+
+| ARCHITECTURE CONTENT FRAMEWORK - ONE BOX                             |
++======================================================================+
+| DELIVERABLE  = contractual, signed off      (e.g. the ADD, the SoAW) |
+|    contains                                                          |
+| ARTIFACT     = fine-grained work product                             |
+|    +-- CATALOG : list of ONE entity type   "what do we have?"        |
+|    +-- MATRIX  : mapping of TWO types      "what relates to what?"   |
+|    +-- DIAGRAM : visual for stakeholders   "show me"                 |
+|    describes                                                         |
+| BUILDING BLOCK = the actual capability component (ABB / SBB)         |
++======================================================================+
+| METAMODEL = the schema  |  CONTINUUM  = the classification           |
+| FRAMEWORK = the spec    |  REPOSITORY = the store                    |
++======================================================================+
+| x Catalog != Matrix   x Artifact != Deliverable   x Artifact != BB   |
++======================================================================+
+```
+
+SOURCE: https://pubs.opengroup.org/togaf-standard/arch-content/

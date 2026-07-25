@@ -534,3 +534,94 @@ While the new ADM cycle and sub-cycle are running, Phase H continues routine mai
 *Source: The Open Group TOGAF Standard, 10th Edition — https://www.opengroup.org/togaf*
 *Phase H Architecture Change Management: https://pubs.opengroup.org/togaf-standard/adm/chap14.html*
 *Architecture Governance: https://pubs.opengroup.org/togaf-standard/arch-tools/*
+
+---
+
+## 15. Key Terms — Definition vs What It Is NOT
+
+| Term | Exam-Accurate Definition | Common Confusion — What It Is NOT |
+|------|--------------------------|-----------------------------------|
+| **Phase H — Architecture Change Management** | The phase that establishes procedures for managing change to the new architecture, monitoring the business and technology environment, and determining whether a change warrants a new ADM cycle | NOT operational change management (ITIL) — Phase H governs change to the **architecture**, not to production services |
+| **Change Request** | A request arising from implementation, operations, or environmental change that may affect the architecture | NOT automatically a new ADM cycle — it must first be **classified** |
+| **Simplified Change** | A change absorbed without altering the architecture — handled through existing governance | NOT a trivial change by size — it is defined by having **no architectural impact** |
+| **Incremental Change** | A change that can be accommodated by extending or amending the existing architecture, typically re-entering the ADM at a later phase | NOT a full cycle — it reuses the existing Architecture Vision |
+| **Re-architecting Change** | A change so significant that it requires a **new ADM cycle starting at Phase A** | NOT merely a large project — it is change that invalidates the current architecture's assumptions |
+| **Architecture Change Management process** | The continuous monitoring and classification process operated in Phase H | NOT a one-off review at the end of a project |
+| **Value realisation monitoring** | Checking whether the delivered architecture is producing the expected business value | NOT benefits management by the project — architecture checks the *architectural* premise still holds |
+| **Requirements Impact Assessment** | Assessment of how a change affects existing architecture requirements | NOT the same as gap analysis — it assesses impact of a *change*, not baseline-to-target distance |
+
+---
+
+## 16. How It Connects — TOGAF Pillar Map
+
+| Pillar | Relationship to Phase H |
+|--------|--------------------------|
+| **ADM** | Closes the cycle and decides whether a **new cycle** is triggered — the ADM's feedback loop |
+| **Architecture Content Framework** | Produces Change Requests, updated architecture documentation, and Requirements Impact Assessments |
+| **Content Metamodel** | Updated so the models reflect the architecture as actually delivered and subsequently changed |
+| **Enterprise Continuum** | Assets proven in delivery may be generalised and promoted to more reusable levels of the Continuum |
+| **Architecture Repository** | **Kept current** by Phase H — the Architecture Landscape is updated to reflect the realised architecture |
+| **Architecture Governance** | The Architecture Board classifies changes and authorises new cycles; decisions recorded in the Governance Log |
+| **Capability-Based Planning** | Monitors whether delivered capability increments achieved their intended business outcomes |
+
+---
+
+## 17. Foundation vs Practitioner — How This Topic Is Tested
+
+| Dimension | Foundation (Part 1) | Practitioner (Part 2) |
+|-----------|---------------------|------------------------|
+| **What is asked** | The three change classifications; what Phase H is for | How to classify a described change and where to re-enter the ADM |
+| **Typical stem** | "Which type of change requires a new ADM cycle?" | "A regulator introduces requirements that invalidate the target data architecture. What should the architect do?" |
+| **Correct-answer signal** | Simplified / Incremental / Re-architecting, with re-architecting triggering a **new cycle from Phase A** | Classify first, then re-enter at the **appropriate phase** — not automatically at the beginning, not by patching silently |
+| **Distractor style** | Treating all changes as new cycles, or none | Options that start a full new cycle for an incremental change (wasteful) or patch a re-architecting change (negligent) |
+
+**Flag:** Foundation tests the **three names**; Practitioner tests **proportionality**. The most common Practitioner error is over-reacting — launching a full Phase A cycle when the change is incremental and the existing vision still holds.
+
+---
+
+## 18. Exam Traps — One-Line Discriminators
+
+| Confusion | One-Line Rule |
+|-----------|---------------|
+| Phase H vs Phase G | G governs **delivery of this cycle**; H monitors **the architecture in life** |
+| Phase H vs ITIL change management | Phase H changes the **architecture**; ITIL changes **services in operation** |
+| Simplified vs Incremental | Simplified = **no architectural impact**; Incremental = **architecture extended, vision intact** |
+| Incremental vs Re-architecting | Incremental **reuses** the Vision; re-architecting **invalidates** it and restarts at Phase A |
+| Change size vs change class | Classification is by **architectural impact**, not by cost or effort |
+| Who classifies | The **Architecture Board**, through the change management process |
+| Repository currency | Phase H is what stops the Repository becoming fiction |
+| "Phase H is the end" | The ADM is a **cycle** — H feeds the next Preliminary/Phase A, it does not terminate |
+
+---
+
+## 19. 30-Second Memory Aid
+
+**Three classes — "S-I-R" (increasing severity):**
+> **S**implified = absorb it · **I**ncremental = extend it · **R**e-architecting = **restart at Phase A**
+
+**Test question to ask — "Does the Architecture Vision still hold?"**
+> Yes, and nothing changes → Simplified · Yes, but architecture must extend → Incremental · No → Re-architecting
+
+```
++======================================================================+
+| PHASE H - ARCHITECTURE CHANGE MANAGEMENT - ONE BOX                   |
++======================================================================+
+| PURPOSE: monitor the environment, classify change, keep the          |
+|          architecture and the Repository honest                      |
++======================================================================+
+| CHANGE CLASSIFICATION:                                               |
+|   SIMPLIFIED     -> no architectural impact -> absorb                |
+|   INCREMENTAL    -> extend architecture     -> re-enter ADM later    |
+|                                                 phase (vision holds) |
+|   RE-ARCHITECTING-> vision invalidated      -> NEW CYCLE FROM PHASE A|
++======================================================================+
+| DRIVERS OF CHANGE: technology shift, regulation, M&A, strategy,      |
+|                    value not realised, exception volume rising       |
++======================================================================+
+| x H is not ITIL change management                                    |
+| x Classify BEFORE reacting - proportionality is the exam point       |
+| x The ADM is a cycle: H feeds the next round                         |
++======================================================================+
+```
+
+SOURCE: https://pubs.opengroup.org/togaf-standard/adm/chap12.html
