@@ -582,3 +582,92 @@ TOGAF 10 explicitly embraces the **Composable Enterprise** concept:
 *Source: The Open Group TOGAF Standard, 10th Edition — https://www.opengroup.org/togaf*
 *Phase C Application Architecture: https://pubs.opengroup.org/togaf-standard/adm/chap09.html*
 *Composable Enterprise: https://www.opengroup.org/togaf/togaf10-docs/togaf-10-getting-started-guide*
+
+---
+
+## 19. Key Terms — Definition vs What It Is NOT
+
+| Term | Exam-Accurate Definition | Common Confusion — What It Is NOT |
+|------|--------------------------|-----------------------------------|
+| **Application Architecture** | The part of Phase C describing the major applications needed to process data and support the business — as **logical groups of capability**, not products | NOT a list of installed software — TOGAF asks for logical application components, and stresses they are **stable** while products change |
+| **Application Component** | An encapsulation of application functionality aligned to implementation structure | NOT a product name — "CRM system" is a component; "Salesforce" is a product realising it |
+| **Application Service** | Automated behaviour exposed through a defined interface, consumed by other components or business services | NOT a business service — the consumer differs (system vs business actor) |
+| **Application Portfolio Catalog** | The inventory of application components in scope | NOT a matrix — it lists one entity type only |
+| **Application/Organization Matrix** | Maps applications to the organizational units that use them | NOT the Application/Data matrix (that maps applications to data entities) |
+| **Application Interaction Matrix** | Shows application-to-application dependencies and interfaces | NOT an integration design — it documents *that* they interact, not the protocol |
+| **Application Communication Diagram** | Shows the flows between applications, and the data carried | NOT a network diagram — that is Phase D |
+| **Application Migration/Rationalisation** | Deciding which applications are retained, replaced, retired, or consolidated | NOT vendor selection — product choice belongs in Phase E as SBB selection |
+
+---
+
+## 20. How It Connects — TOGAF Pillar Map
+
+| Pillar | Relationship to Application Architecture |
+|--------|------------------------------------------|
+| **ADM** | Second half of Phase C; sits between Data Architecture and Phase D technology, constrained throughout by Phase B |
+| **Architecture Content Framework** | Produces the application sections of the ADD and Architecture Requirements Specification, plus application catalogs/matrices/diagrams |
+| **Content Metamodel** | Populates application components and their links to business services (which application supports which capability) and data entities |
+| **Enterprise Continuum** | Application patterns and industry application reference models are evaluated before designing bespoke components |
+| **Architecture Repository** | Baseline application landscape retrieved from the Architecture Landscape; approved application standards held in the SIB |
+| **Architecture Governance** | Application rationalisation decisions carry high political cost — they are governance decisions, recorded in the Governance Log |
+| **Capability-Based Planning** | Applications are mapped to the capabilities they enable, so investment can be argued in business terms rather than IT terms |
+
+---
+
+## 21. Foundation vs Practitioner — How This Topic Is Tested
+
+| Dimension | Foundation (Part 1) | Practitioner (Part 2) |
+|-----------|---------------------|------------------------|
+| **What is asked** | Definitions of components, services, and the standard application artifacts | Which artifact exposes redundancy or dependency, and how to sequence rationalisation |
+| **Typical stem** | "Which artifact shows application-to-application dependencies?" | "After a merger there are four overlapping CRM systems. What should the architect do first?" |
+| **Correct-answer signal** | Logical components, technology-neutral; matrices map two entity types | Produce the **portfolio catalog and capability mapping** to expose overlap **before** choosing which system survives |
+| **Distractor style** | Naming products as application components | Options that pick a winning product immediately, or that consolidate without business capability analysis |
+
+**Flag:** Foundation accepts "application component = logical grouping". Practitioner punishes premature product choice: in a rationalisation scenario, the highest-scoring answer analyses **capability overlap first**, and selects a surviving product later (Phase E territory).
+
+---
+
+## 22. Exam Traps — One-Line Discriminators
+
+| Confusion | One-Line Rule |
+|-----------|---------------|
+| Application component vs product | Component = **logical and stable**; product = **specific and replaceable** |
+| Application service vs business service | Application service serves **systems**; business service serves **business actors** |
+| Application/Data matrix vs Application Interaction matrix | Data matrix maps apps to **data**; Interaction matrix maps apps to **apps** |
+| Communication diagram vs network diagram | Application communication = **Phase C**; network/infrastructure = **Phase D** |
+| Phase C vs Phase E for product choice | Phase C defines **ABBs**; Phase E selects **SBBs** (products) |
+| Portfolio catalog vs interaction matrix | Catalog = **what we have**; matrix = **how they connect** |
+| Rationalisation vs migration planning | Rationalisation decision = **Phase C**; sequencing and resourcing = **Phase F** |
+| Application Architecture as inventory | It is **architecture**, not an asset register — it must map to business capability |
+
+---
+
+## 23. 30-Second Memory Aid
+
+**Component vs product — "Components persist, products get replaced."**
+
+**Artifact selection — "One thing = Catalog. Two things = Matrix. Movement = Diagram."**
+
+```
++======================================================================+
+| PHASE C - APPLICATION ARCHITECTURE - ONE BOX                         |
++======================================================================+
+| LOGICAL COMPONENT : "Customer Relationship Management"  (stable)     |
+| PHYSICAL PRODUCT  : "Salesforce"                        (Phase E)    |
++======================================================================+
+| KEY ARTIFACTS:                                                       |
+|   Application Portfolio Catalog     -> what applications exist       |
+|   Application/Organization Matrix   -> who uses them                 |
+|   Application/Data Matrix (CRUD)    -> what data they touch          |
+|   Application Interaction Matrix    -> how they depend on each other |
+|   Application Communication Diagram -> what flows between them       |
+| OUTPUTS: application sections of ADD + Requirements Spec + Roadmap   |
+|          APPLICATION GAP ANALYSIS                                    |
++======================================================================+
+| x Components are NOT product names                                   |
+| x Product selection happens in PHASE E, not Phase C                  |
+| x Rationalise on CAPABILITY overlap, not on preference               |
++======================================================================+
+```
+
+SOURCE: https://pubs.opengroup.org/togaf-standard/adm/chap07.html

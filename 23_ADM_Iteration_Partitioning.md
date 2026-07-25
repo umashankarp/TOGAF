@@ -771,3 +771,93 @@ Establish **Architecture Horizon Monitoring** — quarterly review of scale assu
 > **TOGAF Standard Overview:** https://www.opengroup.org/togaf
 > **ADM Practitioners Guide:** https://pubs.opengroup.org/togaf-standard/adm-practitioners/
 > *TOGAF® is a registered trademark of The Open Group.*
+
+---
+
+## 16. Key Terms — Definition vs What It Is NOT
+
+| Term | Exam-Accurate Definition | Common Confusion — What It Is NOT |
+|------|--------------------------|-----------------------------------|
+| **ADM Iteration** | Repeating phases or groups of phases to progressively elaborate architecture, at increasing levels of depth or across increasing scope | NOT rework and NOT failure — iteration is the ADM's intended operating mode |
+| **Iteration to develop a baseline first** | Approach where the Baseline Architecture is established before target design | NOT mandatory — target-first is legitimate where the baseline is irrelevant or unknowable |
+| **Architecture Partitioning** | Dividing the enterprise's architecture into distinct, manageable pieces to reduce complexity and enable parallel work | NOT organizational restructuring — it partitions the *architecture*, not the business |
+| **Strategic Architecture** | Broad, long-term, enterprise-wide architecture providing direction and context | NOT detailed — it deliberately trades depth for breadth |
+| **Segment Architecture** | Detailed architecture for a specific business area, within the strategic context | NOT enterprise-wide, and NOT a single project's design |
+| **Capability Architecture** | Detailed architecture for a particular capability increment being delivered | NOT the same as a Business Capability — this is the *architecture for delivering* one |
+| **Partitioning criteria** | Subject matter, viewpoint, level of detail, time horizon, and organizational scope | NOT arbitrary — partitions must be governable |
+| **Governance per partition** | Each partition has its own governance and ownership, nested within enterprise governance | NOT independent — partitions must remain consistent with the strategic level |
+
+---
+
+## 17. How It Connects — TOGAF Pillar Map
+
+| Pillar | Relationship to Iteration and Partitioning |
+|--------|---------------------------------------------|
+| **ADM** | Determines *how* the ADM is actually run — which phases repeat, in what order, at what depth, and over which partition |
+| **Architecture Content Framework** | Each partition produces its own deliverables at its own level of detail |
+| **Content Metamodel** | Partitioning determines which metamodel extensions are needed where — strategic work needs less detail than capability work |
+| **Enterprise Continuum** | Partitions map onto Continuum levels — strategic work reuses generic assets, capability work becomes organization-specific |
+| **Architecture Repository** | The **Architecture Landscape's three levels (Strategic, Segment, Capability)** are the direct expression of partitioning |
+| **Architecture Governance** | Each partition needs a governance owner; the Architecture Board maintains coherence across them |
+| **Capability-Based Planning** | Capability Architectures exist precisely to deliver capability increments — the two concepts are designed to interlock |
+
+---
+
+## 18. Foundation vs Practitioner — How This Topic Is Tested
+
+| Dimension | Foundation (Part 1) | Practitioner (Part 2) |
+|-----------|---------------------|------------------------|
+| **What is asked** | The three Architecture Landscape levels; that the ADM is iterative | How to structure architecture work in a large or federated organization |
+| **Typical stem** | "Which level of the Architecture Landscape provides broad, long-term enterprise direction?" | "A group has five divisions with different regulators and delivery speeds. How should architecture work be organised?" |
+| **Correct-answer signal** | Strategic / Segment / Capability, wide to narrow | **Partition** by division or segment with nested governance, keeping a strategic layer for coherence |
+| **Distractor style** | Confusing Landscape levels with Continuum levels | Options imposing one uniform architecture on all divisions, or letting each division architect independently with no strategic layer |
+
+**Flag:** This is the most Practitioner-weighted topic in the syllabus — Foundation barely tests it beyond naming the levels. Practitioner scenarios about **large, federated, or multi-speed organizations** are almost always partitioning questions, and the best answer preserves both **local autonomy** and **enterprise coherence**.
+
+---
+
+## 19. Exam Traps — One-Line Discriminators
+
+| Confusion | One-Line Rule |
+|-----------|---------------|
+| Landscape levels vs Continuum levels | Landscape = **granularity** (Strategic/Segment/Capability); Continuum = **generality** (Foundation→Org-Specific) |
+| Iteration vs rework | Iteration is **planned elaboration**; rework is unplanned correction |
+| Partitioning vs reorganisation | Partitioning divides **architecture**, not the business |
+| Capability Architecture vs Business Capability | Capability Architecture = **architecture for delivering an increment**; Business Capability = **what the business can do** |
+| Segment vs Strategic | Segment = **one business area in detail**; Strategic = **whole enterprise, low detail** |
+| Federated autonomy | Divisions may architect locally **within** a strategic frame — never in isolation |
+| One ADM cycle per enterprise | Multiple cycles run **concurrently** across partitions at different levels |
+| Depth uniformity | Different partitions legitimately sit at **different levels of detail** |
+
+---
+
+## 20. 30-Second Memory Aid
+
+**Landscape levels — "Wide, Middle, Narrow":**
+> **Strategic** (whole enterprise, long horizon) → **Segment** (one business area) → **Capability** (one increment)
+
+**Partitioning test question — "Can this piece be owned, governed, and changed on its own?"** If not, it is not a valid partition.
+
+```
++======================================================================+
+| ADM ITERATION AND PARTITIONING - ONE BOX                             |
++======================================================================+
+| ARCHITECTURE LANDSCAPE - THREE LEVELS (granularity)                  |
+|                                                                      |
+|   STRATEGIC    | whole enterprise | long term  | low detail          |
+|       |                                                              |
+|   SEGMENT      | one business area| mid term   | medium detail       |
+|       |                                                              |
+|   CAPABILITY   | one increment    | short term | high detail         |
++======================================================================+
+| ITERATION: phases repeat to deepen or widen - by design, not failure |
+| PARTITION BY: subject - viewpoint - detail - time - org scope        |
+| EACH PARTITION: has an OWNER and its own GOVERNANCE, nested in       |
+|                 enterprise governance                                |
++======================================================================+
+| x Landscape levels != Enterprise Continuum levels                    |
+| x Federated != independent - keep a strategic layer for coherence    |
++======================================================================+
+```
+
+SOURCE: https://pubs.opengroup.org/togaf-standard/adm-practitioners/

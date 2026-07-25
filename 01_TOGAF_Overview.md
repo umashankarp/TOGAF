@@ -207,9 +207,11 @@ The Open Group offers two main TOGAF certification levels:
 
 | Level | Exam | Format | Pass Mark | Duration |
 |-------|------|--------|-----------|----------|
-| **Foundation (Level 1)** | OG0-091 (9.2) / OG0-093 (TOGAF 10) | 40 multiple-choice questions | 55% (22/40) | 60 minutes |
-| **Practitioner (Level 2)** | OG0-092 (9.2) / OG0-094 (TOGAF 10) | 8 scenario-based questions (gradient scoring) | 60% (24/40 points) | 90 minutes (open book) |
-| **Combined** | OG0-093 + OG0-094 | Both in one sitting | Both pass marks | 150 minutes |
+| **Foundation — Part 1** | **OGEA-101** (TOGAF 10) | 40 multiple-choice questions | **60% (24/40)** | 60 minutes (closed book) |
+| **Practitioner — Part 2** | **OGEA-102** (TOGAF 10) | 8 scenario-based questions (gradient scoring 5/3/1/0) | 60% (24/40 points) | 90 minutes (open book) |
+| **Combined** | **OGEA-103** | Both parts in one sitting (48 questions) | Both parts must pass | 150 minutes |
+
+> **Two corrections to widely circulated figures:** the TOGAF 10 exam codes are **OGEA-101 / OGEA-102 / OGEA-103** (OG0-09x codes belong to TOGAF 9), and the Part 1 pass mark is **60%, not the legacy 55%**.
 
 **Foundation exam tests:**
 - Knowledge recall of TOGAF terminology, concepts, and structure
@@ -375,11 +377,13 @@ BUSINESS VISION (digital strategy)
 - C) **Is structured as a modular series of six documents rather than a single monolithic document** ✓
 - D) Eliminates the Enterprise Continuum
 
-**Q10.** What is the TOGAF Foundation certification pass mark?
-- A) 60% (24/40)
-- B) **55% (22/40)** ✓
+**Q10.** What is the TOGAF 10 Foundation (Part 1, OGEA-101) certification pass mark?
+- A) **60% (24/40)** ✓
+- B) 55% (22/40)
 - C) 70% (28/40)
 - D) 50% (20/40)
+
+> **Note:** B was the correct answer under TOGAF 9 and is still quoted in much third-party material. For TOGAF 10 (OGEA-101) the pass mark is **60%**.
 
 ---
 
@@ -429,8 +433,9 @@ BUSINESS VISION (digital strategy)
 |   Architecture Board · Contracts · ACMM · Skills Framework           |
 +----------------------------------------------------------------------+
 | CERTIFICATION:                                                       |
-|   Foundation: 40Q, 55% pass, 60 min (OG0-093 for TOGAF 10)          |
-|   Practitioner: 8 scenarios, 60% pass, 90 min, open book (OG0-094)  |
+|   Part 1: 40Q, 60% pass, 60 min, closed book      (OGEA-101)        |
+|   Part 2: 8 scenarios, 60% pass, 90 min, open book (OGEA-102)       |
+|   Combined: 48Q, 150 min                          (OGEA-103)        |
 +----------------------------------------------------------------------+
 | EXAM TRAPS:                                                          |
 |   x TOGAF is NOT IT-only (Business Architecture is equally core)    |
@@ -442,3 +447,93 @@ BUSINESS VISION (digital strategy)
 
 SOURCE: The Open Group — https://pubs.opengroup.org/togaf-standard/
 ```
+
+---
+
+## 19. Key Terms — Definition vs What It Is NOT
+
+| Term | Exam-Accurate Definition | Common Confusion — What It Is NOT |
+|------|--------------------------|-----------------------------------|
+| **TOGAF** | The Open Group Architecture Framework — a framework providing methods and tools for developing, using, and maintaining an Enterprise Architecture | NOT a methodology to be followed verbatim; NOT a tool, product, or maturity model. TOGAF is **intended to be tailored**. |
+| **Architecture** | *(ISO/IEC/IEEE 42010)* "The fundamental concepts or properties of a system in its environment embodied in its elements, relationships, and in the principles of its design and evolution" | NOT a diagram. A diagram is a *representation* of architecture, not the architecture. |
+| **Enterprise** | "A collection of organizations that has a common set of goals" | NOT necessarily one legal company — an enterprise may be a division, an agency, or span several companies (e.g. a supply chain). |
+| **Enterprise Architecture** | The practice of describing the current and future structure and behaviour of an organization's processes, information systems, personnel and sub-units so they align with core goals and strategic direction | NOT "IT architecture" — EA covers business, not just technology. |
+| **Architecture Framework** | A conceptual structure used to develop, implement, and govern an architecture | NOT the architecture itself — the framework is the *scaffolding*, the architecture is the *building*. |
+| **ADM** | The core of TOGAF — an iterative, phase-based method for developing and managing the lifecycle of an Enterprise Architecture | NOT a project management method (not PRINCE2/PMBOK) and NOT a software development lifecycle. |
+| **Architecture Domain** | One of the four subsets of an overall EA: **Business, Data, Application, Technology** | Security, Integration, and Infrastructure are **NOT** domains — they are cross-cutting concerns addressed across all four. |
+| **Architecture Capability** | The organization's ability to perform and govern enterprise architecture work | NOT a *business* capability (Phase B sense) — different concept, same word. |
+| **TOGAF Library** | A reference portfolio of guidance, templates, and Series Guides supporting the Standard | NOT part of the normative Standard — it is supporting material. |
+
+---
+
+## 20. How It Connects — TOGAF Pillar Map
+
+| Pillar | Relationship to TOGAF Structure and Core Concepts |
+|--------|---------------------------------------------------|
+| **ADM** | The method at the centre of TOGAF; every other pillar exists to feed it, populate it, or govern it |
+| **Architecture Content Framework** | Defines **what the ADM produces** — deliverables, artifacts, building blocks — so outputs are consistent across phases |
+| **Content Metamodel** | The formal entity/relationship model underpinning the Content Framework; defines the *things* an architect describes |
+| **Enterprise Continuum** | The classification scheme for all assets TOGAF produces or consumes, from generic (Foundation) to Organization-Specific |
+| **Architecture Repository** | The physical store holding everything the Continuum classifies |
+| **Architecture Governance** | The control layer ensuring architectures are produced, approved, and complied with; established in the Preliminary Phase |
+| **Capability-Based Planning** | A business-driven planning technique TOGAF adopts to link architecture work to business outcomes and investment, feeding Phases B and E |
+
+**TOGAF 10 structural change to know:** the 10th Edition reorganised the Standard into **modular Fundamental Content plus a Series Guides library**, and the TRM and III-RM reference models were **moved out of the core content**. If a question asks what sits in the core Standard, reference models are no longer the safe answer they were in TOGAF 9.
+
+---
+
+## 21. Foundation vs Practitioner — How This Topic Is Tested
+
+| Dimension | Foundation (Part 1) | Practitioner (Part 2) |
+|-----------|---------------------|------------------------|
+| **What is asked** | Recall of definitions, counts, and structure | Judgement about *tailoring* TOGAF to a context |
+| **Typical stem** | "Which of the following is NOT one of the four architecture domains?" | "The organization has no prior EA practice and a 12-month mandate. Which approach to adopting TOGAF is most appropriate?" |
+| **Correct-answer signal** | Matches Open Group wording exactly | Reflects *proportionate, tailored* adoption — never "apply all of TOGAF as written" |
+| **Distractor style** | Plausible extra domains (Security, Infrastructure); TOGAF 9 facts presented as TOGAF 10 | Options that are technically valid but disproportionate, or that skip establishing capability first |
+
+**Flag:** Foundation rewards *literal* TOGAF; Practitioner rewards *adapted* TOGAF. An option saying "apply the full ADM without tailoring" sounds right at Foundation level and is almost always wrong at Practitioner level.
+
+---
+
+## 22. Exam Traps — One-Line Discriminators
+
+| Confusion | One-Line Rule |
+|-----------|---------------|
+| Domains vs cross-cutting concerns | Four domains only — **B-D-A-T**; Security is applied *across* them, never listed *among* them |
+| TOGAF vs the ADM | TOGAF is the whole framework; the ADM is the method *inside* it |
+| Framework vs architecture | The framework tells you *how to build*; the architecture is *what you built* |
+| Enterprise vs organization | Enterprise = scope of common goals, which may be smaller or larger than the legal organization |
+| Architecture Capability vs Business Capability | Architecture Capability = ability to *do EA*; Business Capability = ability to *do business* |
+| Standard vs Library | The Standard is normative; the Library is supporting guidance |
+| TOGAF 9 vs TOGAF 10 structure | TOGAF 10 = modular Fundamental Content + Series Guides; reference models moved out of core |
+| "TOGAF is a methodology" | It is a **framework** — methodologies prescribe, frameworks are tailored |
+
+---
+
+## 23. 30-Second Memory Aid
+
+**Mnemonic — what TOGAF gives you: "M-C-C-G"**
+> **M**ethod (ADM) · **C**ontent (what it produces) · **C**ontinuum (how it is classified) · **G**overnance (how it is controlled)
+
+**Domains — "BDAT":** **B**usiness → **D**ata → **A**pplication → **T**echnology. Data + Application together = **Information Systems Architecture** (Phase C).
+
+```
++======================================================================+
+| TOGAF IN ONE BOX                                                     |
++======================================================================+
+| WHAT IT IS : A framework (tailorable), not a methodology (prescribed)|
+| CORE       : The ADM - iterative, phase-based, Requirements at centre|
+| DOMAINS    : Business | Data | Application | Technology  (BDAT)      |
+|              -> Data + Application = Information Systems (Phase C)   |
+| NOT DOMAINS: Security - Integration - Infrastructure (cross-cutting) |
+| 10th ED    : Modular Fundamental Content + Series Guides             |
+|              TRM / III-RM moved OUT of core content                  |
+| ENTERPRISE : "Collection of organizations with a common set of goals"|
++======================================================================+
+| EXAM TRAPS: x Security is not a domain                               |
+|             x TOGAF is not a methodology                             |
+|             x Framework is not the architecture                      |
++======================================================================+
+```
+
+SOURCE: https://pubs.opengroup.org/togaf-standard/

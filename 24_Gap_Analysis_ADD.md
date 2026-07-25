@@ -872,3 +872,95 @@ DATA ARCHITECTURE GAP MATRIX
 > **TOGAF Standard Overview:** https://www.opengroup.org/togaf
 > **ADM Practitioners Guide:** https://pubs.opengroup.org/togaf-standard/adm-practitioners/
 > *TOGAF® is a registered trademark of The Open Group.*
+
+---
+
+## 15. Key Terms — Definition vs What It Is NOT
+
+> **Accuracy flag — gap categories.** The TOGAF Standard's gap analysis technique is a **matrix**: baseline building blocks down the rows, target building blocks across the columns, plus a **"New" row** and an **"Eliminated" column**. Gaps are what lands in those two — items to be **developed (new)** and items to be **removed (eliminated)**; matching cells are marked "Included". Richer category sets (retain / replace / enhance / migrate, "REAP", and similar) are **useful training elaborations, not Open Group terminology**. For Foundation, answer with the matrix mechanics above.
+
+| Term | Exam-Accurate Definition | Common Confusion — What It Is NOT |
+|------|--------------------------|-----------------------------------|
+| **Gap Analysis** | The technique for validating an architecture by identifying the difference between the Baseline and Target Architectures — what must be **added** and what must be **removed** | NOT a problem list, and NOT performed in Phase E — Phase E *consolidates* what B/C/D found |
+| **Gap Matrix** | The grid with baseline building blocks as rows, target as columns, a "New" row, and an "Eliminated" column | NOT a risk matrix and NOT a RACI |
+| **"New" row** | Target building blocks with no baseline equivalent — capability that must be **created** | NOT automatically a project — gaps become work packages only in Phase E |
+| **"Eliminated" column** | Baseline building blocks absent from the target — capability to be **retired or replaced** | NOT necessarily decommissioning; it may be absorbed elsewhere |
+| **Architecture Definition Document (ADD)** | The deliverable containing the core architectural artifacts and describing Baseline and Target Architectures across all domains | NOT the Architecture Requirements Specification — the ADD *describes*, the Specification *constrains* |
+| **ADD lifecycle** | Started in Phase A (outline), built through **Phases B, C, D**, and **complete at the end of Phase D** | NOT produced in one phase, and NOT finalised in Phase E |
+| **Baseline Architecture** | The existing architecture at the start of the cycle | NOT necessarily documented — it may need discovery before comparison is possible |
+| **Target Architecture** | The intended future-state architecture | NOT the same as a Transition Architecture, which is an intermediate agreed state |
+
+---
+
+## 16. How It Connects — TOGAF Pillar Map
+
+| Pillar | Relationship to Gap Analysis and the ADD |
+|--------|-------------------------------------------|
+| **ADM** | Gap analysis is performed in **Phases B, C, and D**; the ADD is built across the same phases and completed at the end of D |
+| **Architecture Content Framework** | The ADD is a core deliverable; the gap matrix is an artifact within it |
+| **Content Metamodel** | Gaps are expressed against metamodel entities and the building blocks that realise them |
+| **Enterprise Continuum** | Reusable assets are checked before declaring a "new" gap — the gap may already be filled by an existing asset |
+| **Architecture Repository** | Baseline models come from the Architecture Landscape; the completed ADD is stored back |
+| **Architecture Governance** | The ADD is a formal approval object; unresolved gaps must be visible to the board, not quietly dropped |
+| **Capability-Based Planning** | Gaps are grouped into capability increments in Phase E, forming the basis of the roadmap |
+
+---
+
+## 17. Foundation vs Practitioner — How This Topic Is Tested
+
+| Dimension | Foundation (Part 1) | Practitioner (Part 2) |
+|-----------|---------------------|------------------------|
+| **What is asked** | Which phases perform gap analysis; what the ADD contains and when it completes | How to handle gaps that cannot all be closed, or a missing baseline |
+| **Typical stem** | "In which phases is gap analysis performed?" | "There is no documented baseline for the application estate and the deadline is fixed. What should the architect do?" |
+| **Correct-answer signal** | **B, C, and D** — Phase E consolidates | Establish **enough** baseline to make the gap meaningful — scoped discovery, not full documentation, and not skipping it |
+| **Distractor style** | Answering "Phase E" for where gap analysis happens | Options that skip the baseline entirely, or that demand exhaustive documentation regardless of time |
+
+**Flag:** "Which phase does gap analysis?" is a Foundation staple with **B/C/D** as the answer and **E** as the designed trap. Practitioner instead tests **proportionate baselining** — enough baseline to identify real gaps, no more.
+
+---
+
+## 18. Exam Traps — One-Line Discriminators
+
+| Confusion | One-Line Rule |
+|-----------|---------------|
+| Which phases perform gap analysis | **B, C, D** — Phase E only **consolidates** |
+| Gap analysis vs impact assessment | Gap = **baseline vs target distance**; impact = **effect of a change** |
+| ADD vs Architecture Requirements Specification | ADD **describes the architecture**; the Specification **states what it must meet** |
+| When the ADD is complete | End of **Phase D** |
+| Gap matrix direction | Baseline = **rows**; Target = **columns**; plus "New" row and "Eliminated" column |
+| Gap vs work package | A gap is a **finding**; a work package is a **grouped response** (Phase E) |
+| No baseline available | Do **scoped discovery** — never skip the baseline, never gold-plate it |
+| Target vs Transition Architecture | Target = **the end state**; Transition = **an agreed intermediate state** |
+
+---
+
+## 19. 30-Second Memory Aid
+
+**Gap matrix in one line — "Rows are what you have, columns are what you want; the leftovers are the gaps."**
+
+**Phase rule — "Find in B, C, D. Fix the plan in E."**
+
+```
++======================================================================+
+| GAP ANALYSIS AND THE ADD - ONE BOX                                   |
++======================================================================+
+| GAP MATRIX:                                                          |
+|                    TARGET ->                                         |
+|                 | BB-1 | BB-2 | BB-3 | ELIMINATED                    |
+|   BASELINE  BB-A | incl |      |      |    X        <- to be REMOVED |
+|      |      BB-B |      | incl |      |                              |
+|      v      BB-C |      |      |      |    X        <- to be REMOVED |
+|             NEW  |      |      |  X   |             <- to be BUILT   |
+|                                                                      |
+|   GAPS = the "NEW" row + the "ELIMINATED" column                     |
++======================================================================+
+| PERFORMED IN : PHASE B (business), C (data+apps), D (technology)     |
+| CONSOLIDATED : PHASE E  -> grouped into WORK PACKAGES                |
+| ADD          : outlined in A, built in B/C/D, COMPLETE END OF D      |
++======================================================================+
+| x Gap analysis is NOT performed in Phase E                           |
+| x ADD (describes) != Requirements Specification (constrains)         |
++======================================================================+
+```
+
+SOURCE: https://pubs.opengroup.org/togaf-standard/adm-techniques/

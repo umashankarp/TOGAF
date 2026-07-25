@@ -785,3 +785,103 @@ The CFO's concerns are cost, timeline, and benefits realisation. The view should
 ---
 
 *Last updated: 2025 | TOGAF 10 | Source: https://pubs.opengroup.org/togaf-standard/adm/chap21.html*
+
+---
+
+## 17. Key Terms — Definition vs What It Is NOT
+
+| Term | Exam-Accurate Definition | Common Confusion — What It Is NOT |
+|------|--------------------------|-----------------------------------|
+| **Stakeholder** | An individual, team, organization, or class thereof having an **interest in, or concerns relative to**, the outcome of the architecture | NOT only the sponsor or the paying customer — anyone materially affected is a stakeholder |
+| **Concern** | An interest in a system relevant to one or more of its stakeholders | NOT a requirement — a concern is an *area of interest*; a requirement is a *stated need* |
+| **Stakeholder Map** | The artifact identifying stakeholders, their concerns, their influence, and the views that will address them | NOT an org chart and NOT a RACI — it maps **concerns to views** |
+| **Power/Interest classification** | Positioning stakeholders by **level of power** and **level of interest** to decide engagement effort | NOT a judgement of importance as people — it is an engagement-planning device |
+| **Key Players** | High power, high interest — engage closely and continuously | NOT simply "senior people" — a mid-level regulator contact can be a Key Player |
+| **Keep Satisfied** | High power, low interest — keep content, do not overload with detail | NOT to be ignored — their power means unmanaged dissatisfaction is fatal |
+| **Keep Informed** | Low power, high interest — provide information, use as advocates | NOT decision-makers, but frequently the best source of detail |
+| **Minimal Effort / Monitor** | Low power, low interest — monitor without heavy engagement | NOT "irrelevant" — position can change as the engagement evolves |
+
+---
+
+## 18. How It Connects — TOGAF Pillar Map
+
+| Pillar | Relationship to Stakeholder Management |
+|--------|-----------------------------------------|
+| **ADM** | Formally performed in **Phase A**, then maintained throughout every phase; the Communications Plan operationalises it |
+| **Architecture Content Framework** | Produces the Stakeholder Map matrix and the Communications Plan; drives which **views** must be created |
+| **Content Metamodel** | Stakeholders, concerns, drivers, goals, and objectives are motivation-extension entities |
+| **Enterprise Continuum** | Influences reuse decisions — stakeholder concerns determine whether a generic asset is acceptable |
+| **Architecture Repository** | Stakeholder maps and communications material are retained for reuse across engagements |
+| **Architecture Governance** | Stakeholders staff the Architecture Board; governance decisions require the right stakeholders at the table |
+| **Views and Viewpoints** | **The direct consumer** — every view exists to address the concerns of identified stakeholders |
+
+---
+
+## 19. Foundation vs Practitioner — How This Topic Is Tested
+
+| Dimension | Foundation (Part 1) | Practitioner (Part 2) |
+|-----------|---------------------|------------------------|
+| **What is asked** | Definitions of stakeholder and concern; the classification categories | How to engage a specific difficult stakeholder configuration |
+| **Typical stem** | "What is a stakeholder concern?" | "A powerful divisional director has disengaged and is briefing against the programme. What should the architect do?" |
+| **Correct-answer signal** | Stakeholder = interest/concern in the outcome; concern ≠ requirement | Re-classify and engage **proportionately to power and interest**, addressing their specific concerns with targeted views |
+| **Distractor style** | Restricting stakeholders to sponsors or users | Options that escalate immediately, ignore the stakeholder, or produce one generic pack for everyone |
+
+**Flag:** Practitioner scenarios test **differentiated engagement**. A single "communicate more" or "send the full architecture pack to everyone" option is always available and is never the best answer — the assessor wants engagement tailored to each stakeholder's power, interest, and concerns.
+
+---
+
+## 20. Exam Traps — One-Line Discriminators
+
+| Confusion | One-Line Rule |
+|-----------|---------------|
+| Stakeholder vs sponsor | The sponsor is **one** stakeholder; stakeholders include anyone with an interest or concern |
+| Concern vs requirement | Concern = **area of interest**; requirement = **stated, testable need** |
+| Stakeholder Map vs org chart | The map records **concerns and influence**, not reporting lines |
+| Stakeholder Map vs Communications Plan | Map = **who and what they care about**; Plan = **how and when you engage** |
+| Which phase | Stakeholder management is performed in **Phase A** and sustained throughout |
+| Views for everyone | Each **view** targets specific stakeholders' **concerns** — one universal document is an anti-pattern |
+| Power vs seniority | Power is **influence over the outcome**, not job title |
+| Keep Satisfied vs Minimal Effort | Both have low interest — the difference is **power**, and it changes everything |
+
+---
+
+## 21. 30-Second Memory Aid
+
+**The grid — "Power up, Interest across":**
+
+```
+              HIGH POWER
+                  |
+   KEEP SATISFIED | KEY PLAYERS
+   (low interest) | (high interest)
+  ----------------+------------------  
+   MINIMAL EFFORT | KEEP INFORMED
+   (monitor)      | (advocates)
+                  |
+              LOW POWER
+        LOW INTEREST -> HIGH INTEREST
+```
+
+**One-line rule — "Match the effort to the power; match the content to the concern."**
+
+```
++======================================================================+
+| STAKEHOLDER MANAGEMENT - ONE BOX                                     |
++======================================================================+
+| WHEN  : formally in PHASE A, sustained through every phase           |
+| STEPS : 1 IDENTIFY stakeholders                                      |
+|         2 CLASSIFY by power and interest                             |
+|         3 CAPTURE their concerns                                     |
+|         4 SELECT viewpoints -> produce VIEWS that address concerns   |
+|         5 ENGAGE via the Communications Plan                         |
++======================================================================+
+| OUTPUTS: Stakeholder Map matrix - Communications Plan                |
+|          input to the required set of Architecture Views             |
++======================================================================+
+| x Concern != requirement                                             |
+| x One generic pack for all stakeholders is never the best answer     |
+| x Power = influence over outcome, NOT seniority                      |
++======================================================================+
+```
+
+SOURCE: https://pubs.opengroup.org/togaf-standard/adm-techniques/

@@ -802,3 +802,98 @@ With all four III-RM clusters implemented:
 > **TOGAF Standard Overview:** https://www.opengroup.org/togaf
 > **Open Group Boundaryless Information Flow:** https://www.opengroup.org/bif
 > *TOGAF® is a registered trademark of The Open Group.*
+
+---
+
+## 17. Key Terms — Definition vs What It Is NOT
+
+> **Two accuracy flags for this topic.**
+> **(1) Continuum placement.** The TOGAF Standard places the **TRM at the Foundation Architecture** level, but describes the **III-RM as a Common Systems Architecture** in Enterprise Continuum terms. Material that places *both* at Foundation level is a common simplification — if a question offers both options, TRM → Foundation, III-RM → Common Systems.
+> **(2) Relationship.** The Standard describes the III-RM as **"a subset of the TRM in terms of overall scope, but which expands certain parts"** — notably the business and infrastructure applications parts. "Sits on top of the TRM" is a teaching shorthand, not the Standard's wording.
+> **(3) TOGAF 10 status.** Reference models were **moved out of the Standard's fundamental content** in the 10th Edition and retained as supporting material in the TOGAF Library.
+
+| Term | Exam-Accurate Definition | Common Confusion — What It Is NOT |
+|------|--------------------------|-----------------------------------|
+| **Reference Model** | An abstract framework of concepts and relationships providing a common vocabulary and a starting point for architecture | NOT a target architecture — a reference model is a *template*, not a design |
+| **TRM (Technical Reference Model)** | A model and taxonomy of generic platform services, providing a common vocabulary for technology architecture | NOT mandatory, and NOT a product architecture; it is a **completeness check** |
+| **Application Platform** | The central TRM layer providing the services that applications consume | NOT the applications themselves |
+| **Application Platform Interface** | The TRM interface between application software and the platform | NOT the Communications Infrastructure Interface, which sits below the platform |
+| **III-RM** | Integrated Information Infrastructure Reference Model — supports **Boundaryless Information Flow**, focusing on integration and information access | NOT a technology stack model; its concern is *information flow across boundaries* |
+| **Boundaryless Information Flow** | The Open Group vision of information moving across organizational and system boundaries to the people who need it | NOT the same as system integration — it is the **business objective** integration serves |
+| **Foundation Architecture** | The most generic level of the Architecture Continuum, where the TRM sits | NOT the "best" architecture — generic means least specific |
+| **Common Systems Architecture** | Cross-industry but non-universal architecture, where the **III-RM** sits | NOT industry-specific and NOT organization-specific |
+
+---
+
+## 18. How It Connects — TOGAF Pillar Map
+
+| Pillar | Relationship to Reference Models |
+|--------|-----------------------------------|
+| **ADM** | The TRM supports **Phase D** as a completeness taxonomy; the III-RM informs **Phase C** information and integration architecture |
+| **Architecture Content Framework** | Reference models supply ready-made structures that artifacts can be built against |
+| **Content Metamodel** | Reference model categories map onto technology and application component entities |
+| **Enterprise Continuum** | Reference models **are** the generic end of the Continuum — TRM at Foundation, III-RM at Common Systems |
+| **Architecture Repository** | Held in the **Reference Library** for reuse across engagements |
+| **Architecture Governance** | Reference models help the board judge whether an architecture has material gaps |
+| **Capability-Based Planning** | Generic service taxonomies help confirm no enabling capability has been overlooked |
+
+---
+
+## 19. Foundation vs Practitioner — How This Topic Is Tested
+
+| Dimension | Foundation (Part 1) | Practitioner (Part 2) |
+|-----------|---------------------|------------------------|
+| **What is asked** | What each model is for; where each sits on the Continuum | Whether to adopt a reference model, and which one, in a described situation |
+| **Typical stem** | "Which of the following correctly describes the III-RM?" | "A health provider must exchange records with external organizations. Which reference source should be used?" |
+| **Correct-answer signal** | TRM = platform service taxonomy; III-RM = Boundaryless Information Flow | Prefer the **most specific applicable** model — an industry model (e.g. HL7 FHIR) over a generic one, per reuse before reinvent |
+| **Distractor style** | Swapping TRM and III-RM purposes; misplacing them on the Continuum | Options that build bespoke models when an industry standard exists |
+
+**Flag:** Foundation may still test TRM/III-RM detail because it is long-standing syllabus material, **even though TOGAF 10 moved reference models out of core content**. Practitioner rarely tests the models themselves — it tests the *reuse decision*: generic model, industry model, or bespoke.
+
+---
+
+## 20. Exam Traps — One-Line Discriminators
+
+| Confusion | One-Line Rule |
+|-----------|---------------|
+| TRM vs III-RM purpose | TRM = **platform services taxonomy**; III-RM = **Boundaryless Information Flow / integration** |
+| TRM vs III-RM placement | TRM = **Foundation**; III-RM = **Common Systems** (per the Standard) |
+| III-RM relationship to TRM | A **subset in overall scope that expands certain parts** — not a layer sitting on top |
+| Reference model vs target architecture | Reference model = **generic template**; target = **your specific design** |
+| TRM as mandatory | It is a **checking aid**, never a compliance requirement |
+| Boundaryless Information Flow | A **business vision**, not a technology |
+| TOGAF 10 status | Reference models are **no longer part of core fundamental content** |
+| Which phase uses which | TRM → **Phase D**; III-RM → **Phase C** information/integration |
+
+---
+
+## 21. 30-Second Memory Aid
+
+**Purpose split — "TRM = the platform. III-RM = the plumbing between organizations."**
+
+**Continuum placement — "T before I": **T**RM sits at **F**oundation (most generic); **I**II-RM sits one step in, at **C**ommon Systems.
+
+```
++======================================================================+
+| REFERENCE MODELS - ONE BOX                                           |
++======================================================================+
+| TRM  - Technical Reference Model                                     |
+|   WHAT : taxonomy + graphic of generic PLATFORM SERVICES             |
+|   USE  : Phase D completeness check ("have we missed a service?")    |
+|   WHERE: FOUNDATION Architecture level                               |
+|   KEY  : Application Platform + Application Platform Interface       |
+|                                                                      |
+| III-RM - Integrated Information Infrastructure Reference Model       |
+|   WHAT : model for BOUNDARYLESS INFORMATION FLOW                     |
+|   USE  : Phase C information access + integration                    |
+|   WHERE: COMMON SYSTEMS Architecture level (per the Standard)        |
+|   REL  : a SUBSET of the TRM in scope that EXPANDS certain parts     |
++======================================================================+
+| TOGAF 10: reference models MOVED OUT of core fundamental content     |
++======================================================================+
+| x Do not swap their purposes                                         |
+| x "III-RM sits on top of the TRM" is shorthand, not Standard wording |
++======================================================================+
+```
+
+SOURCE: https://pubs.opengroup.org/togaf-standard/

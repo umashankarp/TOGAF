@@ -517,3 +517,92 @@ If the vendor installs proprietary Wi-Fi meters without Architecture Board appro
 *Source: The Open Group TOGAF Standard, 10th Edition — https://www.opengroup.org/togaf*
 *Phase G Implementation Governance: https://pubs.opengroup.org/togaf-standard/adm/chap13.html*
 *Architecture Governance: https://pubs.opengroup.org/togaf-standard/arch-tools/*
+
+---
+
+## 15. Key Terms — Definition vs What It Is NOT
+
+| Term | Exam-Accurate Definition | Common Confusion — What It Is NOT |
+|------|--------------------------|-----------------------------------|
+| **Phase G — Implementation Governance** | The phase providing architectural oversight of implementation, ensuring delivered solutions conform to the target architecture | NOT where governance is established — the Architecture Board and governance framework come from the **Preliminary Phase** |
+| **Architecture Contract** | The joint agreement between development partners and sponsors on the deliverables, quality, and fitness-for-purpose of an architecture | NOT a commercial contract, and NOT optional in governed delivery — it is the instrument that makes compliance enforceable |
+| **Architecture Compliance Review** | A formal review of an implementation project against the agreed architecture, its standards, and its contracts | NOT a code review and NOT a project audit — the subject is **architectural conformance** |
+| **Compliance status levels** | **Irrelevant · Consistent · Compliant · Conformant · Fully Conformant · Non-Conformant** — the six TOGAF terms for degrees of conformance | NOT a simple pass/fail — the exam expects all six gradations |
+| **Dispensation** | A **time-limited, conditional** waiver permitting a deviation from the mandated architecture or standards | NOT a permanent exemption — every dispensation has an expiry and remediation conditions |
+| **Implementation Governance Model** | The Phase F output describing how governance will operate during this implementation | NOT the enterprise Architecture Governance Framework |
+| **Architecture-compliant implementation** | Delivery that meets the architecture as agreed, or that holds a valid dispensation for any deviation | NOT "close enough" — deviations without dispensation are non-conformant |
+| **Change Request (raised in G)** | Where implementation reveals the architecture itself is wrong or unachievable, a change is raised | NOT resolved by the project unilaterally — it goes back through governance |
+
+---
+
+## 16. How It Connects — TOGAF Pillar Map
+
+| Pillar | Relationship to Phase G |
+|--------|--------------------------|
+| **ADM** | The phase where architecture meets delivery; consumes Phase F's plan and governance model, and feeds Phase H with lessons and change requests |
+| **Architecture Content Framework** | Produces Architecture Compliance Assessments, signed Architecture Contracts, and the Architecture-Compliant Implemented System |
+| **Content Metamodel** | Traces delivered components back to the building blocks and requirements they were meant to satisfy |
+| **Enterprise Continuum** | Confirms that the SBBs actually built conform to the ABBs specified |
+| **Architecture Repository** | Compliance assessments, contracts, and dispensations are recorded in the **Governance Log** |
+| **Architecture Governance** | Phase G **is** governance in action — the Architecture Board is the deciding authority throughout |
+| **Capability-Based Planning** | Confirms each capability increment is actually delivered as specified before the next is funded |
+
+---
+
+## 17. Foundation vs Practitioner — How This Topic Is Tested
+
+| Dimension | Foundation (Part 1) | Practitioner (Part 2) |
+|-----------|---------------------|------------------------|
+| **What is asked** | What compliance review is for; what a dispensation is; where the board came from | What to do about a specific deviation, under delivery pressure |
+| **Typical stem** | "What is the main purpose of the Architecture Compliance review?" | "A project has gone live with an unapproved integration pattern. The business benefit is real. What should the architect do?" |
+| **Correct-answer signal** | Conformance of a project to the **agreed enterprise architecture** | Assess impact, then either grant a **time-limited dispensation with remediation** or raise a change request — always recorded |
+| **Distractor style** | Confusing compliance review with budget approval or vendor selection | Options that permanently waive, that ignore the deviation, or that halt delivery without offering a governance route |
+
+**Flag:** This is the sharpest Foundation/Practitioner divergence in the whole syllabus. Foundation wants the **definition** of compliance and dispensation. Practitioner wants the **proportionate governance response**: never permanent waiver, never silent acceptance, never obstruction without a route forward.
+
+---
+
+## 18. Exam Traps — One-Line Discriminators
+
+| Confusion | One-Line Rule |
+|-----------|---------------|
+| Phase G vs Preliminary Phase | Preliminary **establishes** governance; Phase G **exercises** it |
+| Phase G vs Phase H | G governs **this** implementation; H manages **change after** it |
+| Compliance review vs project audit | Compliance review tests **architectural conformance**, not project management health |
+| Dispensation vs exemption | Dispensation = **time-limited and conditional**; exemption implies permanence and is wrong |
+| Architecture Contract vs commercial contract | Architecture Contract governs **architectural fitness**, not payment terms |
+| Compliance levels | Not pass/fail — six terms: **Irrelevant, Consistent, Compliant, Conformant, Fully Conformant, Non-Conformant** |
+| Who decides deviations | The **Architecture Board**, recorded in the Governance Log — not the project manager |
+| Deviation discovered late | Assess impact and route through governance; "leave it, it works" is always wrong |
+
+---
+
+## 19. 30-Second Memory Aid
+
+**Phase G in three words — "Contract, Check, Correct."**
+
+**Dispensation rule — "Time-boxed, conditional, logged. Never permanent."**
+
+```
++======================================================================+
+| PHASE G - IMPLEMENTATION GOVERNANCE - ONE BOX                        |
++======================================================================+
+| PURPOSE: make sure what gets BUILT matches what was AGREED           |
++======================================================================+
+| INSTRUMENTS:                                                         |
+|   ARCHITECTURE CONTRACT   -> the binding agreement with delivery     |
+|   COMPLIANCE REVIEW       -> the periodic conformance check          |
+|   DISPENSATION            -> time-limited, conditional deviation     |
+|   GOVERNANCE LOG          -> where every decision is recorded        |
++======================================================================+
+| DEVIATION FOUND -> assess impact                                     |
+|                 -> comply | dispense (time-boxed) | change request   |
+|                 -> ALWAYS record in the Governance Log               |
++======================================================================+
+| x Governance is ESTABLISHED in Preliminary, EXERCISED in G           |
+| x Dispensations are NEVER permanent                                  |
+| x Silent acceptance of deviation is always the wrong answer          |
++======================================================================+
+```
+
+SOURCE: https://pubs.opengroup.org/togaf-standard/adm/chap11.html

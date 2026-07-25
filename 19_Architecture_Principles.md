@@ -743,3 +743,94 @@ The agency has the following Architecture Principles:
 > **TOGAF Standard Overview:** https://www.opengroup.org/togaf
 > **Architecture Content Framework:** https://pubs.opengroup.org/togaf-standard/arch-content/
 > *TOGAF® is a registered trademark of The Open Group.*
+
+---
+
+## 20. Key Terms — Definition vs What It Is NOT
+
+> **Accuracy flag — four components, not five.** The TOGAF Standard's recommended template for documenting a principle has **four** components: **Name, Statement, Rationale, Implications**. Some third-party training material (and earlier sections of this guide) adds *Metrics* as a fifth. Metrics are good practice and appear in principle-quality discussions, but **the Open Group template is the four above** — answer four unless a question explicitly presents a five-part variant.
+
+| Term | Exam-Accurate Definition | Common Confusion — What It Is NOT |
+|------|--------------------------|-----------------------------------|
+| **Architecture Principle** | A general rule or guideline, intended to be enduring and seldom amended, that informs and supports the way an organization sets about fulfilling its mission | NOT a requirement (project-specific, testable) and NOT a policy (compliance obligation) |
+| **Name** | Represents the essence of the rule; memorable and easy to quote | NOT a slogan — it must be unambiguous |
+| **Statement** | Communicates the fundamental rule succinctly and unambiguously | NOT the rationale — the statement says *what*, not *why* |
+| **Rationale** | Highlights the business benefits of adhering to the principle, and the reasoning behind it | NOT the implications — rationale is *why we hold it*, implications are *what it costs us* |
+| **Implications** | Highlights the requirements — business and IT — for carrying out the principle, including resource, cost, and activity impacts | NOT a risk register — implications are consequences of *adopting* the principle |
+| **Principle quality criteria** | Good principles are **Understandable, Robust, Complete, Consistent, and Stable** | NOT "measurable" as a formal criterion in this list — the five above are the TOGAF set |
+| **Enterprise Principles** | Principles governing the enterprise as a whole, providing the basis for decision-making | NOT the same as Architecture Principles, which govern the architecture process and implementation |
+| **Principle conflict** | Where two principles pull in different directions, resolution is by **prioritisation through governance** | NOT resolved by the architect's preference — the Architecture Board arbitrates |
+
+---
+
+## 21. How It Connects — TOGAF Pillar Map
+
+| Pillar | Relationship to Architecture Principles |
+|--------|------------------------------------------|
+| **ADM** | **Defined in the Preliminary Phase**; validated and applied in Phase A; used as decision criteria in every subsequent phase |
+| **Architecture Content Framework** | Principles are a formal deliverable (the set of Architecture Principles) carried through the engagement |
+| **Content Metamodel** | Principles are motivation-extension entities, traceable to drivers and goals |
+| **Enterprise Continuum** | Principles such as "reuse before reinvent" drive how far down the Continuum an architect must look before designing |
+| **Architecture Repository** | The approved principle set is held in the Repository and applies across engagements |
+| **Architecture Governance** | Principles are the **criteria against which compliance is judged**; the board arbitrates conflicts and grants dispensations against them |
+| **Capability-Based Planning** | Principles constrain which capability investments are acceptable, independent of individual project preference |
+
+---
+
+## 22. Foundation vs Practitioner — How This Topic Is Tested
+
+| Dimension | Foundation (Part 1) | Practitioner (Part 2) |
+|-----------|---------------------|------------------------|
+| **What is asked** | The components of a principle; where principles are defined; principle vs requirement vs policy | How to apply and reconcile principles in a live decision |
+| **Typical stem** | "Which of the following are the components used to document an architecture principle?" | "Two principles conflict: 'buy before build' and 'data sovereignty'. A SaaS product breaches sovereignty. What should the architect do?" |
+| **Correct-answer signal** | Name, Statement, Rationale, Implications; defined in the **Preliminary Phase** | Escalate the conflict to **governance for prioritisation**, presenting the trade-off and implications — not unilateral choice |
+| **Distractor style** | Adding invented components; attributing principles to Phase A | Options where the architect silently picks a winner or ignores one principle |
+
+**Flag:** Principle **conflict** is a Practitioner-only construct. Foundation treats principles as static facts to recall; Practitioner treats them as competing constraints requiring governed trade-off. If two principles clash in a scenario, the best answer almost always routes the decision to the Architecture Board with the implications spelled out.
+
+---
+
+## 23. Exam Traps — One-Line Discriminators
+
+| Confusion | One-Line Rule |
+|-----------|---------------|
+| Principle vs requirement | Principle = **enduring rule**; requirement = **specific, testable need** |
+| Principle vs policy | Principle **guides decisions**; policy **mandates compliance** |
+| Statement vs Rationale | Statement = **what the rule is**; Rationale = **why we hold it** |
+| Rationale vs Implications | Rationale = **benefits of adhering**; Implications = **cost and consequences of adhering** |
+| Where defined | **Preliminary Phase** — Phase A validates and applies them |
+| Number of components | **Four** in the Open Group template — Name, Statement, Rationale, Implications |
+| Quality criteria | Understandable, Robust, Complete, Consistent, Stable |
+| Conflict resolution | **Governance arbitrates** — never the architect alone |
+
+---
+
+## 24. 30-Second Memory Aid
+
+**Components — "N-S-R-I" = "Name it, State it, Reason it, Reckon the cost":**
+> **N**ame · **S**tatement · **R**ationale · **I**mplications
+
+**Quality criteria — "URCCS": Understandable · Robust · Complete · Consistent · Stable**
+
+```
++======================================================================+
+| ARCHITECTURE PRINCIPLES - ONE BOX                                    |
++======================================================================+
+| TEMPLATE (Open Group - FOUR components):                             |
+|   NAME        : the essence, quotable                                |
+|   STATEMENT   : the rule, said unambiguously        (WHAT)           |
+|   RATIONALE   : the business benefit of adhering    (WHY)            |
+|   IMPLICATIONS: what it will cost us to adhere      (SO WHAT)        |
+|   [Metrics appear in some third-party material as a 5th - the        |
+|    Open Group template is the four above]                            |
++======================================================================+
+| QUALITY: Understandable - Robust - Complete - Consistent - Stable    |
+| DEFINED: PRELIMINARY PHASE   (applied and validated in Phase A)      |
++======================================================================+
+| PRINCIPLE  guides   |  REQUIREMENT specifies  |  POLICY mandates     |
++======================================================================+
+| x Conflicts go to the ARCHITECTURE BOARD, never resolved privately   |
++======================================================================+
+```
+
+SOURCE: https://pubs.opengroup.org/togaf-standard/adm-techniques/

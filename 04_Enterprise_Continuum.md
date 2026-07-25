@@ -403,3 +403,94 @@ The Open Group's trademark concept: *"Any authorized person or system can access
 
 SOURCE: https://pubs.opengroup.org/togaf-standard/arch-tools/
 ```
+
+---
+
+## 16. Key Terms — Definition vs What It Is NOT
+
+| Term | Exam-Accurate Definition | Common Confusion — What It Is NOT |
+|------|--------------------------|-----------------------------------|
+| **Enterprise Continuum** | "A model for structuring a virtual repository and methods for classifying architecture and solution artifacts as they evolve from generic Foundation Architectures to Organization-Specific Architectures" | NOT the Architecture Repository — the Continuum **classifies**, the Repository **stores** |
+| **Architecture Continuum** | The half of the Continuum holding **abstract** assets — ABBs, patterns, reference models (the *WHAT*) | NOT where products live — no vendor names belong here |
+| **Solutions Continuum** | The half holding **concrete, implementable** assets — SBBs, products, configured systems (the *HOW*) | NOT a separate continuum from a different framework — it is the mirror half of the same spectrum |
+| **Foundation Architecture** | The **most generic** level — universally applicable building blocks and services (where TRM and III-RM sit) | NOT the "most important" or "most mature" level — generic means *least specific*, not *best* |
+| **Common Systems Architecture** | Cross-industry but not universal assets (e.g. security, network management, SOA patterns) | NOT industry-specific — if it only applies to banking, it is Industry level |
+| **Industry Architecture** | Sector-specific reference assets (BIAN, ACORD, HL7 FHIR, TM Forum, ARTS) | NOT your own organization's architecture, even if it is in your industry |
+| **Organization-Specific Architecture** | The **most specific** level — architectures built for and used by one enterprise | NOT automatically the best answer to "where should I start looking?" — reuse works left to right |
+| **Reuse before reinvent** | The governing principle: check Foundation → Common → Industry before creating Organization-Specific assets | NOT "always use the generic asset" — it means *check* generic first, then specialise |
+
+---
+
+## 17. How It Connects — TOGAF Pillar Map
+
+| Pillar | Relationship to the Enterprise Continuum |
+|--------|------------------------------------------|
+| **ADM** | Phases B/C/D populate the **Architecture Continuum** with ABBs; Phase E moves across to the **Solutions Continuum** to select SBBs; Phase G verifies SBBs conform to ABBs |
+| **Architecture Content Framework** | Supplies the deliverables and artifacts that the Continuum then classifies |
+| **Content Metamodel** | Defines the entity types of the assets being classified; the Continuum says *how generic* each instance is |
+| **Architecture Repository** | The Continuum is the **classification scheme applied to** the Repository's contents — Dewey Decimal (Continuum) vs the library shelves (Repository) |
+| **Architecture Governance** | The Architecture Board decides what is promoted up the Continuum (e.g. an Organization-Specific asset generalised into a reusable standard) |
+| **Reference Models** | TRM and III-RM sit at the **Foundation Architecture** level of the Architecture Continuum |
+| **Capability-Based Planning** | Industry-level capability models (e.g. BIAN) give ready-made capability taxonomies, avoiding a bespoke build in Phase B |
+
+---
+
+## 18. Foundation vs Practitioner — How This Topic Is Tested
+
+| Dimension | Foundation (Part 1) | Practitioner (Part 2) |
+|-----------|---------------------|------------------------|
+| **What is asked** | The four levels in order; which half holds ABBs vs SBBs; where TRM/III-RM sit | Where an architect should **look first** for reusable assets in a given scenario |
+| **Typical stem** | "The MOST specific end of the Enterprise Continuum is…" | "An insurer is starting Phase B and has access to ACORD standards. Which part of the Continuum should they consult first?" |
+| **Correct-answer signal** | Exact level names and ordering | Applies *reuse before reinvent* — consult the most specific **existing external** asset that fits, before building bespoke |
+| **Distractor style** | Reversing generic/specific; putting ABBs in the Solutions Continuum | Options that jump straight to vendor selection, or straight to bespoke organization-specific design |
+
+**Flag:** Foundation tests the **map**; Practitioner tests **navigation of the map**. A Practitioner question naming an industry standard (ACORD, BIAN, HL7) is nearly always signalling that **Industry Architecture** is the intended answer.
+
+---
+
+## 19. Exam Traps — One-Line Discriminators
+
+| Confusion | One-Line Rule |
+|-----------|---------------|
+| Enterprise Continuum vs Architecture Repository | Continuum = **how you classify**; Repository = **where it is stored** |
+| Architecture Continuum vs Solutions Continuum | Architecture = **ABBs / WHAT**; Solutions = **SBBs / HOW** |
+| Foundation = "best" | Foundation = **most generic**, not most advanced, mature, or important |
+| Common Systems vs Industry | Common Systems crosses **industries**; Industry is confined to **one sector** |
+| Where TRM/III-RM sit | **Foundation** level of the **Architecture** Continuum — always |
+| Direction of reuse | Search **generic → specific** (left to right); build **specific** only when nothing fits |
+| Continuum vs Landscape | Continuum classifies **by generality**; Architecture Landscape organises **by level of detail** (Strategic/Segment/Capability) |
+| Vendor product placement | A product is a **SBB in the Solutions Continuum**, at Industry or Organization-Specific level once configured |
+
+---
+
+## 20. 30-Second Memory Aid
+
+**Levels — "FCIO" (like a job title, most generic first):**
+> **F**oundation → **C**ommon Systems → **I**ndustry → **O**rganization-Specific
+
+**Two halves — "A before S, WHAT before HOW":**
+> **A**rchitecture Continuum (ABB / WHAT) → **S**olutions Continuum (SBB / HOW)
+
+**Analogy:** the Continuum is the **Dewey Decimal system**; the Repository is the **library building**. You classify with one and store in the other.
+
+```
++======================================================================+
+| ENTERPRISE CONTINUUM - ONE BOX                                       |
++======================================================================+
+|            GENERIC  ------------------------->  SPECIFIC            |
+|  ARCHITECTURE  | Foundation | Common | Industry | Organization |     |
+|  CONTINUUM     |  (TRM,     | Systems| (BIAN,   | -Specific    |     |
+|  (ABBs, WHAT)  |   III-RM)  |        |  ACORD)  |              |     |
+|  ------------------------------------------------------------ |     |
+|  SOLUTIONS     | Foundation | Common | Industry | Organization |     |
+|  CONTINUUM     | solutions  | systems| products | -Specific    |     |
+|  (SBBs, HOW)   |            |        |          | deployments  |     |
++======================================================================+
+| RULE: reuse before reinvent - search left to right                   |
+| ADM : B/C/D = Architecture side | E = cross to Solutions side        |
++======================================================================+
+| x Continuum != Repository   x Foundation = most GENERIC              |
++======================================================================+
+```
+
+SOURCE: https://pubs.opengroup.org/togaf-standard/arch-tools/

@@ -648,3 +648,93 @@ Security architecture is fully embedded in Phase D — not a separate concern:
 *Source: The Open Group TOGAF Standard, 10th Edition — https://www.opengroup.org/togaf*
 *Phase D Technology Architecture: https://pubs.opengroup.org/togaf-standard/adm/chap10.html*
 *TOGAF Technology Reference Model: https://pubs.opengroup.org/togaf-standard/arch-tools/chap06.html*
+
+---
+
+## 19. Key Terms — Definition vs What It Is NOT
+
+| Term | Exam-Accurate Definition | Common Confusion — What It Is NOT |
+|------|--------------------------|-----------------------------------|
+| **Technology Architecture** | The phase describing the logical software and hardware capabilities required to support business, data, and application services — including infrastructure, middleware, networks, and standards | NOT procurement and NOT a vendor shortlist — Phase D still works in **logical** technology components |
+| **Technology Component** | An encapsulation of technology infrastructure representing a class of technology product | NOT a specific product version — "relational DBMS" is a component, "PostgreSQL 16" is a product |
+| **Technology Standard** | A mandated technology choice recorded in the Standards Information Base | NOT a guideline — standards **bind**, guidelines advise |
+| **Technology Portfolio Catalog** | Inventory of technology components and versions in scope | NOT the SIB — the catalog describes what exists, the SIB mandates what is allowed |
+| **Environments and Locations Diagram** | Shows which applications and technologies run in which environments and physical locations | NOT a network diagram, though the two are often confused |
+| **Platform Decomposition Diagram** | Shows the technology platform supporting the architecture, decomposed into components | NOT the TRM — the TRM is a generic taxonomy used to *check* completeness |
+| **Technical Reference Model (TRM)** | A Foundation-level taxonomy of generic platform services | NOT mandatory in TOGAF 10 core — moved out of the Standard's fundamental content, retained as supporting material |
+| **Technology Gap Analysis** | Comparison of baseline and target technology to identify what is new, retained, replaced, or retired | NOT the consolidated roadmap — consolidation happens in Phase E |
+
+---
+
+## 20. How It Connects — TOGAF Pillar Map
+
+| Pillar | Relationship to Technology Architecture |
+|--------|------------------------------------------|
+| **ADM** | The last architecture-definition phase; completes the **Architecture Definition Document**, after which Phase E begins solution work |
+| **Architecture Content Framework** | Produces the technology sections of the ADD and Architecture Requirements Specification, plus technology catalogs, matrices, and diagrams |
+| **Content Metamodel** | Populates technology components (platform services, nodes) and their support relationships to application components |
+| **Enterprise Continuum** | The **TRM sits at Foundation level**; Common Systems patterns (security, network management) are checked before bespoke design |
+| **Architecture Repository** | The **SIB is the binding constraint** in Phase D — proposed technology must comply or obtain a dispensation |
+| **Architecture Governance** | Deviation from mandated standards triggers a **dispensation** request to the Architecture Board — time-limited, never permanent |
+| **Capability-Based Planning** | Technology increments are sequenced to enable capability increments, not the reverse |
+
+---
+
+## 21. Foundation vs Practitioner — How This Topic Is Tested
+
+| Dimension | Foundation (Part 1) | Practitioner (Part 2) |
+|-----------|---------------------|------------------------|
+| **What is asked** | What Phase D covers; TRM position; where standards live | What to do when a project's technology choice breaches the standards baseline |
+| **Typical stem** | "In which phase is the Technology Architecture developed?" | "A delivery team has selected a database not in the SIB, and the deadline is fixed. What should the architect do?" |
+| **Correct-answer signal** | Phase D = logical technology; ADD completed at end of D | Assess against the SIB, then seek a **time-limited dispensation** with remediation conditions — not silent acceptance, not blanket refusal |
+| **Distractor style** | Confusing Phase D with Phase E product selection | Options that permanently waive the standard, or that block delivery with no governance route |
+
+**Flag:** Dispensations are the classic Phase D/G crossover. Foundation asks *what a dispensation is*; Practitioner asks *whether to grant one and on what terms*. The best Practitioner answer is nearly always **conditional and time-boxed**, with the deviation recorded in the Governance Log.
+
+---
+
+## 22. Exam Traps — One-Line Discriminators
+
+| Confusion | One-Line Rule |
+|-----------|---------------|
+| Phase D vs Phase E | D defines **logical technology (ABBs)**; E selects **products (SBBs)** |
+| Technology component vs product | Component = **class of technology**; product = **named implementation** |
+| SIB vs Technology Portfolio Catalog | SIB = **what is mandated**; catalog = **what is deployed** |
+| TRM in TOGAF 9 vs TOGAF 10 | TOGAF 10 moved the TRM **out of core fundamental content** into supporting material |
+| Dispensation vs exemption | A dispensation is **time-limited and conditional** — it is never permanent |
+| Technology Architecture vs infrastructure delivery | Architecture = **what capability is needed**; delivery = **building it** |
+| Where the ADD is completed | The Architecture Definition Document is complete at the **end of Phase D** |
+| Environments/Locations vs Platform Decomposition | Locations = **where it runs**; Platform Decomposition = **what it is made of** |
+
+---
+
+## 23. 30-Second Memory Aid
+
+**Phase D one-liner — "Logical technology, not the invoice."**
+
+**Standards decision tree — "Comply → or Dispense (time-boxed) → or Redesign."**
+
+```
++======================================================================+
+| PHASE D - TECHNOLOGY ARCHITECTURE - ONE BOX                          |
++======================================================================+
+| SCOPE : platform services, infrastructure, middleware, networks      |
+|         LOGICAL technology components  (still ABBs, not products)    |
++======================================================================+
+| KEY ARTIFACTS:                                                       |
+|   Technology Portfolio Catalog       -> what technology exists       |
+|   Technology/Application Matrix      -> what supports what           |
+|   Environments & Locations Diagram   -> where it runs                |
+|   Platform Decomposition Diagram     -> what the platform is made of |
+| CHECK AGAINST: Standards Information Base (SIB)  = MANDATORY         |
+|                TRM = Foundation-level completeness taxonomy          |
+| OUTPUTS: technology sections of ADD  -> ADD IS NOW COMPLETE          |
+|          TECHNOLOGY GAP ANALYSIS                                     |
++======================================================================+
+| x Products are selected in PHASE E, not D                            |
+| x Dispensations are TIME-LIMITED, never permanent                    |
+| x TOGAF 10: TRM moved out of core content                            |
++======================================================================+
+```
+
+SOURCE: https://pubs.opengroup.org/togaf-standard/adm/chap08.html
