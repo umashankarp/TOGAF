@@ -104,6 +104,22 @@ This is the integration most likely to appear in a modern Practitioner scenario.
 | **ISO/IEC/IEEE 42010** | Architecture description — the source of TOGAF's **view / viewpoint / concern / stakeholder** model |
 | **ISO/IEC 27001, NIST** | Security control standards referenced through the SIB |
 
+### 2.9 The Open Group's Own Related Standards
+
+The TOGAF documentation site lists these as **Related Standards** — they are Open Group standards designed to sit alongside TOGAF, and are worth recognising by name:
+
+| Standard | What it covers | Relationship to TOGAF |
+|----------|---------------|----------------------|
+| **The ArchiMate® 4 Specification** | Enterprise architecture **modelling language** | Expresses TOGAF views and viewpoints in a standard notation |
+| **The Open Agile Architecture™ Standard** | Architecting in an **agile** enterprise | Complements TOGAF where delivery is agile at scale |
+| **The IT4IT™ Standard** | Reference architecture for **managing the business of IT** (the IT value chain) | Operating model for the IT function the architecture serves |
+| **The DPBoK™ Standard** | **Digital Practitioner Body of Knowledge** | Digital practice foundations, individual-practitioner oriented |
+| **The Risk Taxonomy (O-RT) Standard** | A standard **taxonomy for risk** | Gives precise vocabulary to TOGAF's risk technique |
+| **The Risk Analysis (O-RA) Standard** | A standard **method for risk analysis** | Deepens TOGAF's risk assessment where rigour is required |
+
+> **Note the version:** the current specification is **ArchiMate 4**. Material referring to ArchiMate 3.x is describing an earlier version.
+> **Note the pairing:** **O-RT** supplies the *taxonomy* (what the terms mean) and **O-RA** the *analysis method* — they are companions, and the pair is easy to confuse.
+
 ---
 
 ## 3. Where Integration Decisions Are Made

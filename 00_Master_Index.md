@@ -226,6 +226,53 @@ ARCHITECTURE MATURITY:
 
 ---
 
+## Coverage Map — This Guide vs the Official TOGAF Documentation
+
+**What the exams test:** OGEA-101 and OGEA-102 are based on the **Fundamental Content**. The Extended Guidance (TOGAF Series Guides) is supporting material — valuable for practice, but not the exam syllabus. This guide covers the Fundamental Content completely.
+
+### Fundamental Content — exam scope, fully covered
+
+| Official document | Covered by |
+|-------------------|-----------|
+| **Introduction and Core Concepts** | [01](01_TOGAF_Overview.md) · [03](03_Architecture_Content_Framework.md) · [04](04_Enterprise_Continuum.md) · [05](05_Architecture_Repository.md) |
+| **Architecture Development Method (ADM)** | [02](02_ADM_Cycle_Overview.md) · [06](06_Preliminary_Phase.md)–[16](16_Requirements_Management.md) (all phases) |
+| **ADM Techniques** | [17](17_Stakeholder_Management.md) · [19](19_Architecture_Principles.md) · [24](24_Gap_Analysis_ADD.md) · [29](29_Capability_Based_Planning.md) · [30](30_Risk_Management.md) · [31](31_Business_Scenarios_Readiness.md) · [34](34_Patterns_Interoperability.md) |
+| **Applying the ADM** | [23](23_ADM_Iteration_Partitioning.md) · [32](32_Security_Architecture.md) · [33](33_TOGAF_With_Other_Frameworks.md) |
+| **Architecture Content** | [03](03_Architecture_Content_Framework.md) · [05](05_Architecture_Repository.md) · [18](18_Views_Viewpoints.md) · [20](20_Building_Blocks.md) |
+| **Enterprise Architecture Capability and Governance** | [14](14_Phase_G_Implementation_Governance.md) · [22](22_Architecture_Maturity.md) · [25](25_Architecture_Governance.md) · [27](27_Architecture_Capability.md) |
+
+### Extended Guidance (Series Guides) — covered here
+
+| Series Guide | Covered by |
+|--------------|-----------|
+| Business Scenarios | [31](31_Business_Scenarios_Readiness.md) |
+| Business Capabilities · Business Capability Planning | [29](29_Capability_Based_Planning.md) · [08](08_Phase_B_Business_Architecture.md) |
+| Value Streams · Organization Mapping | [08](08_Phase_B_Business_Architecture.md) |
+| Architecture Maturity Models | [22](22_Architecture_Maturity.md) |
+| Architecture Roles and Skills *(supersedes Architecture Skills Framework)* | [27](27_Architecture_Capability.md) |
+| Integrating Risk and Security within a TOGAF EA | [30](30_Risk_Management.md) · [32](32_Security_Architecture.md) |
+| Enabling Enterprise Agility · Applying the ADM using Agile Sprints | [33](33_TOGAF_With_Other_Frameworks.md) · [23](23_ADM_Iteration_Partitioning.md) |
+| An Approach to Selecting Building Blocks | [20](20_Building_Blocks.md) |
+| The Leader's Guide to Establishing and Evolving an EA Capability | [06](06_Preliminary_Phase.md) · [27](27_Architecture_Capability.md) |
+| Related Standards (ArchiMate 4, IT4IT, DPBoK, Open Agile Architecture, O-RA, O-RT) | [33](33_TOGAF_With_Other_Frameworks.md) — named and positioned |
+
+### Extended Guidance — deliberately NOT covered
+
+These are **outside the exam syllabus**. They are practitioner depth, not Foundation or Practitioner exam content. Listed so you know the omission is a decision, not an oversight.
+
+| Area | Series Guides not covered here |
+|------|-------------------------------|
+| **General how-to** | A Practitioners' Approach to Developing EA · Using the TOGAF Standard in the Digital Enterprise · Digital Technology Adoption |
+| **Business Architecture** | Business Models · Information Mapping |
+| **Data/Information Architecture** | Business Intelligence & Analytics · Customer Master Data Management · Metadata Management |
+| **Sustainability** | Environmentally Sustainable Information Systems |
+| **Reference Models & Method** | Architecture Project Management · **DBRM** · **GRM** · **MSA** *(the three current reference models — named and positioned in [21](21_Reference_Models.md))* |
+| **Summary** | The TOGAF Pocket Guide |
+
+> **Reference models — status change:** the **TRM and III-RM are not in the current Library's Reference Models & Method section**, and are not Fundamental Content. The current reference models are **DBRM, GRM, and MSA**. TRM/III-RM remain heavily examined by third-party question banks and are still covered in full in [21](21_Reference_Models.md) — but they are not a safe answer to "what is in the TOGAF 10 Standard?".
+
+---
+
 ## Corrections — Where Common Study Material Diverges from the Standard
 
 These points appear differently in much third-party TOGAF material (and in earlier revisions of this guide). Each is flagged inline in the relevant topic file. **Answer with the "Open Group Standard" column.**
@@ -246,6 +293,9 @@ These points appear differently in much third-party TOGAF material (and in earli
 | 2 | III-RM placement on the Continuum | Foundation Architecture, "sits on top of the TRM" | **Common Systems Architecture**; a *subset of the TRM in overall scope that expands certain parts* | [21](21_Reference_Models.md) |
 | 3 | ACMM maturity level names | 0 None, 1 Initial, 2 Defined, 3 Managed, 4 Measured, 5 Optimising | **0 None, 1 Initial, 2 Under Development, 3 Defined, 4 Managed, 5 Measured** (both are six levels, 0–5) | [22](22_Architecture_Maturity.md) |
 | 4 | "PPTCG" capability dimensions | Presented as official TOGAF terminology | A **teaching mnemonic**; the Standard describes the capability via the Architecture Capability Framework components | [27](27_Architecture_Capability.md) |
+| 5 | **Architecture Skills Framework** | Presented as current guidance | **[Superseded]** in the TOGAF Library — succeeded by the Series Guide **"Architecture Roles and Skills"**. The 7 categories × 4 proficiency levels are still examined, but cite the successor as current | [27](27_Architecture_Capability.md) |
+| 6 | **Reference models in TOGAF 10** | TRM and III-RM presented as current TOGAF reference models | Neither appears in the current Library's *Reference Models & Method* section; the published reference models are **DBRM, GRM, MSA**. TRM/III-RM are still exam-relevant but are **not** Fundamental Content | [21](21_Reference_Models.md) |
+| 7 | **ArchiMate version** | ArchiMate 3.x | The current specification is **ArchiMate 4** | [33](33_TOGAF_With_Other_Frameworks.md) |
 
 **Also worth knowing:** gap-analysis category sets such as "REAP" or six-way new/retire/retain/replace/migrate/enhance schemes are training elaborations. The Standard's technique is the **gap matrix** — baseline as rows, target as columns, plus a **"New" row** and an **"Eliminated" column**. See [24](24_Gap_Analysis_ADD.md).
 
@@ -286,7 +336,8 @@ The Standard says **six classes of architectural information**, but which six ap
 | **Building Blocks** | https://pubs.opengroup.org/togaf-standard/arch-content/chap31.html |
 | **Reference Models (TRM/III-RM)** | https://pubs.opengroup.org/togaf-standard/arch-content/chap32.html |
 | **Architecture Capability** | https://pubs.opengroup.org/togaf-standard/adm-practitioners/chap01.html |
-| **TOGAF Skills Framework** | https://www.opengroup.org/togaf/togaf-skills-framework |
+| **Architecture Roles and Skills** *(current — supersedes Skills Framework)* | https://pubs.opengroup.org/togaf-standard/ |
+| **Architecture Skills Framework** *(superseded)* | https://www.opengroup.org/togaf/togaf-skills-framework |
 | **Certification (Foundation)** | https://www.opengroup.org/togaf/togaf-certification-for-people/togaf-10-foundation-certification |
 | **Certification (Practitioner)** | https://www.opengroup.org/togaf/togaf-certification-for-people/togaf-10-practitioner-certification |
 

@@ -463,7 +463,11 @@ ARCHITECTURE CAPABILITY ROADMAP — 4-YEAR EXAMPLE
 
 ## 8. The Open Group Architecture Skills Framework
 
-The Open Group publishes the **TOGAF Skills Framework** which defines the skills and competencies required for architecture roles. It covers seven skill categories:
+> **⚠ STATUS CHANGE — the Architecture Skills Framework is SUPERSEDED.**
+> In the current TOGAF Library, *Architecture Skills Framework* is listed as **[Superseded]**. Its successor is the TOGAF® Series Guide **"Architecture Roles and Skills"**, which sits alongside *Architecture Project Management* and *Architecture Maturity Models* under **Reference Models & Method**.
+> **What this means for you:** the seven categories and four proficiency levels below remain useful and are still widely examined, but if a question or an interviewer asks for the *current* Open Group guidance on architect competency, the answer is **Architecture Roles and Skills**. Cite the superseded guide only as the historical source.
+
+The Open Group's **Architecture Skills Framework** defines the skills and competencies required for architecture roles. It covers seven skill categories:
 
 ```
 TOGAF SKILLS FRAMEWORK — SEVEN CATEGORIES

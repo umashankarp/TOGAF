@@ -6,9 +6,36 @@
 
 ---
 
+## 0. ⚠ Status of Reference Models in TOGAF 10 — Read This First
+
+**The TRM and III-RM are no longer part of the TOGAF Standard's Fundamental Content, and they do not appear in the current TOGAF Library's "Reference Models & Method" section at all.**
+
+The 10th Edition Fundamental Content is six documents — *Introduction and Core Concepts · ADM · ADM Techniques · Applying the ADM · Architecture Content · Enterprise Architecture Capability and Governance*. Reference models are not among them.
+
+The reference models published in the current Library under **Reference Models & Method** are:
+
+| Current TOGAF reference model | Focus |
+|-------------------------------|-------|
+| **Digital Business Reference Model (DBRM)** | Reference model for the digital enterprise |
+| **Government Reference Model (GRM)** | Public-sector reference model |
+| **Microservices Architecture (MSA)** | Reference architecture for microservices-based systems |
+
+Also under that section: *An Approach to Selecting Building Blocks · Architecture Maturity Models · Architecture Project Management · Architecture Roles and Skills · Architecture Skills Framework [Superseded]*.
+
+**What this means for your exam:**
+
+| | Guidance |
+|---|---|
+| **TRM / III-RM** | Still widely examined because they remain long-standing syllabus material and appear across third-party question banks. **Learn them** — sections 1–11 below. But do **not** answer that they are part of the TOGAF 10 core Standard. |
+| **"What is in the Standard?"** | Reference models are **not** a safe answer for TOGAF 10 |
+| **DBRM / GRM / MSA** | Know that they **exist and what each is for** — they are the current published reference models |
+| **Continuum placement** | TRM → **Foundation Architecture**; III-RM → **Common Systems Architecture** (see §4) |
+
+---
+
 ## 1. Definition and Purpose of TOGAF Reference Models
 
-TOGAF provides two **Foundation Architecture** reference models — the most generic, universally applicable architecture patterns, valid for any enterprise in any industry. They represent the leftmost end of the **Enterprise Continuum** (most generic, most reusable).
+TOGAF has historically provided two **Foundation-level** reference models — the most generic, universally applicable architecture patterns, valid for any enterprise in any industry. They represent the leftmost end of the **Enterprise Continuum** (most generic, most reusable).
 
 A **Reference Model** in TOGAF is a standardised collection of pre-built Architecture Building Blocks (ABBs) that provides a starting point for developing enterprise architectures, eliminating the need to design common capability structures from scratch.
 
