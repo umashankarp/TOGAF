@@ -1,0 +1,298 @@
+{
+  "id": "practitioner",
+  "title": "Practitioner mock 1",
+  "description": "Eight scenarios with gradient scoring. This paper gives five options per question (5, 3, 1, 0, 0); the real exam gives four (5, 3, 1, 0).",
+  "scoring": "gradient",
+  "durationMinutes": 90,
+  "passPercent": 60,
+  "questions": [
+    {
+      "id": "p1",
+      "section": "Architecture Vision and Scope",
+      "scenario": "A large telecommunications company is launching a new digital transformation initiative. The CTO has appointed you as the Enterprise Architect. The transformation will affect the Customer Experience division (3,000 staff), the Network Operations division (5,000 staff), and the IT organisation (800 staff). The company is regulated by Ofcom. The CIO is concerned that the architecture scope is too broad and the programme will not deliver value within the next 12 months.",
+      "prompt": "You are beginning Phase A (Architecture Vision) of the ADM. Which of the following actions MOST appropriately addresses the CIO's concern while complying with TOGAF?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Restrict the scope of the Architecture Vision to the Customer Experience division only, excluding Network Operations and IT from the architecture"
+        },
+        {
+          "key": "B",
+          "text": "Define the Architecture Vision with enterprise-wide scope but produce a phased Architecture Roadmap in Phase E that delivers an initial Transition Architecture within 12 months, addressing Customer Experience priorities first"
+        },
+        {
+          "key": "C",
+          "text": "Produce two separate Architecture Visions — one for the Customer Experience division and one for Network Operations — to make each manageable"
+        },
+        {
+          "key": "D",
+          "text": "Complete the Architecture Vision at a high level for all divisions, then request a 24-month extension from the CIO to complete the remaining phases"
+        },
+        {
+          "key": "E",
+          "text": "Defer the Architecture Vision and proceed directly to Phase B (Business Architecture) to begin capturing detailed requirements from the Customer Experience division"
+        }
+      ],
+      "explanation": "TOGAF requires the Architecture Vision (Phase A) to establish the full scope and context of the architecture programme. Restricting scope prematurely (Option A) risks creating an incomplete, inconsistent architecture. Two separate Visions (Option C) would require separate governance and risk inconsistency. Deferring the Vision (Option E) skips a required ADM phase. Option D delays value delivery. Option B correctly maintains full architectural scope while using the Architecture Roadmap and Transition Architectures (Phase E) to deliver value incrementally — this is the TOGAF-recommended approach to managing scope and pace.",
+      "scores": {
+        "A": 1,
+        "B": 5,
+        "C": 0,
+        "D": 3,
+        "E": 0
+      }
+    },
+    {
+      "id": "p2",
+      "section": "Architecture Principles Application",
+      "scenario": "A financial services organisation has defined twelve Architecture Principles, including: \"AP-01: Technology Independence — Applications shall be designed to operate with any technology platform.\" A project team proposes building a new customer analytics platform that uses Google BigQuery as the only data processing engine, with no ability to migrate to any other platform. The project team argues this is justified because BigQuery offers unique capabilities not available elsewhere, and it will reduce time-to-market by 6 months.",
+      "prompt": "As Enterprise Architect reviewing this proposal, which approach MOST appropriately applies TOGAF Architecture Governance?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Approve the project as presented because business benefits (6-month reduction) outweigh the Architecture Principle violation"
+        },
+        {
+          "key": "B",
+          "text": "Reject the project entirely and require the team to redesign using a technology-agnostic approach, regardless of the time-to-market impact"
+        },
+        {
+          "key": "C",
+          "text": "Advise the team to redefine the Architecture Principle before approving the project, since the principle no longer applies in a cloud-native context"
+        },
+        {
+          "key": "D",
+          "text": "Request a formal Dispensation from the Architecture Board, with a documented risk assessment of the vendor lock-in, a migration plan for future portability, and a time-limited approval that requires the team to monitor for alternative solutions"
+        },
+        {
+          "key": "E",
+          "text": "Approve the project with a condition that the team investigates BigQuery alternatives and reports back in 12 months, without formal Architecture Board involvement"
+        }
+      ],
+      "explanation": "This is a classic Dispensation scenario. Option A approves without governance. Option B is too rigid — rejecting based solely on principle without considering business context. Option C changes the principle for one project's convenience, which is not how Architecture Principle changes work. Option E is informal governance (not compliant with TOGAF governance). Option D correctly follows the TOGAF Dispensation process: formal Architecture Board involvement, documented risk assessment, conditions (migration plan), and time-limitation. The Architecture Board has the authority to approve deviations; no individual architect or project team can approve their own violation.",
+      "scores": {
+        "A": 0,
+        "B": 3,
+        "C": 0,
+        "D": 5,
+        "E": 1
+      }
+    },
+    {
+      "id": "p3",
+      "section": "Gap Analysis and Architecture Roadmap",
+      "scenario": "A government department is completing Phase D (Technology Architecture) of the ADM. The Gap Analysis across all four domains has identified: 12 NEW components (applications and infrastructure), 8 RETIRE components, 5 MIGRATE components, and 3 REPLACE components. The programme sponsor wants to implement all changes simultaneously in a single \"big bang\" release. The Chief Architect has concerns about risk.",
+      "prompt": "Which approach to translating the Gap Analysis into an Architecture Roadmap MOST appropriately applies TOGAF guidance?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Accept the sponsor's preference for a single implementation, as it is the fastest path to the Target Architecture"
+        },
+        {
+          "key": "B",
+          "text": "Group all 28 gaps into a single Work Package and implement them simultaneously to achieve the Target Architecture in the shortest possible time"
+        },
+        {
+          "key": "C",
+          "text": "Sequence the Work Packages across multiple Transition Architectures, prioritised by business value and dependency, managing risk by implementing changes incrementally"
+        },
+        {
+          "key": "D",
+          "text": "Prioritise the RETIRE components first in all cases, as decommissioning legacy systems reduces cost and risk before new systems are introduced"
+        },
+        {
+          "key": "E",
+          "text": "Implement only the NEW components (12) in the first Transition Architecture, then address RETIRE, MIGRATE, and REPLACE in later Transition Architectures to simplify the first release"
+        }
+      ],
+      "explanation": "Phase E (Opportunities and Solutions) produces the Architecture Roadmap by sequencing Work Packages across Transition Architectures. TOGAF recommends incremental delivery through Transition Architectures (Option C) rather than \"big bang\" implementation (Options A, B). Option D incorrectly assumes RETIRE must always come first — sequencing must be driven by dependency analysis (you can't retire a system that a new replacement depends on for data migration). Option E incorrectly applies a mechanical sequencing rule (NEW first) — TOGAF requires sequencing based on business value, dependency, and risk, not component type. Option C correctly applies the TOGAF Phase E/F approach.",
+      "scores": {
+        "A": 0,
+        "B": 0,
+        "C": 5,
+        "D": 1,
+        "E": 3
+      }
+    },
+    {
+      "id": "p4",
+      "section": "Architecture Partitioning",
+      "scenario": "A global retail company has 18 enterprise architects and must develop architectures for 5 business domains simultaneously: Customer, Marketing, Supply Chain, Finance, and Digital Commerce. Each domain has different technology environments, different business stakeholders, and different delivery timelines. The Chief Architect is designing the Architecture Partitioning strategy.",
+      "prompt": "Which partitioning approach MOST appropriately applies TOGAF architecture partitioning concepts?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Create a single enterprise architecture team of 18 architects to develop the full architecture collectively, ensuring maximum consistency"
+        },
+        {
+          "key": "B",
+          "text": "Establish a Strategic Architecture for the enterprise, then create independent Segment Architectures for each domain (Customer, Marketing, Supply Chain, Finance, Digital Commerce), each with its own team, governed by shared Architecture Principles and integration standards"
+        },
+        {
+          "key": "C",
+          "text": "Assign each domain to an individual architect, giving each complete autonomy to develop their domain architecture independently without a strategic overview"
+        },
+        {
+          "key": "D",
+          "text": "Develop the Customer and Digital Commerce domains first (highest business value), then sequentially develop the remaining domains, each waiting for the previous to complete"
+        },
+        {
+          "key": "E",
+          "text": "Create separate Architecture Boards for each domain, each with independent authority to approve Architecture Principles and technology standards for their domain"
+        }
+      ],
+      "explanation": "TOGAF architecture partitioning (Option B) requires a Strategic Architecture that sets the context for all partitions, with Segment Architectures for each domain. Partitions have their own teams (distributed governance) but are governed by SHARED principles and integration standards — they are NOT independent silos (Option C). Single-team (Option A) creates a governance bottleneck at scale. Sequential development (Option D) is inefficient for parallel domains. Option E creates conflicting standards (each domain inventing its own Principles and SIB), which defeats the purpose of enterprise architecture governance.",
+      "scores": {
+        "A": 3,
+        "B": 5,
+        "C": 0,
+        "D": 1,
+        "E": 0
+      }
+    },
+    {
+      "id": "p5",
+      "section": "Stakeholder Management",
+      "scenario": "You are the Enterprise Architect for a national public sector organisation. A new Enterprise Content Management (ECM) platform is being proposed. Stakeholders include: (1) The CIO — sponsor, wants cost reduction; (2) Legal department — concerned about document retention compliance; (3) HR department — concerned about employee privacy and data access; (4) IT Operations — concerned about technical complexity and maintenance; (5) Front-line staff (3,000 users) — concerned about ease of use and training.",
+      "prompt": "Applying TOGAF Stakeholder Management in Phase A, which action MOST appropriately addresses the diversity of stakeholder concerns?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Prioritise only the CIO's concerns (as sponsor) and create a single Architecture View that addresses cost reduction for all stakeholders"
+        },
+        {
+          "key": "B",
+          "text": "Conduct a stakeholder analysis and create one comprehensive Architecture View that covers all stakeholder concerns in a single document"
+        },
+        {
+          "key": "C",
+          "text": "Meet with each stakeholder group individually, capture their concerns, then create appropriate Architecture Views (e.g., Compliance View for Legal, Data Privacy View for HR, Operations View for IT Operations, User Experience View for front-line staff) that address each group's specific concerns — see below"
+        },
+        {
+          "key": "D",
+          "text": "Address only IT stakeholder concerns (CIO, IT Operations) in the Architecture View, since they are the primary architecture consumers"
+        },
+        {
+          "key": "E",
+          "text": "Defer stakeholder management to Phase B, where detailed requirements will be captured from each group"
+        }
+      ],
+      "explanation": "",
+      "scores": {
+        "A": 0,
+        "B": 3,
+        "C": 5,
+        "D": 0,
+        "E": 1
+      }
+    },
+    {
+      "id": "p6",
+      "section": "Building Blocks and SIB",
+      "scenario": "A healthcare organisation is developing the Application Architecture (Phase C) for a new clinical decision support system. The Enterprise Architect has defined an Architecture Building Block (ABB): \"Clinical Decision Engine — a capability to evaluate patient data against clinical guidelines and generate evidence-based recommendations.\" The project team wants to fulfil this ABB using an AI platform that is NOT currently in the organisation's Standards Information Base (SIB).",
+      "prompt": "Which of the following actions MOST appropriately handles this situation according to TOGAF?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Reject the AI platform and require the project team to identify an alternative from the current SIB, regardless of clinical capability fit"
+        },
+        {
+          "key": "B",
+          "text": "Approve the AI platform immediately, as clinical capability requirements override technology standards"
+        },
+        {
+          "key": "C",
+          "text": "Update the SIB to include the AI platform before Phase C completes, without Architecture Board review"
+        },
+        {
+          "key": "D",
+          "text": "Accept the ABB definition as correct, but require the project team to either identify an SIB-approved alternative or submit a formal Dispensation request to the Architecture Board, including risk assessment and a migration plan if the AI platform is approved"
+        },
+        {
+          "key": "E",
+          "text": "Defer the SBB selection to Phase E, where Opportunities and Solutions will identify the appropriate technology"
+        }
+      ],
+      "explanation": "The ABB (Clinical Decision Engine) correctly specifies the required capability. The SBB selection (which specific AI platform) should normally be from the SIB. Option D correctly navigates this: the ABB is sound; the SBB must either come from the SIB or go through formal governance (Dispensation). Note that Option E is partially correct — Phase E is where ABB→SBB mapping is confirmed — but the issue here is SIB compliance, which requires Architecture Board governance, not just phase deferral. Option A is too rigid (SIB should evolve based on capability needs). Option B bypasses governance. Option C updates SIB without Architecture Board approval, which is not compliant with TOGAF governance.",
+      "scores": {
+        "A": 1,
+        "B": 0,
+        "C": 0,
+        "D": 5,
+        "E": 3
+      }
+    },
+    {
+      "id": "p7",
+      "section": "Architecture Compliance and Phase G",
+      "scenario": "You are conducting an Architecture Compliance Review in Phase G for a major cloud migration project. The project team has submitted their self-assessment Architecture Compliance Report. The review reveals: (1) The application is fully compliant with the approved data architecture; (2) The application uses AWS services not listed in the SIB (2 services); (3) The application integrates with a third-party system using a non-standard API protocol that was not in the approved Architecture Definition Document (ADD); (4) The application's security implementation has not been assessed against the approved security standards.",
+      "prompt": "Based on your findings, which compliance rating and action MOST appropriately applies TOGAF Implementation Governance?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rate the project as Fully Compliant because the data architecture compliance is the most critical element"
+        },
+        {
+          "key": "B",
+          "text": "Rate the project as Non-Compliant and halt the project until all four findings are resolved"
+        },
+        {
+          "key": "C",
+          "text": "Rate the project as Partially Compliant, issue a remediation plan for items (2) and (3), require the security assessment be completed before go-live, and escalate item (3) to the Architecture Board as it represents an unapproved integration"
+        },
+        {
+          "key": "D",
+          "text": "Rate the project as Partially Compliant; require a Dispensation request for the two unapproved AWS services (item 2); require the non-standard API integration (item 3) to be assessed as an Architecture Change Request (as it changes the approved ADD); and mandate security assessment completion (item 4) before go-live"
+        },
+        {
+          "key": "E",
+          "text": "Rate the project as Partially Compliant and advise the project team to update the ADD themselves to include the non-standard API protocol, resolving the compliance issue"
+        }
+      ],
+      "explanation": "This scenario tests understanding of compliance status levels and the difference between Dispensation and Architecture Change Request. Option D correctly identifies: items 2 (AWS services not in SIB) → Dispensation required; item 3 (non-standard API not in ADD) → Architecture Change Request required (it changes the approved architecture, not just a project deviation); item 4 (security assessment missing) → must be completed before go-live. Option C is close but incorrectly classifies item 3 as a remediation plan rather than an Architecture Change Request. Option E allows the project team to update the ADD without Architecture Board approval — not compliant. Option B is too extreme. Option A ignores three non-compliant items.",
+      "scores": {
+        "A": 0,
+        "B": 1,
+        "C": 3,
+        "D": 5,
+        "E": 0
+      }
+    },
+    {
+      "id": "p8",
+      "section": "ADM Iteration and Change Management",
+      "scenario": "A telecommunications company completed its Enterprise Architecture programme 18 months ago, delivering the Target Architecture and implementing the first two Transition Architectures. The company is now in Phase H (Architecture Change Management). Three significant changes have been proposed: (1) A new government regulation requires major changes to data retention practices — affects Data Architecture; (2) The company has acquired a smaller competitor with an incompatible technology stack — affects Technology Architecture significantly; (3) A new mobile app feature is required — minimal architecture impact.",
+      "prompt": "Which approach to managing these changes MOST appropriately applies TOGAF Phase H guidance?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Treat all three changes as equally significant and initiate a full new ADM cycle for all three simultaneously"
+        },
+        {
+          "key": "B",
+          "text": "Reject all three changes until the next scheduled annual architecture review"
+        },
+        {
+          "key": "C",
+          "text": "Assess each change independently: (1) regulation change → initiate new ADM cycle for Data Architecture (significant impact); (2) acquisition → initiate new ADM cycle addressing Technology and potentially all domains (significant impact); (3) mobile app feature → process as a minor architecture change within current cycle"
+        },
+        {
+          "key": "D",
+          "text": "Assign all three changes to the project teams to manage independently, without Architecture Board involvement"
+        },
+        {
+          "key": "E",
+          "text": "Process all three as minor changes within the current architecture cycle, updating the ADD accordingly without new ADM cycles"
+        }
+      ],
+      "explanation": "Phase H requires architects to distinguish between changes that require a new ADM cycle and those that can be addressed within the current cycle. The TOGAF criteria: significant impact on the Architecture Vision → new ADM cycle; minor change → update within current cycle. Option C correctly applies this: regulatory change (significant Data Architecture impact → new cycle); acquisition (significant cross-domain impact → new cycle); mobile feature (minimal impact → current cycle update). Option A over-governs by treating all three equally significant. Option B defers necessary governance. Option D removes Architecture Board governance. Option E under-governs by treating all as minor — the acquisition and regulatory change are significant enough to require new ADM cycles.",
+      "scores": {
+        "A": 1,
+        "B": 0,
+        "C": 5,
+        "D": 3,
+        "E": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f3f6f5" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0e151a" media="(prefers-color-scheme: dark)" />
+    <meta name="description" content="Study guide, flashcards and timed mock exams for TOGAF 10 Foundation and Practitioner." />
+    <title>TOGAF 10 Study</title>
+    <script>
+      // Apply the saved theme before first paint to avoid a light/dark flash.
+      try {
+        var t = JSON.parse(localStorage.getItem('togaf-study:theme'))
+        if (t === 'dark' || (t === null && matchMedia('(prefers-color-scheme: dark)').matches))
+          document.documentElement.classList.add('dark')
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

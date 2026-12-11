@@ -1,0 +1,270 @@
+{
+  "id": "warmup",
+  "title": "Warm-up paper",
+  "description": "Ten Foundation-style questions to get used to the format before a full paper.",
+  "scoring": "standard",
+  "durationMinutes": 15,
+  "passPercent": 70,
+  "questions": [
+    {
+      "id": "w1",
+      "section": "ADM purpose",
+      "prompt": "Which of the following best describes the primary purpose of the TOGAF ADM?",
+      "options": [
+        {
+          "key": "A",
+          "text": "To define enterprise IT security policy"
+        },
+        {
+          "key": "B",
+          "text": "To provide a repeatable process for developing and managing enterprise architecture"
+        },
+        {
+          "key": "C",
+          "text": "To document software design patterns"
+        },
+        {
+          "key": "D",
+          "text": "To manage day-to-day IT operations"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The ADM is the method — an iterative, repeatable process for developing and managing the lifecycle of an enterprise architecture. It is not a security policy, a design-pattern catalogue, or an operations process.",
+      "topic": "02_ADM_Cycle_Overview"
+    },
+    {
+      "id": "w2",
+      "section": "Phase A outputs",
+      "prompt": "In which ADM phase is the Architecture Vision created?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phase A"
+        },
+        {
+          "key": "B",
+          "text": "Phase B"
+        },
+        {
+          "key": "C",
+          "text": "Phase C"
+        },
+        {
+          "key": "D",
+          "text": "Preliminary Phase"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The Architecture Vision deliverable is created in Phase A. The Preliminary Phase precedes it and establishes the *capability*, not the vision.",
+      "topic": "07_Phase_A_Architecture_Vision"
+    },
+    {
+      "id": "w3",
+      "section": "Requirements Management",
+      "prompt": "What is the main purpose of Requirements Management in the ADM?",
+      "options": [
+        {
+          "key": "A",
+          "text": "To approve budgets for architecture projects"
+        },
+        {
+          "key": "B",
+          "text": "To ensure requirements are identified, stored, and fed into and out of relevant ADM phases"
+        },
+        {
+          "key": "C",
+          "text": "To replace the need for stakeholder engagement"
+        },
+        {
+          "key": "D",
+          "text": "To define the technology architecture"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Requirements Management is the continuous central process — it does not *execute* a phase, it feeds requirements into and out of every phase. It never replaces stakeholder engagement and does not own budgets.",
+      "topic": "16_Requirements_Management"
+    },
+    {
+      "id": "w4",
+      "section": "Enterprise Continuum",
+      "prompt": "The Enterprise Continuum is best described as:",
+      "options": [
+        {
+          "key": "A",
+          "text": "A governance board that approves architectures"
+        },
+        {
+          "key": "B",
+          "text": "A view of the Architecture Repository showing the evolution from generic to organization-specific solutions"
+        },
+        {
+          "key": "C",
+          "text": "A single diagram showing the current IT landscape"
+        },
+        {
+          "key": "D",
+          "text": "A migration planning technique"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The Enterprise Continuum is a classification model / view of the Repository, spanning Foundation → Common Systems → Industry → Organization-Specific. It is not a body, a diagram, or a technique.",
+      "topic": "04_Enterprise_Continuum"
+    },
+    {
+      "id": "w5",
+      "section": "Content Metamodel artifact types",
+      "prompt": "Which artifact type in the Content Metamodel shows a structural mapping, such as an actor's role in a process?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Catalog"
+        },
+        {
+          "key": "B",
+          "text": "Matrix"
+        },
+        {
+          "key": "C",
+          "text": "Diagram"
+        },
+        {
+          "key": "D",
+          "text": "Building block"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A Matrix shows relationships *between* model entities (e.g. Actor/Role matrix). A Catalog is a *list* of one entity type; a Diagram is a *picture*; a Building Block is not an artifact type at all.",
+      "topic": "03_Architecture_Content_Framework"
+    },
+    {
+      "id": "w6",
+      "section": "Phase E outputs",
+      "prompt": "What is the primary output of Phase E (Opportunities & Solutions)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Architecture Vision"
+        },
+        {
+          "key": "B",
+          "text": "Consolidated set of gap resolutions grouped into work packages/transition architectures"
+        },
+        {
+          "key": "C",
+          "text": "Detailed technology roadmap"
+        },
+        {
+          "key": "D",
+          "text": "Business case for governance"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Phase E consolidates the gap results from B/C/D into work packages and Transition Architectures. The Architecture Vision is Phase A; the detailed migration/implementation plan is Phase F.",
+      "topic": "12_Phase_E_Opportunities_Solutions"
+    },
+    {
+      "id": "w7",
+      "section": "Architecture Governance",
+      "prompt": "Who typically has final authority to approve an architecture at completion of a phase?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The lead architect alone"
+        },
+        {
+          "key": "B",
+          "text": "The Architecture Board"
+        },
+        {
+          "key": "C",
+          "text": "The project sponsor's direct manager"
+        },
+        {
+          "key": "D",
+          "text": "The enterprise CTO by default"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The Architecture Board holds approval authority for architectures and compliance decisions. Individual roles (lead architect, CTO, sponsor's manager) do not by default.",
+      "topic": "25_Architecture_Governance"
+    },
+    {
+      "id": "w8",
+      "section": "Four architecture domains",
+      "prompt": "Which of the following is NOT one of the four architecture domains in TOGAF?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Business Architecture"
+        },
+        {
+          "key": "B",
+          "text": "Data Architecture"
+        },
+        {
+          "key": "C",
+          "text": "Security Architecture"
+        },
+        {
+          "key": "D",
+          "text": "Technology Architecture"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The four domains are Business, Data, Application, Technology (BDAT). Security Architecture is a cross-cutting concern applied across all four — the single most common Foundation trap.",
+      "topic": "01_TOGAF_Overview"
+    },
+    {
+      "id": "w9",
+      "section": "Transition Architecture",
+      "prompt": "A Transition Architecture is best defined as:",
+      "options": [
+        {
+          "key": "A",
+          "text": "The final target architecture with no further change expected"
+        },
+        {
+          "key": "B",
+          "text": "An architecture describing the enterprise at an agreed point in time between Baseline and Target"
+        },
+        {
+          "key": "C",
+          "text": "A diagram used only in Phase A"
+        },
+        {
+          "key": "D",
+          "text": "A governance artifact used to reject non-compliant designs"
+        }
+      ],
+      "answer": "B",
+      "explanation": "A Transition Architecture describes the enterprise at an agreed, intermediate point in time between Baseline and Target — a deliverable state, not the final target and not a mere diagram.",
+      "topic": "12_Phase_E_Opportunities_Solutions"
+    },
+    {
+      "id": "w10",
+      "section": "Compliance / Phase G",
+      "prompt": "What is the main purpose of the Architecture Compliance review?",
+      "options": [
+        {
+          "key": "A",
+          "text": "To check that a project's architecture conforms to the agreed enterprise architecture"
+        },
+        {
+          "key": "B",
+          "text": "To approve project budgets"
+        },
+        {
+          "key": "C",
+          "text": "To select vendors for implementation"
+        },
+        {
+          "key": "D",
+          "text": "To create the Statement of Architecture Work"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Architecture Compliance Review verifies that an implementation project conforms to the agreed architecture. Budgets, vendor selection and the SoAW are all different activities.",
+      "topic": "14_Phase_G_Implementation_Governance"
+    }
+  ]
+}

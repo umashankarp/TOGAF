@@ -1,0 +1,1050 @@
+{
+  "id": "foundation-2",
+  "title": "Foundation mock 2 (real format)",
+  "description": "40 questions in 60 minutes, weighted like the real Part 1 paper: Concepts 8, ADM 14, ADM Techniques 6, Applying the ADM 4, Governance 3, Content 5. Every answer is explained.",
+  "scoring": "standard",
+  "durationMinutes": 60,
+  "passPercent": 60,
+  "questions": [
+    {
+      "id": "f2-1",
+      "section": "Concepts",
+      "prompt": "How does TOGAF use the term \"enterprise\"?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A single legal entity and nothing smaller or larger"
+        },
+        {
+          "key": "B",
+          "text": "Any collection of organizations that share a common set of goals"
+        },
+        {
+          "key": "C",
+          "text": "The IT department and the systems it runs"
+        },
+        {
+          "key": "D",
+          "text": "A portfolio of projects managed together"
+        }
+      ],
+      "answer": "B",
+      "explanation": "TOGAF defines an enterprise as any collection of organizations with common goals. It can be a whole corporation, a division, a government agency, or several organizations linked together. It is never limited to IT.",
+      "topic": "01_TOGAF_Overview"
+    },
+    {
+      "id": "f2-2",
+      "section": "Concepts",
+      "prompt": "The TOGAF Standard, 10th Edition, is organized into which two main parts?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The ADM and the Enterprise Continuum"
+        },
+        {
+          "key": "B",
+          "text": "The Technical Reference Model and the Integrated Information Infrastructure Reference Model"
+        },
+        {
+          "key": "C",
+          "text": "The TOGAF Fundamental Content and the TOGAF Series Guides"
+        },
+        {
+          "key": "D",
+          "text": "The Foundation syllabus and the Practitioner syllabus"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The 10th Edition splits the Standard into the Fundamental Content (six core documents) and the Series Guides (guidance for particular contexts). The TRM and III-RM were moved out of the core.",
+      "topic": "01_TOGAF_Overview"
+    },
+    {
+      "id": "f2-3",
+      "section": "Concepts",
+      "prompt": "Which two architecture domains together make up the Information Systems Architectures?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Data Architecture and Application Architecture"
+        },
+        {
+          "key": "B",
+          "text": "Business Architecture and Data Architecture"
+        },
+        {
+          "key": "C",
+          "text": "Application Architecture and Technology Architecture"
+        },
+        {
+          "key": "D",
+          "text": "Security Architecture and Technology Architecture"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Phase C develops the Information Systems Architectures, which are the Data Architecture and the Application Architecture. Business is Phase B and Technology is Phase D.",
+      "topic": "09_Phase_C_Data_Architecture"
+    },
+    {
+      "id": "f2-4",
+      "section": "Concepts",
+      "prompt": "Which statement best describes a deliverable in TOGAF?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Any diagram produced during an ADM phase"
+        },
+        {
+          "key": "B",
+          "text": "A reusable component of business, IT or architectural capability"
+        },
+        {
+          "key": "C",
+          "text": "A list of building blocks of one type"
+        },
+        {
+          "key": "D",
+          "text": "A work product that is contractually specified and in turn formally reviewed, agreed and signed off by stakeholders"
+        }
+      ],
+      "answer": "D",
+      "explanation": "A deliverable is contractually specified and formally reviewed, agreed and signed off. Diagrams and catalogs are artifacts, which are often contained in deliverables. A reusable component of capability is a building block.",
+      "topic": "03_Architecture_Content_Framework"
+    },
+    {
+      "id": "f2-5",
+      "section": "Concepts",
+      "prompt": "Artifacts are generally classified into which three types?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Principles, requirements and constraints"
+        },
+        {
+          "key": "B",
+          "text": "Catalogs, matrices and diagrams"
+        },
+        {
+          "key": "C",
+          "text": "Baseline, transition and target"
+        },
+        {
+          "key": "D",
+          "text": "Views, viewpoints and concerns"
+        }
+      ],
+      "answer": "B",
+      "explanation": "An artifact is an architectural work product that describes some aspect of the architecture. Artifacts are classified as catalogs (lists), matrices (relationships) and diagrams (pictures).",
+      "topic": "03_Architecture_Content_Framework"
+    },
+    {
+      "id": "f2-6",
+      "section": "Concepts",
+      "prompt": "In the Enterprise Continuum, what is the order of architectures from most generic to most specific?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Organization-Specific, Industry, Common Systems, Foundation"
+        },
+        {
+          "key": "B",
+          "text": "Strategic, Segment, Capability, Solution"
+        },
+        {
+          "key": "C",
+          "text": "Foundation, Common Systems, Industry, Organization-Specific"
+        },
+        {
+          "key": "D",
+          "text": "Foundation, Industry, Common Systems, Organization-Specific"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The Architecture Continuum runs from Foundation (most generic) through Common Systems and Industry to Organization-Specific (most specific). Strategic, Segment and Capability are Architecture Landscape levels, which is a different idea.",
+      "topic": "04_Enterprise_Continuum"
+    },
+    {
+      "id": "f2-7",
+      "section": "Concepts",
+      "prompt": "Which component of the Architecture Repository records governance activity across the enterprise, such as decisions, compliance assessments and dispensations?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Governance Log"
+        },
+        {
+          "key": "B",
+          "text": "Reference Library"
+        },
+        {
+          "key": "C",
+          "text": "Architecture Landscape"
+        },
+        {
+          "key": "D",
+          "text": "Architecture Metamodel"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The Governance Log provides a record of governance activity across the enterprise. The Reference Library holds guidelines, templates and patterns; the Architecture Landscape holds the architectures themselves.",
+      "topic": "05_Architecture_Repository"
+    },
+    {
+      "id": "f2-8",
+      "section": "Concepts",
+      "prompt": "Where in the Architecture Repository would you expect to find guidelines, templates, patterns and other reference material for building architectures?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Standards Information Base"
+        },
+        {
+          "key": "B",
+          "text": "Architecture Capability"
+        },
+        {
+          "key": "C",
+          "text": "Governance Log"
+        },
+        {
+          "key": "D",
+          "text": "Reference Library"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The Reference Library holds guidelines, templates, patterns and other forms of reference material that can be used to speed up creating new architectures. Standards the architecture must comply with are in the Standards Information Base.",
+      "topic": "05_Architecture_Repository"
+    },
+    {
+      "id": "f2-9",
+      "section": "Introduction to the ADM",
+      "prompt": "What is the main objective of the Preliminary Phase?",
+      "options": [
+        {
+          "key": "A",
+          "text": "To determine the architecture capability the organization wants and to establish it, including principles, governance and a tailored framework"
+        },
+        {
+          "key": "B",
+          "text": "To produce the Architecture Vision and obtain approval for the Statement of Architecture Work"
+        },
+        {
+          "key": "C",
+          "text": "To select products for the Target Architecture"
+        },
+        {
+          "key": "D",
+          "text": "To produce the Implementation and Migration Plan"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The Preliminary Phase prepares the organization to do architecture: it determines the desired capability, establishes the organizational model, defines principles, and tailors the framework and tools. The Vision and Statement of Architecture Work are Phase A.",
+      "topic": "06_Preliminary_Phase"
+    },
+    {
+      "id": "f2-10",
+      "section": "Introduction to the ADM",
+      "prompt": "Which document, issued by the sponsoring organization, triggers the start of an ADM cycle in Phase A?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Statement of Architecture Work"
+        },
+        {
+          "key": "B",
+          "text": "Request for Architecture Work"
+        },
+        {
+          "key": "C",
+          "text": "Architecture Contract"
+        },
+        {
+          "key": "D",
+          "text": "Change Request"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The Request for Architecture Work is sent from the sponsor to the architecture organization to trigger an ADM cycle. The Statement of Architecture Work is the architect's response, produced in Phase A.",
+      "topic": "07_Phase_A_Architecture_Vision"
+    },
+    {
+      "id": "f2-11",
+      "section": "Introduction to the ADM",
+      "prompt": "Which Phase A deliverable defines the scope and approach of the architecture project, and is signed off by the sponsor?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Architecture Definition Document"
+        },
+        {
+          "key": "B",
+          "text": "Architecture Requirements Specification"
+        },
+        {
+          "key": "C",
+          "text": "Statement of Architecture Work"
+        },
+        {
+          "key": "D",
+          "text": "Implementation and Migration Plan"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The Statement of Architecture Work defines the scope, approach, schedule and resources of the architecture project. It is the basis for agreement with the sponsor, and is itself one of the typical Architecture Contracts.",
+      "topic": "07_Phase_A_Architecture_Vision"
+    },
+    {
+      "id": "f2-12",
+      "section": "Introduction to the ADM",
+      "prompt": "What is the main objective of Phase B?",
+      "options": [
+        {
+          "key": "A",
+          "text": "To select vendors for business applications"
+        },
+        {
+          "key": "B",
+          "text": "To develop the Target Technology Architecture"
+        },
+        {
+          "key": "C",
+          "text": "To create the Request for Architecture Work"
+        },
+        {
+          "key": "D",
+          "text": "To develop the Target Business Architecture that describes how the enterprise needs to operate to achieve its goals, and to identify the gaps from the Baseline"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Phase B develops the Target Business Architecture, describing how the enterprise needs to operate to meet its goals and respond to its drivers, and identifies candidate Architecture Roadmap components from the gaps between Baseline and Target.",
+      "topic": "08_Phase_B_Business_Architecture"
+    },
+    {
+      "id": "f2-13",
+      "section": "Introduction to the ADM",
+      "prompt": "In which phase are the Target Data and Application Architectures developed?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phase B"
+        },
+        {
+          "key": "B",
+          "text": "Phase C"
+        },
+        {
+          "key": "C",
+          "text": "Phase D"
+        },
+        {
+          "key": "D",
+          "text": "Phase E"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Phase C, Information Systems Architectures, develops the Data and Application Architectures. The two may be developed in either order or together.",
+      "topic": "10_Phase_C_Application_Architecture"
+    },
+    {
+      "id": "f2-14",
+      "section": "Introduction to the ADM",
+      "prompt": "Which phase is the first to be directly concerned with how the Target Architecture will be implemented, generating the initial roadmap and Transition Architectures?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phase E"
+        },
+        {
+          "key": "B",
+          "text": "Phase D"
+        },
+        {
+          "key": "C",
+          "text": "Phase F"
+        },
+        {
+          "key": "D",
+          "text": "Phase G"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Phase E, Opportunities and Solutions, is the first phase concerned with implementation. It consolidates gaps, identifies work packages and Transition Architectures, and generates the initial complete Architecture Roadmap.",
+      "topic": "12_Phase_E_Opportunities_Solutions"
+    },
+    {
+      "id": "f2-15",
+      "section": "Introduction to the ADM",
+      "prompt": "What is the main output finalized in Phase F?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The Architecture Vision"
+        },
+        {
+          "key": "B",
+          "text": "The Implementation and Migration Plan"
+        },
+        {
+          "key": "C",
+          "text": "The Request for Architecture Work"
+        },
+        {
+          "key": "D",
+          "text": "The Architecture Principles"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Phase F, Migration Planning, finalizes the Architecture Roadmap and the Implementation and Migration Plan, aligned with the enterprise's approach to managing change.",
+      "topic": "13_Phase_F_Migration_Planning"
+    },
+    {
+      "id": "f2-16",
+      "section": "Introduction to the ADM",
+      "prompt": "In which phase are Architecture Contracts signed with implementation teams and Compliance Assessments carried out?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phase E"
+        },
+        {
+          "key": "B",
+          "text": "Phase F"
+        },
+        {
+          "key": "C",
+          "text": "Phase G"
+        },
+        {
+          "key": "D",
+          "text": "Phase H"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Phase G, Implementation Governance, ensures implementations conform to the Target Architecture. Its outputs include signed Architecture Contracts and Compliance Assessments.",
+      "topic": "14_Phase_G_Implementation_Governance"
+    },
+    {
+      "id": "f2-17",
+      "section": "Introduction to the ADM",
+      "prompt": "What is the purpose of Phase H?",
+      "options": [
+        {
+          "key": "A",
+          "text": "To build the solutions defined in the Implementation and Migration Plan"
+        },
+        {
+          "key": "B",
+          "text": "To define the architecture principles for the next cycle"
+        },
+        {
+          "key": "C",
+          "text": "To consolidate gaps from Phases B, C and D"
+        },
+        {
+          "key": "D",
+          "text": "To ensure the architecture lifecycle is maintained and that changes are managed in a cohesive, controlled way"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Phase H, Architecture Change Management, keeps the architecture responsive: it monitors technology and business change, assesses Change Requests and decides whether a new ADM cycle is needed.",
+      "topic": "15_Phase_H_Change_Management"
+    },
+    {
+      "id": "f2-18",
+      "section": "Introduction to the ADM",
+      "prompt": "Which statement about the Requirements Management process is correct?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It is performed once, at the end of Phase D"
+        },
+        {
+          "key": "B",
+          "text": "It replaces the need for stakeholder engagement in Phase A"
+        },
+        {
+          "key": "C",
+          "text": "It does not itself address or prioritize requirements; that is done within the relevant ADM phase"
+        },
+        {
+          "key": "D",
+          "text": "It is owned by the project management office rather than the architects"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Requirements Management is a continuous, central process that identifies and stores requirements and feeds them into and out of the phases. The Standard notes that the process itself does not dispose of, address or prioritize requirements: that happens within the relevant phase.",
+      "topic": "16_Requirements_Management"
+    },
+    {
+      "id": "f2-19",
+      "section": "Introduction to the ADM",
+      "prompt": "Which deliverable provides a set of quantitative statements that outline what an implementation project must do to comply with the architecture?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Architecture Requirements Specification"
+        },
+        {
+          "key": "B",
+          "text": "Architecture Definition Document"
+        },
+        {
+          "key": "C",
+          "text": "Architecture Vision"
+        },
+        {
+          "key": "D",
+          "text": "Communications Plan"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The Architecture Requirements Specification holds the measurable criteria that implementations must meet. The Architecture Definition Document is its companion: it describes the architecture itself, qualitatively.",
+      "topic": "24_Gap_Analysis_ADD"
+    },
+    {
+      "id": "f2-20",
+      "section": "Introduction to the ADM",
+      "prompt": "In Phase H, a change that needs a new cycle of the ADM to address it is classed as which type of change?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Simplification change"
+        },
+        {
+          "key": "B",
+          "text": "Re-architecting change"
+        },
+        {
+          "key": "C",
+          "text": "Incremental change"
+        },
+        {
+          "key": "D",
+          "text": "Operational change"
+        }
+      ],
+      "answer": "B",
+      "explanation": "TOGAF classifies architectural change as simplification (usually handled by change management), incremental (may be handled by change management or a new cycle) and re-architecting (requires putting the whole architecture through a new ADM cycle).",
+      "topic": "15_Phase_H_Change_Management"
+    },
+    {
+      "id": "f2-21",
+      "section": "Introduction to the ADM",
+      "prompt": "Which of the following is NOT one of the dimensions used to define the scope of an architecture engagement?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Breadth"
+        },
+        {
+          "key": "B",
+          "text": "Depth"
+        },
+        {
+          "key": "C",
+          "text": "Time period"
+        },
+        {
+          "key": "D",
+          "text": "Budget"
+        }
+      ],
+      "answer": "D",
+      "explanation": "The scope dimensions are breadth, depth, time period and architecture domains. Budget is a constraint on the work, not a scope dimension.",
+      "topic": "07_Phase_A_Architecture_Vision"
+    },
+    {
+      "id": "f2-23",
+      "section": "Introduction to the ADM",
+      "prompt": "Which statement about the ADM is correct?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The phases must always be performed strictly in sequence, exactly as written"
+        },
+        {
+          "key": "B",
+          "text": "The ADM is a generic method that should be adapted (tailored) to the needs of the enterprise"
+        },
+        {
+          "key": "C",
+          "text": "The ADM can only be used for IT architecture"
+        },
+        {
+          "key": "D",
+          "text": "Each ADM cycle must cover the entire enterprise"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The ADM is generic and is expected to be tailored to the organization, its maturity and the engagement. Iteration and scoping mean cycles need not cover the whole enterprise or run strictly in sequence.",
+      "topic": "02_ADM_Cycle_Overview"
+    },
+    {
+      "id": "f2-25",
+      "section": "ADM Techniques",
+      "prompt": "Which of the following is NOT a component of the TOGAF template for an Architecture Principle?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rationale"
+        },
+        {
+          "key": "B",
+          "text": "Implications"
+        },
+        {
+          "key": "C",
+          "text": "Owner"
+        },
+        {
+          "key": "D",
+          "text": "Statement"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The template has four components: Name, Statement, Rationale and Implications. Owner is not one of them.",
+      "topic": "19_Architecture_Principles"
+    },
+    {
+      "id": "f2-26",
+      "section": "ADM Techniques",
+      "prompt": "On a stakeholder power/interest grid, how should stakeholders with high power and high interest be treated?",
+      "options": [
+        {
+          "key": "A",
+          "text": "As key players, to be fully engaged and managed closely"
+        },
+        {
+          "key": "B",
+          "text": "Kept informed with regular updates only"
+        },
+        {
+          "key": "C",
+          "text": "Kept satisfied but not closely involved"
+        },
+        {
+          "key": "D",
+          "text": "Monitored with minimal effort"
+        }
+      ],
+      "answer": "A",
+      "explanation": "High power, high interest stakeholders are the key players: engage them fully and manage them closely. High power with low interest: keep satisfied. Low power with high interest: keep informed. Low with low: minimal effort.",
+      "topic": "17_Stakeholder_Management"
+    },
+    {
+      "id": "f2-27",
+      "section": "ADM Techniques",
+      "prompt": "In TOGAF gap analysis, a building block appears in the Target Architecture but not in the Baseline. How is it treated?",
+      "options": [
+        {
+          "key": "A",
+          "text": "As Included, needing no action"
+        },
+        {
+          "key": "B",
+          "text": "As Eliminated, to be retired"
+        },
+        {
+          "key": "C",
+          "text": "As an accidental omission from the Baseline, to be removed"
+        },
+        {
+          "key": "D",
+          "text": "As New: a gap to be filled by developing or procuring the building block"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Target building blocks with no Baseline counterpart go in the New row of the gap matrix. They are gaps to be filled by developing or procuring the building block.",
+      "topic": "24_Gap_Analysis_ADD"
+    },
+    {
+      "id": "f2-28",
+      "section": "ADM Techniques",
+      "prompt": "In which phase is the Business Transformation Readiness Assessment first carried out?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phase A"
+        },
+        {
+          "key": "B",
+          "text": "Phase D"
+        },
+        {
+          "key": "C",
+          "text": "Phase G"
+        },
+        {
+          "key": "D",
+          "text": "Phase H"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Phase A includes assessing readiness for business transformation. The results are refined in Phase E and used in Phase F migration planning.",
+      "topic": "31_Business_Scenarios_Readiness"
+    },
+    {
+      "id": "f2-29",
+      "section": "ADM Techniques",
+      "prompt": "In TOGAF risk management, what is the risk that remains after mitigating actions have been applied called?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Initial risk"
+        },
+        {
+          "key": "B",
+          "text": "Residual risk"
+        },
+        {
+          "key": "C",
+          "text": "Inherent risk"
+        },
+        {
+          "key": "D",
+          "text": "Transition risk"
+        }
+      ],
+      "answer": "B",
+      "explanation": "TOGAF distinguishes initial risk (before mitigation) from residual risk (after mitigation). Both are assessed and recorded.",
+      "topic": "30_Risk_Management"
+    },
+    {
+      "id": "f2-30",
+      "section": "ADM Techniques",
+      "prompt": "Which degree of interoperability describes data being shared together with its meaning, so information is interpreted consistently across organizations?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Degree 1: Unstructured Data Exchange"
+        },
+        {
+          "key": "B",
+          "text": "Degree 2: Structured Data Exchange"
+        },
+        {
+          "key": "C",
+          "text": "Degree 3: Seamless Sharing of Data"
+        },
+        {
+          "key": "D",
+          "text": "Degree 4: Seamless Sharing of Information"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Degree 4, Seamless Sharing of Information, extends seamless data sharing (Degree 3) to shared meaning. Business, Information and Technical are interoperability categories, not degrees.",
+      "topic": "34_Patterns_Interoperability"
+    },
+    {
+      "id": "f2-31",
+      "section": "Applying the ADM",
+      "prompt": "Which phases are grouped together as Transition Planning iterations?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Preliminary and A"
+        },
+        {
+          "key": "B",
+          "text": "B, C and D"
+        },
+        {
+          "key": "C",
+          "text": "E and F"
+        },
+        {
+          "key": "D",
+          "text": "G and H"
+        }
+      ],
+      "answer": "C",
+      "explanation": "The four iteration cycles are Architecture Capability (Preliminary, A), Architecture Development (B, C, D), Transition Planning (E, F) and Architecture Governance (G, H).",
+      "topic": "23_ADM_Iteration_Partitioning"
+    },
+    {
+      "id": "f2-32",
+      "section": "Applying the ADM",
+      "prompt": "Which set correctly lists the levels TOGAF uses to organize the Architecture Landscape?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Strategic, Segment and Capability Architecture"
+        },
+        {
+          "key": "B",
+          "text": "Foundation, Common Systems and Industry Architecture"
+        },
+        {
+          "key": "C",
+          "text": "Baseline, Transition and Target Architecture"
+        },
+        {
+          "key": "D",
+          "text": "Business, Data and Technology Architecture"
+        }
+      ],
+      "answer": "A",
+      "explanation": "The Architecture Landscape is organized into Strategic, Segment and Capability Architectures, by level of detail. Foundation, Common Systems and Industry are Enterprise Continuum levels.",
+      "topic": "23_ADM_Iteration_Partitioning"
+    },
+    {
+      "id": "f2-33",
+      "section": "Applying the ADM",
+      "prompt": "Which iteration cycle is concerned with creating or adjusting the architecture capability itself?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Architecture Development iteration"
+        },
+        {
+          "key": "B",
+          "text": "Architecture Capability iteration"
+        },
+        {
+          "key": "C",
+          "text": "Transition Planning iteration"
+        },
+        {
+          "key": "D",
+          "text": "Architecture Governance iteration"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Architecture Capability iterations (Preliminary and Phase A) create or adjust the capability needed to do architecture work: organization, principles, framework and tools.",
+      "topic": "23_ADM_Iteration_Partitioning"
+    },
+    {
+      "id": "f2-34",
+      "section": "Applying the ADM",
+      "prompt": "Which statement about iteration in the ADM is correct?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Iteration is a sign that the previous phase was done badly"
+        },
+        {
+          "key": "B",
+          "text": "Only one ADM cycle may run in an enterprise at a time"
+        },
+        {
+          "key": "C",
+          "text": "Iteration can happen within a cycle and across cycles, and several ADM cycles may run at the same time"
+        },
+        {
+          "key": "D",
+          "text": "Iteration is only allowed between Phases B and C"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Iteration is designed into the ADM. Phases can be repeated within a cycle, a cycle's Phase H can trigger a new cycle, and separate cycles can run concurrently at different Landscape levels.",
+      "topic": "23_ADM_Iteration_Partitioning"
+    },
+    {
+      "id": "f2-35",
+      "section": "Architecture Governance",
+      "prompt": "Which of these is a responsibility of the Architecture Board?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Writing the code for implementation projects"
+        },
+        {
+          "key": "B",
+          "text": "Granting dispensations from the architecture where justified"
+        },
+        {
+          "key": "C",
+          "text": "Approving the annual IT budget"
+        },
+        {
+          "key": "D",
+          "text": "Selecting staff for project teams"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The Architecture Board oversees implementation of the architecture: it ensures consistency, enforces compliance, provides a basis for decisions, and grants dispensations when a deviation is justified.",
+      "topic": "25_Architecture_Governance"
+    },
+    {
+      "id": "f2-36",
+      "section": "Architecture Governance",
+      "prompt": "All the features in an architecture specification are implemented in accordance with it, but the implementation also has features not covered by the specification. Which compliance term applies?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Fully Conformant"
+        },
+        {
+          "key": "B",
+          "text": "Compliant"
+        },
+        {
+          "key": "C",
+          "text": "Conformant"
+        },
+        {
+          "key": "D",
+          "text": "Consistent"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Conformant: everything in the specification is implemented as specified, plus extra features outside it. Compliant is the reverse: not everything in the specification is implemented, but everything implemented is covered by and follows it. Fully Conformant means a full match.",
+      "topic": "14_Phase_G_Implementation_Governance"
+    },
+    {
+      "id": "f2-37",
+      "section": "Architecture Governance",
+      "prompt": "How does TOGAF describe Architecture Contracts?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Commercial contracts with technology suppliers"
+        },
+        {
+          "key": "B",
+          "text": "Service level agreements for operations"
+        },
+        {
+          "key": "C",
+          "text": "Employment terms for architects"
+        },
+        {
+          "key": "D",
+          "text": "Joint agreements between development partners and sponsors on the deliverables, quality and fitness-for-purpose of an architecture"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Architecture Contracts are joint agreements between development partners and sponsors on deliverables, quality and fitness-for-purpose. Typical examples are the Statement of Architecture Work and contracts with design and development partners and with business users.",
+      "topic": "14_Phase_G_Implementation_Governance"
+    },
+    {
+      "id": "f2-38",
+      "section": "Architecture Content",
+      "prompt": "Which type of artifact is a list of building blocks of a specific type, or of related types?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Catalog"
+        },
+        {
+          "key": "B",
+          "text": "Matrix"
+        },
+        {
+          "key": "C",
+          "text": "Diagram"
+        },
+        {
+          "key": "D",
+          "text": "Viewpoint"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A catalog is a list of building blocks. A matrix shows relationships between building blocks, and a diagram presents them graphically.",
+      "topic": "03_Architecture_Content_Framework"
+    },
+    {
+      "id": "f2-39",
+      "section": "Architecture Content",
+      "prompt": "Which statement about Architecture Building Blocks (ABBs) and Solution Building Blocks (SBBs) is correct?",
+      "options": [
+        {
+          "key": "A",
+          "text": "SBBs are defined first and ABBs are derived from them"
+        },
+        {
+          "key": "B",
+          "text": "ABBs capture architecture requirements and guide the development of SBBs; SBBs are product or vendor-aware components that implement them"
+        },
+        {
+          "key": "C",
+          "text": "ABBs and SBBs always map one-to-one"
+        },
+        {
+          "key": "D",
+          "text": "SBBs are only used in Phase A"
+        }
+      ],
+      "answer": "B",
+      "explanation": "ABBs describe required capability and guide solution development. SBBs are the components, often products, that implement that capability. They are identified in Phase E and the mapping between them can be many-to-many.",
+      "topic": "20_Building_Blocks"
+    },
+    {
+      "id": "f2-40",
+      "section": "Architecture Content",
+      "prompt": "What is the difference between a view and a viewpoint?",
+      "options": [
+        {
+          "key": "A",
+          "text": "They are two names for the same thing"
+        },
+        {
+          "key": "B",
+          "text": "A view is a template; a viewpoint is a diagram"
+        },
+        {
+          "key": "C",
+          "text": "A viewpoint specifies the conventions and perspective for building a view; a view is the representation of the system from that perspective, addressing stakeholder concerns"
+        },
+        {
+          "key": "D",
+          "text": "A viewpoint is used by architects only; a view is used by developers only"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A viewpoint is the specification (the 'where you look from', with conventions and modelling techniques). A view is what you see: a representation addressing particular stakeholders' concerns.",
+      "topic": "18_Views_Viewpoints"
+    },
+    {
+      "id": "f2-41",
+      "section": "Architecture Content",
+      "prompt": "What does the TOGAF Enterprise Metamodel (called the Content Metamodel in TOGAF 9) provide?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A list of approved vendors"
+        },
+        {
+          "key": "B",
+          "text": "A definition of the types of entity in an architecture and the relationships between them, with a core and optional extensions"
+        },
+        {
+          "key": "C",
+          "text": "The schedule for implementation projects"
+        },
+        {
+          "key": "D",
+          "text": "The organization chart of the architecture team"
+        }
+      ],
+      "answer": "B",
+      "explanation": "The metamodel defines the formal structure of architecture content: the types of enterprise entity and the relationships between them. TOGAF 10 separates the Content Framework (deliverables) from the Enterprise Metamodel (entities), and the metamodel has a core plus optional extensions.",
+      "topic": "03_Architecture_Content_Framework"
+    },
+    {
+      "id": "f2-42",
+      "section": "Architecture Content",
+      "prompt": "Which of the following is a characteristic of a good building block?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It is a package of functionality defined to meet business needs, with published interfaces, and may be replaced by another block offering the same interfaces"
+        },
+        {
+          "key": "B",
+          "text": "It must always be a single software product"
+        },
+        {
+          "key": "C",
+          "text": "It can only be used once, in one architecture"
+        },
+        {
+          "key": "D",
+          "text": "Its interfaces are hidden so it cannot be combined with other blocks"
+        }
+      ],
+      "answer": "A",
+      "explanation": "A building block packages functionality to meet business needs, has clearly defined interfaces, and can be interoperable with and replaced by other blocks. Good blocks are designed for reuse.",
+      "topic": "20_Building_Blocks"
+    }
+  ]
+}

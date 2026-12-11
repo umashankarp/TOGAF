@@ -1,0 +1,1513 @@
+{
+  "id": "foundation",
+  "title": "Foundation mock 1 (60 questions)",
+  "description": "Sixty multiple-choice questions across the whole Part 1 syllabus. The real paper is 40 questions in 60 minutes.",
+  "scoring": "standard",
+  "durationMinutes": 60,
+  "passPercent": 60,
+  "questions": [
+    {
+      "id": "f1",
+      "section": "TOGAF Overview and Context",
+      "prompt": "What does TOGAF stand for?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The Open Group Architecture Foundation"
+        },
+        {
+          "key": "B",
+          "text": "The Open Group Architecture Framework"
+        },
+        {
+          "key": "C",
+          "text": "The Organisational Governance Architecture Framework"
+        },
+        {
+          "key": "D",
+          "text": "The Open Governance and Architecture Foundation"
+        }
+      ],
+      "answer": "B",
+      "topic": "01_TOGAF_Overview"
+    },
+    {
+      "id": "f2",
+      "section": "TOGAF Overview and Context",
+      "prompt": "Which organisation owns and maintains the TOGAF standard?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ISO"
+        },
+        {
+          "key": "B",
+          "text": "IEEE"
+        },
+        {
+          "key": "C",
+          "text": "The Open Group"
+        },
+        {
+          "key": "D",
+          "text": "ISACA"
+        }
+      ],
+      "answer": "C",
+      "topic": "01_TOGAF_Overview"
+    },
+    {
+      "id": "f3",
+      "section": "TOGAF Overview and Context",
+      "prompt": "TOGAF 10 (the 10th edition) was published in which year?",
+      "options": [
+        {
+          "key": "A",
+          "text": "2018"
+        },
+        {
+          "key": "B",
+          "text": "2020"
+        },
+        {
+          "key": "C",
+          "text": "2022"
+        },
+        {
+          "key": "D",
+          "text": "2024"
+        }
+      ],
+      "answer": "C",
+      "topic": "01_TOGAF_Overview"
+    },
+    {
+      "id": "f4",
+      "section": "TOGAF Overview and Context",
+      "prompt": "What is the primary purpose of the TOGAF ADM?",
+      "options": [
+        {
+          "key": "A",
+          "text": "To define technology standards for an organisation"
+        },
+        {
+          "key": "B",
+          "text": "To provide a tested, repeatable process for developing and managing enterprise architectures"
+        },
+        {
+          "key": "C",
+          "text": "To document existing IT systems"
+        },
+        {
+          "key": "D",
+          "text": "To govern software development projects"
+        }
+      ],
+      "answer": "B",
+      "topic": "01_TOGAF_Overview"
+    },
+    {
+      "id": "f5",
+      "section": "TOGAF Overview and Context",
+      "prompt": "TOGAF defines enterprise architecture across how many architectural domains?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Three"
+        },
+        {
+          "key": "B",
+          "text": "Four"
+        },
+        {
+          "key": "C",
+          "text": "Five"
+        },
+        {
+          "key": "D",
+          "text": "Six"
+        }
+      ],
+      "answer": "B",
+      "topic": "01_TOGAF_Overview"
+    },
+    {
+      "id": "f6",
+      "section": "TOGAF Overview and Context",
+      "prompt": "Which of the following BEST describes the Architecture Development Method (ADM)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A linear methodology for software development"
+        },
+        {
+          "key": "B",
+          "text": "A procurement framework for IT services"
+        },
+        {
+          "key": "C",
+          "text": "A cyclical method for developing and managing enterprise architectures"
+        },
+        {
+          "key": "D",
+          "text": "A maturity model for assessing IT capabilities"
+        }
+      ],
+      "answer": "C",
+      "topic": "01_TOGAF_Overview"
+    },
+    {
+      "id": "f7",
+      "section": "TOGAF Overview and Context",
+      "prompt": "Which phase of the ADM is at the CENTRE of the ADM cycle diagram?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phase A — Architecture Vision"
+        },
+        {
+          "key": "B",
+          "text": "Phase H — Architecture Change Management"
+        },
+        {
+          "key": "C",
+          "text": "Requirements Management"
+        },
+        {
+          "key": "D",
+          "text": "Preliminary Phase"
+        }
+      ],
+      "answer": "C",
+      "topic": "01_TOGAF_Overview"
+    },
+    {
+      "id": "f8",
+      "section": "TOGAF Overview and Context",
+      "prompt": "The TOGAF ADM is BEST described as:",
+      "options": [
+        {
+          "key": "A",
+          "text": "A prescriptive step-by-step methodology that must be followed exactly"
+        },
+        {
+          "key": "B",
+          "text": "A flexible, adaptable method that should be tailored to the organisation's specific context"
+        },
+        {
+          "key": "C",
+          "text": "A technology framework for cloud architecture"
+        },
+        {
+          "key": "D",
+          "text": "A project management methodology"
+        }
+      ],
+      "answer": "B",
+      "topic": "01_TOGAF_Overview"
+    },
+    {
+      "id": "f9",
+      "section": "TOGAF Overview and Context",
+      "prompt": "Which of the following is NOT one of the four TOGAF architectural domains?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Business Architecture"
+        },
+        {
+          "key": "B",
+          "text": "Infrastructure Architecture"
+        },
+        {
+          "key": "C",
+          "text": "Data Architecture"
+        },
+        {
+          "key": "D",
+          "text": "Technology Architecture"
+        }
+      ],
+      "answer": "B",
+      "topic": "01_TOGAF_Overview"
+    },
+    {
+      "id": "f10",
+      "section": "TOGAF Overview and Context",
+      "prompt": "What is the sequence of the ADM phases?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A → B → C → D → E → F → G → H"
+        },
+        {
+          "key": "B",
+          "text": "Preliminary → A → B → C → D → E → F → G → H"
+        },
+        {
+          "key": "C",
+          "text": "B → C → D → A → E → F → G → H"
+        },
+        {
+          "key": "D",
+          "text": "A → B → D → C → E → F → G → H"
+        }
+      ],
+      "answer": "B",
+      "topic": "01_TOGAF_Overview"
+    },
+    {
+      "id": "f11",
+      "section": "Architecture Development Method — Phases",
+      "prompt": "In which ADM phase is the Architecture Vision developed?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Preliminary Phase"
+        },
+        {
+          "key": "B",
+          "text": "Phase A"
+        },
+        {
+          "key": "C",
+          "text": "Phase B"
+        },
+        {
+          "key": "D",
+          "text": "Phase E"
+        }
+      ],
+      "answer": "B",
+      "topic": "02_ADM_Cycle_Overview"
+    },
+    {
+      "id": "f12",
+      "section": "Architecture Development Method — Phases",
+      "prompt": "Which phase of the ADM is concerned with Business Architecture?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phase A"
+        },
+        {
+          "key": "B",
+          "text": "Phase B"
+        },
+        {
+          "key": "C",
+          "text": "Phase C"
+        },
+        {
+          "key": "D",
+          "text": "Phase D"
+        }
+      ],
+      "answer": "B",
+      "topic": "02_ADM_Cycle_Overview"
+    },
+    {
+      "id": "f13",
+      "section": "Architecture Development Method — Phases",
+      "prompt": "Phase C of the ADM covers which architectural domains?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Business and Technology"
+        },
+        {
+          "key": "B",
+          "text": "Business and Data"
+        },
+        {
+          "key": "C",
+          "text": "Data and Application"
+        },
+        {
+          "key": "D",
+          "text": "Application and Technology"
+        }
+      ],
+      "answer": "C",
+      "topic": "02_ADM_Cycle_Overview"
+    },
+    {
+      "id": "f14",
+      "section": "Architecture Development Method — Phases",
+      "prompt": "Which phase of the ADM addresses Technology Architecture?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phase B"
+        },
+        {
+          "key": "B",
+          "text": "Phase C"
+        },
+        {
+          "key": "C",
+          "text": "Phase D"
+        },
+        {
+          "key": "D",
+          "text": "Phase E"
+        }
+      ],
+      "answer": "C",
+      "topic": "02_ADM_Cycle_Overview"
+    },
+    {
+      "id": "f15",
+      "section": "Architecture Development Method — Phases",
+      "prompt": "In which phase are Architecture Roadmaps and Transition Architectures defined?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phase D"
+        },
+        {
+          "key": "B",
+          "text": "Phase E"
+        },
+        {
+          "key": "C",
+          "text": "Phase F"
+        },
+        {
+          "key": "D",
+          "text": "Phase G"
+        }
+      ],
+      "answer": "B",
+      "topic": "02_ADM_Cycle_Overview"
+    },
+    {
+      "id": "f16",
+      "section": "Architecture Development Method — Phases",
+      "prompt": "What is the primary focus of Phase F (Migration Planning)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Identifying gaps between Baseline and Target architectures"
+        },
+        {
+          "key": "B",
+          "text": "Creating a prioritised Migration Plan and sequenced implementation plan"
+        },
+        {
+          "key": "C",
+          "text": "Governing the implementation of the architecture"
+        },
+        {
+          "key": "D",
+          "text": "Managing architecture change requests"
+        }
+      ],
+      "answer": "B",
+      "topic": "02_ADM_Cycle_Overview"
+    },
+    {
+      "id": "f17",
+      "section": "Architecture Development Method — Phases",
+      "prompt": "In which phase does Implementation Governance occur?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phase F"
+        },
+        {
+          "key": "B",
+          "text": "Phase G"
+        },
+        {
+          "key": "C",
+          "text": "Phase H"
+        },
+        {
+          "key": "D",
+          "text": "Phase E"
+        }
+      ],
+      "answer": "B",
+      "topic": "02_ADM_Cycle_Overview"
+    },
+    {
+      "id": "f18",
+      "section": "Architecture Development Method — Phases",
+      "prompt": "Phase H (Architecture Change Management) is primarily concerned with:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Implementing the approved architecture"
+        },
+        {
+          "key": "B",
+          "text": "Monitoring the implemented architecture and managing change requests"
+        },
+        {
+          "key": "C",
+          "text": "Defining the migration plan"
+        },
+        {
+          "key": "D",
+          "text": "Conducting compliance reviews"
+        }
+      ],
+      "answer": "B",
+      "topic": "02_ADM_Cycle_Overview"
+    },
+    {
+      "id": "f19",
+      "section": "Architecture Development Method — Phases",
+      "prompt": "What is the primary purpose of the Preliminary Phase?",
+      "options": [
+        {
+          "key": "A",
+          "text": "To develop the Architecture Vision for a specific project"
+        },
+        {
+          "key": "B",
+          "text": "To establish the Architecture Capability and governance frameworks"
+        },
+        {
+          "key": "C",
+          "text": "To assess the current technology landscape"
+        },
+        {
+          "key": "D",
+          "text": "To identify business requirements"
+        }
+      ],
+      "answer": "B",
+      "topic": "02_ADM_Cycle_Overview"
+    },
+    {
+      "id": "f20",
+      "section": "Architecture Development Method — Phases",
+      "prompt": "Gap Analysis is conducted in which ADM phases?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Only in Phase E"
+        },
+        {
+          "key": "B",
+          "text": "Phases A and E only"
+        },
+        {
+          "key": "C",
+          "text": "Phases B, C, and D"
+        },
+        {
+          "key": "D",
+          "text": "Phases D and E only"
+        }
+      ],
+      "answer": "C",
+      "topic": "02_ADM_Cycle_Overview"
+    },
+    {
+      "id": "f21",
+      "section": "Architecture Development Method — Phases",
+      "prompt": "The Statement of Architecture Work is produced in which phase?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Preliminary Phase"
+        },
+        {
+          "key": "B",
+          "text": "Phase A"
+        },
+        {
+          "key": "C",
+          "text": "Phase B"
+        },
+        {
+          "key": "D",
+          "text": "Phase E"
+        }
+      ],
+      "answer": "B",
+      "topic": "02_ADM_Cycle_Overview"
+    },
+    {
+      "id": "f22",
+      "section": "Architecture Development Method — Phases",
+      "prompt": "What is the purpose of a Transition Architecture?",
+      "options": [
+        {
+          "key": "A",
+          "text": "To document the as-is state of the enterprise"
+        },
+        {
+          "key": "B",
+          "text": "To describe a stable intermediate state between the Baseline and Target architectures"
+        },
+        {
+          "key": "C",
+          "text": "To define the final target state of the enterprise architecture"
+        },
+        {
+          "key": "D",
+          "text": "To record deviations from the approved architecture"
+        }
+      ],
+      "answer": "B",
+      "topic": "02_ADM_Cycle_Overview"
+    },
+    {
+      "id": "f23",
+      "section": "Architecture Development Method — Phases",
+      "prompt": "In which ADM phase are Architecture Principles first formally DEFINED?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phase A"
+        },
+        {
+          "key": "B",
+          "text": "Phase B"
+        },
+        {
+          "key": "C",
+          "text": "Preliminary Phase"
+        },
+        {
+          "key": "D",
+          "text": "Phase C"
+        }
+      ],
+      "answer": "C",
+      "topic": "02_ADM_Cycle_Overview"
+    },
+    {
+      "id": "f24",
+      "section": "Architecture Development Method — Phases",
+      "prompt": "Which of the following BEST describes the role of Requirements Management in the ADM?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It is a standalone phase completed before Phase A"
+        },
+        {
+          "key": "B",
+          "text": "It is a continuous process at the centre of the ADM that feeds and is fed by all phases"
+        },
+        {
+          "key": "C",
+          "text": "It is conducted only in Phases B and C"
+        },
+        {
+          "key": "D",
+          "text": "It replaces Phase A for requirements-focused projects"
+        }
+      ],
+      "answer": "B",
+      "topic": "02_ADM_Cycle_Overview"
+    },
+    {
+      "id": "f25",
+      "section": "Architecture Development Method — Phases",
+      "prompt": "What document formally initiates an architecture development project?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Architecture Definition Document"
+        },
+        {
+          "key": "B",
+          "text": "Architecture Roadmap"
+        },
+        {
+          "key": "C",
+          "text": "Statement of Architecture Work"
+        },
+        {
+          "key": "D",
+          "text": "Architecture Contract"
+        }
+      ],
+      "answer": "C",
+      "topic": "02_ADM_Cycle_Overview"
+    },
+    {
+      "id": "f26",
+      "section": "Architecture Content Framework",
+      "prompt": "In TOGAF, what is the difference between an Architecture Building Block (ABB) and a Solution Building Block (SBB)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "ABBs are for technology; SBBs are for business"
+        },
+        {
+          "key": "B",
+          "text": "ABBs specify capabilities (WHAT); SBBs are specific implementations (HOW)"
+        },
+        {
+          "key": "C",
+          "text": "ABBs are produced in Phase E; SBBs in Phases B–D"
+        },
+        {
+          "key": "D",
+          "text": "There is no practical difference"
+        }
+      ],
+      "answer": "B",
+      "topic": "03_Architecture_Content_Framework"
+    },
+    {
+      "id": "f27",
+      "section": "Architecture Content Framework",
+      "prompt": "Where in the Architecture Repository are pre-approved technology products (SBBs) listed?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Architecture Landscape"
+        },
+        {
+          "key": "B",
+          "text": "Standards Information Base (SIB)"
+        },
+        {
+          "key": "C",
+          "text": "Reference Library"
+        },
+        {
+          "key": "D",
+          "text": "Governance Log"
+        }
+      ],
+      "answer": "B",
+      "topic": "03_Architecture_Content_Framework"
+    },
+    {
+      "id": "f28",
+      "section": "Architecture Content Framework",
+      "prompt": "The Architecture Definition Document (ADD) is the primary deliverable of which phases?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phase A and Phase E"
+        },
+        {
+          "key": "B",
+          "text": "Phases B, C, and D"
+        },
+        {
+          "key": "C",
+          "text": "Phase E and Phase F"
+        },
+        {
+          "key": "D",
+          "text": "Phases G and H"
+        }
+      ],
+      "answer": "B",
+      "topic": "03_Architecture_Content_Framework"
+    },
+    {
+      "id": "f29",
+      "section": "Architecture Content Framework",
+      "prompt": "Which of the following is NOT a component of the Architecture Repository?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Architecture Metamodel"
+        },
+        {
+          "key": "B",
+          "text": "Architecture Landscape"
+        },
+        {
+          "key": "C",
+          "text": "Standards Information Base"
+        },
+        {
+          "key": "D",
+          "text": "Architecture Vision Statement"
+        }
+      ],
+      "answer": "D",
+      "topic": "03_Architecture_Content_Framework"
+    },
+    {
+      "id": "f30",
+      "section": "Architecture Content Framework",
+      "prompt": "How many components does the Architecture Repository have according to TOGAF?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Four"
+        },
+        {
+          "key": "B",
+          "text": "Five"
+        },
+        {
+          "key": "C",
+          "text": "Six"
+        },
+        {
+          "key": "D",
+          "text": "Seven"
+        }
+      ],
+      "answer": "C",
+      "topic": "03_Architecture_Content_Framework"
+    },
+    {
+      "id": "f31",
+      "section": "Architecture Content Framework",
+      "prompt": "The Technical Reference Model (TRM) is an example of which type of architecture?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Segment Architecture"
+        },
+        {
+          "key": "B",
+          "text": "Organisation-Specific Architecture"
+        },
+        {
+          "key": "C",
+          "text": "Foundation Architecture"
+        },
+        {
+          "key": "D",
+          "text": "Common Systems Architecture"
+        }
+      ],
+      "answer": "C",
+      "topic": "03_Architecture_Content_Framework"
+    },
+    {
+      "id": "f32",
+      "section": "Architecture Content Framework",
+      "prompt": "Which reference model in TOGAF specifically enables \"Boundaryless Information Flow\"?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Technical Reference Model (TRM)"
+        },
+        {
+          "key": "B",
+          "text": "Integrated Information Infrastructure Reference Model (III-RM)"
+        },
+        {
+          "key": "C",
+          "text": "Architecture Content Framework"
+        },
+        {
+          "key": "D",
+          "text": "Enterprise Continuum"
+        }
+      ],
+      "answer": "B",
+      "topic": "03_Architecture_Content_Framework"
+    },
+    {
+      "id": "f33",
+      "section": "Architecture Content Framework",
+      "prompt": "Which phase of the ADM marks the critical transition from ABBs to SBBs?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phase D"
+        },
+        {
+          "key": "B",
+          "text": "Phase E"
+        },
+        {
+          "key": "C",
+          "text": "Phase F"
+        },
+        {
+          "key": "D",
+          "text": "Phase G"
+        }
+      ],
+      "answer": "B",
+      "topic": "03_Architecture_Content_Framework"
+    },
+    {
+      "id": "f34",
+      "section": "Architecture Content Framework",
+      "prompt": "Architecture Views in TOGAF are created to:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Document the complete technical architecture"
+        },
+        {
+          "key": "B",
+          "text": "Address the concerns of specific stakeholders"
+        },
+        {
+          "key": "C",
+          "text": "Replace the Architecture Definition Document"
+        },
+        {
+          "key": "D",
+          "text": "Define project delivery milestones"
+        }
+      ],
+      "answer": "B",
+      "topic": "03_Architecture_Content_Framework"
+    },
+    {
+      "id": "f35",
+      "section": "Architecture Content Framework",
+      "prompt": "A Viewpoint in TOGAF is BEST described as:",
+      "options": [
+        {
+          "key": "A",
+          "text": "A specific diagram of the architecture"
+        },
+        {
+          "key": "B",
+          "text": "A template or pattern that defines what a view should contain and how it should be created"
+        },
+        {
+          "key": "C",
+          "text": "The perspective of a single stakeholder"
+        },
+        {
+          "key": "D",
+          "text": "A compliance check against architecture standards"
+        }
+      ],
+      "answer": "B",
+      "topic": "03_Architecture_Content_Framework"
+    },
+    {
+      "id": "f36",
+      "section": "Enterprise Continuum and Reference Models",
+      "prompt": "The Enterprise Continuum ranges from:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Strategic to Operational architectures"
+        },
+        {
+          "key": "B",
+          "text": "Foundation Architecture to Organisation-Specific Architecture"
+        },
+        {
+          "key": "C",
+          "text": "Baseline to Target architectures"
+        },
+        {
+          "key": "D",
+          "text": "Business to Technology architectures"
+        }
+      ],
+      "answer": "B",
+      "topic": "04_Enterprise_Continuum"
+    },
+    {
+      "id": "f37",
+      "section": "Enterprise Continuum and Reference Models",
+      "prompt": "The Technical Reference Model (TRM) has how many service categories in its Application Platform layer?",
+      "options": [
+        {
+          "key": "A",
+          "text": "8"
+        },
+        {
+          "key": "B",
+          "text": "10"
+        },
+        {
+          "key": "C",
+          "text": "12"
+        },
+        {
+          "key": "D",
+          "text": "15"
+        }
+      ],
+      "answer": "C",
+      "topic": "04_Enterprise_Continuum"
+    },
+    {
+      "id": "f38",
+      "section": "Enterprise Continuum and Reference Models",
+      "prompt": "Where does the Integrated Information Infrastructure Reference Model (III-RM) sit relative to the Technical Reference Model (TRM)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Below the TRM (as a lower-level reference)"
+        },
+        {
+          "key": "B",
+          "text": "As an alternative to the TRM"
+        },
+        {
+          "key": "C",
+          "text": "On top of the TRM (as a complementary architecture above it)"
+        },
+        {
+          "key": "D",
+          "text": "They are the same model with different names"
+        }
+      ],
+      "answer": "C",
+      "topic": "04_Enterprise_Continuum"
+    },
+    {
+      "id": "f39",
+      "section": "Enterprise Continuum and Reference Models",
+      "prompt": "The Enterprise Continuum is a classification of which of the following?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Business strategies and operating models"
+        },
+        {
+          "key": "B",
+          "text": "Architecture assets from most generic to most organisation-specific"
+        },
+        {
+          "key": "C",
+          "text": "Technology products and vendor solutions"
+        },
+        {
+          "key": "D",
+          "text": "ADM phases and their deliverables"
+        }
+      ],
+      "answer": "B",
+      "topic": "04_Enterprise_Continuum"
+    },
+    {
+      "id": "f40",
+      "section": "Enterprise Continuum and Reference Models",
+      "prompt": "Which level of the Enterprise Continuum is represented by the TRM and III-RM?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Industry Architecture"
+        },
+        {
+          "key": "B",
+          "text": "Organisation-Specific Architecture"
+        },
+        {
+          "key": "C",
+          "text": "Common Systems Architecture"
+        },
+        {
+          "key": "D",
+          "text": "Foundation Architecture"
+        }
+      ],
+      "answer": "D",
+      "topic": "04_Enterprise_Continuum"
+    },
+    {
+      "id": "f41",
+      "section": "Enterprise Continuum and Reference Models",
+      "prompt": "The Standards Information Base (SIB) is a component of which TOGAF concept?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Enterprise Continuum"
+        },
+        {
+          "key": "B",
+          "text": "Architecture Repository"
+        },
+        {
+          "key": "C",
+          "text": "Architecture Content Framework"
+        },
+        {
+          "key": "D",
+          "text": "Architecture Governance Framework"
+        }
+      ],
+      "answer": "B",
+      "topic": "04_Enterprise_Continuum"
+    },
+    {
+      "id": "f42",
+      "section": "Enterprise Continuum and Reference Models",
+      "prompt": "In the Enterprise Continuum, Industry Architectures are:",
+      "options": [
+        {
+          "key": "A",
+          "text": "The most generic architectures (applicable to all industries)"
+        },
+        {
+          "key": "B",
+          "text": "The most specific architectures (unique to one organisation)"
+        },
+        {
+          "key": "C",
+          "text": "Architectures that are specific to an industry sector but shared across organisations in that sector"
+        },
+        {
+          "key": "D",
+          "text": "The same as Foundation Architectures but with industry branding"
+        }
+      ],
+      "answer": "C",
+      "topic": "04_Enterprise_Continuum"
+    },
+    {
+      "id": "f43",
+      "section": "Governance, Principles, and Stakeholders",
+      "prompt": "An Architecture Principle has how many mandatory components in TOGAF?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Three"
+        },
+        {
+          "key": "B",
+          "text": "Four"
+        },
+        {
+          "key": "C",
+          "text": "Five"
+        },
+        {
+          "key": "D",
+          "text": "Six"
+        }
+      ],
+      "answer": "B",
+      "topic": "19_Architecture_Principles",
+      "explanation": "The TOGAF template for a principle has four components: Name, Statement, Rationale and Implications. Metrics are sometimes added in practice but are not part of the template."
+    },
+    {
+      "id": "f44",
+      "section": "Governance, Principles, and Stakeholders",
+      "prompt": "Which of the following is NOT one of the components of the TOGAF Architecture Principle template?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Name"
+        },
+        {
+          "key": "B",
+          "text": "Statement"
+        },
+        {
+          "key": "C",
+          "text": "Rationale"
+        },
+        {
+          "key": "D",
+          "text": "Priority"
+        }
+      ],
+      "answer": "D",
+      "topic": "19_Architecture_Principles",
+      "explanation": "The four components are Name, Statement, Rationale and Implications. Priority is not one of them."
+    },
+    {
+      "id": "f45",
+      "section": "Governance, Principles, and Stakeholders",
+      "prompt": "How many sample Architecture Principles does TOGAF provide across all categories?",
+      "options": [
+        {
+          "key": "A",
+          "text": "15"
+        },
+        {
+          "key": "B",
+          "text": "19"
+        },
+        {
+          "key": "C",
+          "text": "21"
+        },
+        {
+          "key": "D",
+          "text": "25"
+        }
+      ],
+      "answer": "C",
+      "topic": "19_Architecture_Principles",
+      "explanation": "The Standard gives 21 example principles: 9 Business, 6 Data, 2 Application and 4 Technology."
+    },
+    {
+      "id": "f46",
+      "section": "Governance, Principles, and Stakeholders",
+      "prompt": "What is the name of the highest-order Business Architecture Principle in TOGAF?",
+      "options": [
+        {
+          "key": "A",
+          "text": "BP-5: Business Continuity"
+        },
+        {
+          "key": "B",
+          "text": "BP-3: Common Use Applications"
+        },
+        {
+          "key": "C",
+          "text": "BP-1: Primacy of Principles"
+        },
+        {
+          "key": "D",
+          "text": "BP-8: Interoperability"
+        }
+      ],
+      "answer": "C",
+      "topic": "25_Architecture_Governance"
+    },
+    {
+      "id": "f47",
+      "section": "Governance, Principles, and Stakeholders",
+      "prompt": "What is a Dispensation in the context of TOGAF Architecture Governance?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A permanent exception to an Architecture Principle"
+        },
+        {
+          "key": "B",
+          "text": "A formal, time-limited permission to deviate from an approved architecture standard"
+        },
+        {
+          "key": "C",
+          "text": "Approval to cancel an architecture project"
+        },
+        {
+          "key": "D",
+          "text": "A governance report on architecture compliance"
+        }
+      ],
+      "answer": "B",
+      "topic": "25_Architecture_Governance"
+    },
+    {
+      "id": "f48",
+      "section": "Governance, Principles, and Stakeholders",
+      "prompt": "Which body in TOGAF is responsible for issuing Dispensations?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The Chief Architect"
+        },
+        {
+          "key": "B",
+          "text": "The CIO"
+        },
+        {
+          "key": "C",
+          "text": "The Project Review Board"
+        },
+        {
+          "key": "D",
+          "text": "The Architecture Board"
+        }
+      ],
+      "answer": "D",
+      "topic": "25_Architecture_Governance"
+    },
+    {
+      "id": "f49",
+      "section": "Governance, Principles, and Stakeholders",
+      "prompt": "In which ADM phase is Architecture Governance established?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phase A"
+        },
+        {
+          "key": "B",
+          "text": "Phase B"
+        },
+        {
+          "key": "C",
+          "text": "Preliminary Phase"
+        },
+        {
+          "key": "D",
+          "text": "Phase G"
+        }
+      ],
+      "answer": "C",
+      "topic": "25_Architecture_Governance"
+    },
+    {
+      "id": "f50",
+      "section": "Governance, Principles, and Stakeholders",
+      "prompt": "The TOGAF Architecture Governance Framework has how many key components?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Two"
+        },
+        {
+          "key": "B",
+          "text": "Three"
+        },
+        {
+          "key": "C",
+          "text": "Four"
+        },
+        {
+          "key": "D",
+          "text": "Five"
+        }
+      ],
+      "answer": "C",
+      "topic": "25_Architecture_Governance"
+    },
+    {
+      "id": "f51",
+      "section": "Governance, Principles, and Stakeholders",
+      "prompt": "A Stakeholder in TOGAF is defined as:",
+      "options": [
+        {
+          "key": "A",
+          "text": "An individual who is affected by the outcome of architecture work"
+        },
+        {
+          "key": "B",
+          "text": "An individual, team, organisation, or class who has an interest in an architecture"
+        },
+        {
+          "key": "C",
+          "text": "A member of the Architecture Board"
+        },
+        {
+          "key": "D",
+          "text": "A project sponsor with financial authority over an architecture programme"
+        }
+      ],
+      "answer": "B",
+      "topic": "25_Architecture_Governance"
+    },
+    {
+      "id": "f52",
+      "section": "Governance, Principles, and Stakeholders",
+      "prompt": "Stakeholder Management in TOGAF is primarily concerned with:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Managing stakeholder conflicts during the ADM"
+        },
+        {
+          "key": "B",
+          "text": "Identifying and classifying stakeholders and addressing their concerns through appropriate architecture views"
+        },
+        {
+          "key": "C",
+          "text": "Assigning stakeholders to ADM phases"
+        },
+        {
+          "key": "D",
+          "text": "Reporting architecture progress to senior management"
+        }
+      ],
+      "answer": "B",
+      "topic": "25_Architecture_Governance"
+    },
+    {
+      "id": "f53",
+      "section": "Governance, Principles, and Stakeholders",
+      "prompt": "The Architecture Contract is an agreement between:",
+      "options": [
+        {
+          "key": "A",
+          "text": "The Architecture Board and the CIO"
+        },
+        {
+          "key": "B",
+          "text": "The Chief Architect and the Enterprise Architect"
+        },
+        {
+          "key": "C",
+          "text": "Development partners and sponsors on the deliverables and quality of an architecture"
+        },
+        {
+          "key": "D",
+          "text": "The IT function and external vendors"
+        }
+      ],
+      "answer": "C",
+      "topic": "25_Architecture_Governance"
+    },
+    {
+      "id": "f54",
+      "section": "Governance, Principles, and Stakeholders",
+      "prompt": "Architecture Compliance Reviews in TOGAF are primarily associated with which phase?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phase D"
+        },
+        {
+          "key": "B",
+          "text": "Phase E"
+        },
+        {
+          "key": "C",
+          "text": "Phase F"
+        },
+        {
+          "key": "D",
+          "text": "Phase G"
+        }
+      ],
+      "answer": "D",
+      "topic": "25_Architecture_Governance"
+    },
+    {
+      "id": "f55",
+      "section": "Governance, Principles, and Stakeholders",
+      "prompt": "Which of the following BEST describes the Standards Information Base (SIB)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A catalogue of all technology products available in the market"
+        },
+        {
+          "key": "B",
+          "text": "The complete list of architecture principles"
+        },
+        {
+          "key": "C",
+          "text": "A repository of approved technology standards (pre-approved SBBs) for the organisation"
+        },
+        {
+          "key": "D",
+          "text": "A library of reference architectures from industry bodies"
+        }
+      ],
+      "answer": "C",
+      "topic": "25_Architecture_Governance"
+    },
+    {
+      "id": "f56",
+      "section": "Building Blocks and Architecture Maturity",
+      "prompt": "Which of the following BEST describes a characteristic of a well-defined Building Block?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It is tied to a specific vendor product"
+        },
+        {
+          "key": "B",
+          "text": "It has a published interface specification"
+        },
+        {
+          "key": "C",
+          "text": "It can only be used once in an architecture"
+        },
+        {
+          "key": "D",
+          "text": "It is defined by the Infrastructure team"
+        }
+      ],
+      "answer": "B",
+      "topic": "20_Building_Blocks"
+    },
+    {
+      "id": "f57",
+      "section": "Building Blocks and Architecture Maturity",
+      "prompt": "Architecture Maturity in TOGAF is assessed using which framework?",
+      "options": [
+        {
+          "key": "A",
+          "text": "CMMI (Capability Maturity Model Integration)"
+        },
+        {
+          "key": "B",
+          "text": "ACMM (Architecture Capability Maturity Model)"
+        },
+        {
+          "key": "C",
+          "text": "ITIL Maturity Framework"
+        },
+        {
+          "key": "D",
+          "text": "Gartner Architecture Maturity Model (primary TOGAF reference)"
+        }
+      ],
+      "answer": "B",
+      "topic": "20_Building_Blocks"
+    },
+    {
+      "id": "f58",
+      "section": "Building Blocks and Architecture Maturity",
+      "prompt": "TOGAF describes architecture maturity using how many levels?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Four"
+        },
+        {
+          "key": "B",
+          "text": "Five"
+        },
+        {
+          "key": "C",
+          "text": "Six (0–5)"
+        },
+        {
+          "key": "D",
+          "text": "Seven"
+        }
+      ],
+      "answer": "C",
+      "topic": "20_Building_Blocks"
+    },
+    {
+      "id": "f59",
+      "section": "Building Blocks and Architecture Maturity",
+      "prompt": "At what TOGAF Architecture Maturity Level is architecture formally defined and documented with documented processes?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Level 1 — Initial"
+        },
+        {
+          "key": "B",
+          "text": "Level 2 — Defined"
+        },
+        {
+          "key": "C",
+          "text": "Level 3 — Managed"
+        },
+        {
+          "key": "D",
+          "text": "Level 4 — Measured"
+        }
+      ],
+      "answer": "B",
+      "topic": "20_Building_Blocks"
+    },
+    {
+      "id": "f60",
+      "section": "Building Blocks and Architecture Maturity",
+      "prompt": "Which of the following is the CORRECT cardinality relationship between ABBs and SBBs?",
+      "options": [
+        {
+          "key": "A",
+          "text": "One ABB maps to exactly one SBB"
+        },
+        {
+          "key": "B",
+          "text": "One ABB maps to many SBBs (one-to-many)"
+        },
+        {
+          "key": "C",
+          "text": "One SBB maps to many ABBs (many-to-one)"
+        },
+        {
+          "key": "D",
+          "text": "Many ABBs can map to many SBBs (many-to-many)"
+        }
+      ],
+      "answer": "D",
+      "topic": "20_Building_Blocks"
+    }
+  ]
+}

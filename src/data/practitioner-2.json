@@ -1,0 +1,130 @@
+{
+  "id": "practitioner-2",
+  "title": "Practitioner mock 2 (real format)",
+  "description": "Eight new scenarios with four options each, scored 5, 3, 1 or 0 as in the real Part 2 exam. Every option's score is explained.",
+  "scoring": "gradient",
+  "durationMinutes": 90,
+  "passPercent": 60,
+  "questions": [
+    {
+      "id": "p2-1",
+      "section": "Establishing the architecture capability",
+      "scenario": "A regional health authority has 14 hospitals, each with its own IT team and systems. A new national target requires shared patient records within three years. The authority has never had an enterprise architecture function. The Chief Executive has appointed a Chief Architect and set aside budget for a small team, but hospital IT managers are suspicious that 'central architecture' will slow them down. There are no agreed architecture principles and no forum for architecture decisions.",
+      "prompt": "As Chief Architect, what should you do first?",
+      "options": [
+        { "key": "A", "text": "Start Phase A for the shared patient record programme immediately, so the hospitals see early progress, and deal with governance once the vision is agreed." },
+        { "key": "B", "text": "Carry out the Preliminary Phase: agree the scope of the enterprise, set up an Architecture Board with hospital IT representation, develop architecture principles with them, tailor the ADM to the authority's maturity, and then issue a Request for Architecture Work for the patient record programme." },
+        { "key": "C", "text": "Ask an external consultancy to deliver a complete enterprise architecture for all 14 hospitals within six months, using industry reference models." },
+        { "key": "D", "text": "Define architecture principles centrally with the Chief Executive's office and publish them to the hospitals, then start Phase A." }
+      ],
+      "scores": { "A": 1, "B": 5, "C": 0, "D": 3 },
+      "explanation": "B (5): with no capability, principles or governance, the Preliminary Phase comes first, and involving hospital IT in the Architecture Board and principles addresses their suspicion. D (3): right sequence, but developing principles without the hospitals undermines buy-in and governance. A (1): skips establishing the capability the organization clearly lacks. C (0): outsources the capability, ignores stakeholders and attempts an unrealistic big-bang architecture.",
+      "topic": "06_Preliminary_Phase"
+    },
+    {
+      "id": "p2-2",
+      "section": "Architecture Vision and stakeholders",
+      "scenario": "An insurer's board wants to 'become digital'. The Request for Architecture Work names the Chief Digital Officer as sponsor. In early interviews, Claims wants straight-through processing, Sales wants a new customer app, Finance wants to cut IT costs by 15%, and the Chief Risk Officer is worried about regulatory exposure from customer data in the cloud. Each group believes its priority is the programme.",
+      "prompt": "You are in Phase A. Which approach best establishes the Architecture Vision?",
+      "options": [
+        { "key": "A", "text": "Build a stakeholder map and run business scenario workshops with Claims, Sales, Finance and Risk to agree the business problems, goals and measurable outcomes; derive a scoped Architecture Vision and value propositions that address each concern, including the regulatory risk; confirm it with the sponsor in the Statement of Architecture Work." },
+        { "key": "B", "text": "Let the Chief Digital Officer, as sponsor, decide which priority comes first and scope the vision around it." },
+        { "key": "C", "text": "Produce a vision covering all four requests as separate workstreams, and leave the trade-offs to be resolved in Phase E." },
+        { "key": "D", "text": "Select a cloud platform that satisfies the Chief Risk Officer, then design the vision around its capabilities." }
+      ],
+      "scores": { "A": 5, "B": 1, "C": 3, "D": 0 },
+      "explanation": "A (5): stakeholder analysis plus business scenarios are the Phase A techniques for agreeing goals across conflicting stakeholders, and the vision must address each concern including risk. C (3): inclusive, but defers the conflict and leaves the vision unscoped. B (1): sponsor input matters, but bypassing stakeholder engagement leaves other concerns unaddressed. D (0): technology first, before the business problem is understood.",
+      "topic": "07_Phase_A_Architecture_Vision"
+    },
+    {
+      "id": "p2-3",
+      "section": "Business architecture and gap analysis after a merger",
+      "scenario": "Two logistics companies have merged. Each has its own warehouse management, transport planning and billing processes and systems. The Architecture Vision, approved by the board, targets a single operating model within two years. The integration director wants to 'just pick the better system in each area'. Some business processes in one company have no equivalent in the other.",
+      "prompt": "You are starting Phases B and C. What is the most appropriate approach?",
+      "options": [
+        { "key": "A", "text": "Compare the two companies' systems feature by feature and choose the stronger one in each area." },
+        { "key": "B", "text": "Describe the baseline business architecture of both companies and the target operating model, using capabilities and value streams; perform gap analysis to identify what is included, eliminated (deliberately or accidentally) and new; then use this to drive the Data and Application gap analysis before any system selection." },
+        { "key": "C", "text": "Model only the target operating model, since the baseline will be replaced anyway." },
+        { "key": "D", "text": "Document both baselines in full detail before talking to the business about the target." }
+      ],
+      "scores": { "A": 0, "B": 5, "C": 3, "D": 1 },
+      "explanation": "B (5): baseline and target business architecture, then gap analysis (including spotting accidentally omitted processes), before applications and products. C (3): target-first can be valid, but here the unique processes in each baseline must be understood or they will be lost. D (1): over-invests in baseline detail and delays agreeing the target. A (0): system selection before the business architecture skips Phases B and C and belongs in Phase E.",
+      "topic": "24_Gap_Analysis_ADD"
+    },
+    {
+      "id": "p2-4",
+      "section": "Opportunities, solutions and migration planning",
+      "scenario": "A bank has completed Phases B to D for a payments modernization. Gap analysis found 35 gaps across all four domains. The sponsor wants visible benefits within nine months. The operations director warns that the payments team is already stretched by a regulatory deadline in month six, and the transformation readiness assessment rated 'capacity to execute' as low.",
+      "prompt": "What should the architect do to plan the implementation?",
+      "options": [
+        { "key": "A", "text": "Group the gaps by technology layer and deliver infrastructure first, followed by applications, then business change." },
+        { "key": "B", "text": "Plan a single release of the complete Target Architecture at month 18 to avoid disrupting the regulatory work." },
+        { "key": "C", "text": "Consolidate gaps, solutions and dependencies across domains; record the regulatory deadline and low capacity as implementation factors and readiness risks with mitigations; form work packages; define Transition Architectures so a high-value, low-risk increment lands after month six; and prioritize with a business value assessment agreed with stakeholders." },
+        { "key": "D", "text": "Ask each domain architect to plan their own work packages independently to save time." }
+      ],
+      "scores": { "A": 1, "B": 3, "C": 5, "D": 0 },
+      "explanation": "C (5): uses the Phase E/F techniques (consolidated gaps, implementation factors, readiness as risk, Transition Architectures, value assessment) and respects both the nine-month goal and the month-six constraint. B (3): protects the regulatory work but fails the sponsor's need for early benefit. A (1): sequencing by technology layer ignores business value. D (0): independent domain plans miss cross-domain dependencies and abandon consolidation.",
+      "topic": "35_Migration_Planning_Techniques"
+    },
+    {
+      "id": "p2-5",
+      "section": "Implementation governance and compliance",
+      "scenario": "During Phase G, a compliance review of a customer analytics project finds it uses a database product not in the Standards Information Base. The project says the approved product cannot meet its performance needs, and switching now would delay a launch the marketing director has promised publicly. The Architecture Contract requires use of approved standards.",
+      "prompt": "What is the most appropriate course of action?",
+      "options": [
+        { "key": "A", "text": "Mark the project Non-conformant and stop it until it switches to the approved product." },
+        { "key": "B", "text": "Record the deviation, assess its impact and risk, and take it to the Architecture Board to decide on a time-limited dispensation with conditions (for example a remediation or exit plan); if the performance need is likely to recur, raise a change request to review the standard." },
+        { "key": "C", "text": "Accept the product because the business deadline matters more than the standard, and note it in the project file." },
+        { "key": "D", "text": "Raise a change request to add the product to the Standards Information Base, and let the project continue while the change is considered." }
+      ],
+      "scores": { "A": 1, "B": 5, "C": 0, "D": 3 },
+      "explanation": "B (5): governance through the Architecture Board, a conditional and time-limited dispensation, and a route to fix the standard if it is wrong. D (3): addresses the standard but lets the project proceed without a governed decision. A (1): follows the rule but is disproportionate and ignores the business context. C (0): bypasses governance entirely.",
+      "topic": "14_Phase_G_Implementation_Governance"
+    },
+    {
+      "id": "p2-6",
+      "section": "Architecture change management",
+      "scenario": "Eighteen months after implementing a new e-commerce architecture, three things happen: a supplier announces end of support for the search engine in two years; the regulator issues new rules requiring customer data to stay in-country, affecting most of the data architecture; and the marketing team asks for a new loyalty-points field on the customer profile.",
+      "prompt": "How should the architect handle these changes in Phase H?",
+      "options": [
+        { "key": "A", "text": "Assess each change for its impact on the architecture: treat the loyalty field as a simplification handled by change management, plan the search engine replacement as an incremental change, and propose a new ADM cycle for the data residency rules because they require re-architecting." },
+        { "key": "B", "text": "Start one new ADM cycle covering all three changes to keep governance simple." },
+        { "key": "C", "text": "Handle all three through normal change management, since the architecture is already in operation." },
+        { "key": "D", "text": "Ask the Architecture Board to classify all three, without providing an impact assessment, to avoid the architect's own bias." }
+      ],
+      "scores": { "A": 5, "B": 3, "C": 0, "D": 1 },
+      "explanation": "A (5): Phase H assesses each change and classifies it (simplification, incremental, re-architecting), responding proportionately. B (3): governed and safe, but over-heavy for the small changes. D (1): the Board decides, but the architect must supply the impact analysis. C (0): ignores that the residency rules fundamentally change the architecture.",
+      "topic": "15_Phase_H_Change_Management"
+    },
+    {
+      "id": "p2-7",
+      "section": "Iteration, levels and agile delivery",
+      "scenario": "A global manufacturer has a strategic architecture for its five-year transformation. Several business units now run agile delivery teams working in two-week sprints. The teams complain that waiting for 'the architecture' slows them down, and two teams have built overlapping integration platforms. The CIO wants to keep agility without losing coherence.",
+      "prompt": "Which approach best applies TOGAF?",
+      "options": [
+        { "key": "A", "text": "Require every agile team to complete a full ADM cycle before each release." },
+        { "key": "B", "text": "Let agile teams make all architecture decisions locally, and review the overall landscape once a year." },
+        { "key": "C", "text": "Pause all agile delivery until a detailed enterprise-wide target architecture is complete." },
+        { "key": "D", "text": "Partition the architecture: keep the Strategic Architecture and shared principles and standards at enterprise level, develop Segment and Capability Architectures in iterations aligned to the teams' delivery cadence, and govern shared building blocks such as integration platforms through the Architecture Board." }
+      ],
+      "scores": { "A": 1, "B": 3, "C": 0, "D": 5 },
+      "explanation": "D (5): uses Landscape levels and iteration to give teams just-enough architecture at the right level, with shared standards and governance preventing duplication. B (3): keeps agility, but weak governance caused the overlapping platforms. A (1): governance-heavy and misapplies the ADM to every release. C (0): halts delivery and ignores tailoring.",
+      "topic": "23_ADM_Iteration_Partitioning"
+    },
+    {
+      "id": "p2-8",
+      "section": "Requirements management",
+      "scenario": "Midway through Phase C for a public-sector case management system, a new accessibility law is passed. It applies to all citizen-facing services from next year. The business architecture approved in Phase B did not include accessibility requirements, and the project manager wants to 'add it at testing'.",
+      "prompt": "What should the architect do?",
+      "options": [
+        { "key": "A", "text": "Agree with the project manager and leave accessibility to the test phase." },
+        { "key": "B", "text": "Capture the new requirement in the Requirements Repository through Requirements Management, assess its impact on the current and earlier phases (including Phase B), update the affected architecture and the Architecture Requirements Specification, and inform the stakeholders and the Architecture Board." },
+        { "key": "C", "text": "Restart the ADM from the Preliminary Phase to include the new law." },
+        { "key": "D", "text": "Add accessibility requirements to the Phase C application architecture only, since that is the current phase." }
+      ],
+      "scores": { "A": 0, "B": 5, "C": 1, "D": 3 },
+      "explanation": "B (5): new requirements go through Requirements Management, impact is assessed across phases (iterating back to B as needed), the specification is updated and stakeholders informed. D (3): addresses the requirement but ignores the impact on the approved business architecture. C (1): over-reacts; a full restart is not needed. A (0): ignores a legal requirement until it is too late.",
+      "topic": "16_Requirements_Management"
+    }
+  ]
+}

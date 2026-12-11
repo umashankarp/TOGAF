@@ -1,0 +1,7 @@
+# Netlify: build the study app and publish dist/.
+[build]
+  command = "npm test && npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
